@@ -7,8 +7,9 @@ PYTHON_BOOTSTRAP := $(shell for c in python3.14 python3.13 python3.12 python3.11
 done)
 
 PYTHON := .venv/bin/python
+AS_OF_DATE ?= 2026-12-01
 
-.PHONY: setup reset seed extract test lint
+.PHONY: setup reset seed extract run-agent test lint
 
 setup:
 	@test -n "$(PYTHON_BOOTSTRAP)" || (echo "Python 3.11+ is required" && exit 1)
@@ -25,6 +26,9 @@ seed: reset
 extract:
 	$(PYTHON) -m agent.extract
 	$(PYTHON) -m agent.classify
+
+run-agent:
+	$(PYTHON) -m agent.pipeline --as-of $(AS_OF_DATE)
 
 test:
 	$(PYTHON) -m pytest

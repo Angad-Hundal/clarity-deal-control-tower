@@ -223,9 +223,7 @@ def rule_r12(ctx: DealContext) -> Flag | None:
             continue
         if isinstance(classification,dict) and classification.get("needs_human"):
             continue
-        if event.get("confirmed") is False:
-            continue
-        if str(event.get("event_id","")).startswith("E-") and event.get("confirmed") is not True:
+        if event.get("confirmed") is not True:
             continue
         cfg=RISK_THRESHOLDS["R12"]
         return _flag(ctx,"R12",cfg["severity"],cfg["weight"],event_id=event.get("event_id"),occurred_at=str(event.get("occurred_at")))

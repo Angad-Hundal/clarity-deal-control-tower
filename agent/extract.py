@@ -102,18 +102,18 @@ def _persist_rules(conn, issuer_id: str, rules: IssuerRules, status: str) -> dic
     rules_id = f"{issuer_id}-v{version}"
     extracted_at = datetime.now(UTC).isoformat()
     rules_json = json.dumps(rules.model_dump(mode="json"), sort_keys=True, separators=(",", ":"))
-    with conn:
-        conn.execute(
-            "INSERT INTO issuer_rules (rules_id,issuer_id,version,rules_json,status,extracted_at) VALUES (?,?,?,?,?,?)",
-            (rules_id, issuer_id, version, rules_json, status, extracted_at),
-        )
+    conn.execute(
+        "INSERT INTO issuer_rules (rules_id,issuer_id,version,rules_json,status,extracted_at) VALUES (?,?,?,?,?,?)",
+        (rules_id, issuer_id, version, rules_json, status, extracted_at),
+    )
     return {"rules_id": rules_id, "issuer_id": issuer_id, "version": version, "rules_json": rules_json, "status": status, "extracted_at": extracted_at}
 
 
-def extract_rules(issuer_id: str) -> dict:
+def extract_rules(issuer_id: str, *, conn=None) -> dict:
     """Extract one issuer's transfer rules, validate every citation, and persist a version."""
     init_db(reset=False)
-    conn = get_conn()
+    owns_connection = conn is None
+    conn = conn or get_conn()
     try:
         documents = _load_documents(conn, issuer_id)
         try:
@@ -131,11 +131,16 @@ def extract_rules(issuer_id: str) -> dict:
             status = "NEEDS_REVIEW"
         else:
             rules, status = validate_extraction(result, documents)
-        saved = _persist_rules(conn, issuer_id, rules, status)
+        if owns_connection:
+            with conn:
+                saved = _persist_rules(conn, issuer_id, rules, status)
+        else:
+            saved = _persist_rules(conn, issuer_id, rules, status)
         saved["rules"] = rules
         return saved
     finally:
-        conn.close()
+        if owns_connection:
+            conn.close()
 
 
 def extract_all() -> list[dict]:
