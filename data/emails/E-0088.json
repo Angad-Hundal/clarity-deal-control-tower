@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "Hi there \u2014 could you clarify which version of the transfer form is required?\n\nregards,\ntransaction services",
+  "body": "Hi there \u2014 the company requests an extension of the review period by five days.\n\nregards,\ntransaction services",
   "channel": "email",
   "counterparty_role": "buyer",
-  "deal_id": "D-10-003",
+  "deal_id": "D-10-001",
   "direction": "INBOUND",
   "email_id": "E-0088",
-  "expected_category": "question",
+  "expected_category": "rofr_extension_request",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-16T10:00:00Z",
-  "subject": "Question about transfer"
+  "subject": "Request for more time"
 }

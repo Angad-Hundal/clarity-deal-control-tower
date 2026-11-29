@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "The Company requests an extension of the review period by five days.",
+  "body": "We dispute the stated share count and request that the file be reviewed.",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-13-002",
+  "deal_id": "D-12-003",
   "direction": "INBOUND",
   "email_id": "E-0095",
-  "expected_category": "rofr_extension_request",
+  "expected_category": "dispute_or_complaint",
   "injection_suspected": false,
   "needs_human": false,
-  "occurred_at": "2026-11-09T10:00:00Z",
-  "subject": "Request for more time"
+  "occurred_at": "2026-11-12T10:00:00Z",
+  "subject": "Concern about the process"
 }

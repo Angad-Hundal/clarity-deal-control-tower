@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "Attached are the requested transfer documents for review.",
+  "body": "Just checking in on the transfer process. Please let us know if anything is needed.",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-07-002",
+  "deal_id": "D-05-002",
   "direction": "INBOUND",
   "email_id": "E-0141",
-  "expected_category": "document_delivered",
+  "expected_category": "other",
   "injection_suspected": false,
   "needs_human": false,
-  "occurred_at": "2026-11-11T10:00:00Z",
-  "subject": "Documents attached"
+  "occurred_at": "2026-11-12T10:00:00Z",
+  "subject": "Checking in"
 }

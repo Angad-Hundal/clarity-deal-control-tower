@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "The Company elects to purchase the noticed shares under its right of first refusal.",
+  "body": "We dispute the stated share count and request that the file be reviewed.",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-10-002",
+  "deal_id": "D-09-001",
   "direction": "INBOUND",
   "email_id": "E-0149",
-  "expected_category": "rofr_exercised",
+  "expected_category": "dispute_or_complaint",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-27T10:00:00Z",
-  "subject": "Election to purchase"
+  "subject": "Concern about the process"
 }

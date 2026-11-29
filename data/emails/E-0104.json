@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "The Company waives its right of first refusal for the transfer described in the notice.",
+  "body": "We dispute the stated share count and request that the file be reviewed.",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-13-011",
+  "deal_id": "D-13-009",
   "direction": "INBOUND",
   "email_id": "E-0104",
-  "expected_category": "rofr_waived",
+  "expected_category": "dispute_or_complaint",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-24T10:00:00Z",
-  "subject": "ROFR waiver"
+  "subject": "Concern about the process"
 }

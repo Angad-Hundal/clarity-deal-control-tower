@@ -105,13 +105,25 @@ def test_r11_post_waiver_clock_bands():
     assert _rule(context(closing_deadline=AS_OF+timedelta(days=10)),"R11").severity=="MEDIUM"
 
 
-def test_r12_requires_confirmed_classification_and_r13_provisional_status():
+def test_r12_reads_nested_confirmation_and_r13_only_flags_missing_deadline_rules():
     event={"event_id":"E-X","occurred_at":AS_OF.isoformat(),"classification":"rofr_exercised","confirmed":True}
     assert _rule(context(events=[event]),"R12").severity=="CRITICAL"
+    nested={"event_id":"E-NESTED","occurred_at":AS_OF.isoformat(),"classification":{"category":"rofr_exercised","needs_human":False,"confirmed":True}}
+    assert _rule(context(events=[nested]),"R12").severity=="CRITICAL"
     assert _rule(context(events=[{**event,"confirmed":False}]),"R12") is None
     assert _rule(context(events=[{"event_id":"D-06-001-EV-1","occurred_at":AS_OF.isoformat(),"classification":{"category":"rofr_exercised","needs_human":False}}]),"R12") is None
-    assert _rule(context(rules={"rules_status":"NEEDS_REVIEW"}),"R13").severity=="LOW"
+    assert _rule(context(rules={"rules_status":"UNVERIFIED"}),"R13") is None
+    assert _rule(context(rules={"rules_status":"NEEDS_REVIEW"}),"R13") is None
     assert _rule(context(rules={"rofr_period_days":None,"rules_status":"NEEDS_REVIEW"}),"R13").severity=="HIGH"
+
+
+def test_terminal_exercise_keeps_r12_and_suppresses_transfer_path_rules():
+    c = context(
+        deal={"stage": "ROFR_EXERCISED"},
+        events=[{"event_id": "E-X", "occurred_at": AS_OF.isoformat(), "classification": {"category": "rofr_exercised", "confirmed": True}}],
+        checklist=[{"item_key": "seller_tax_form", "status": "MISSING"}],
+    )
+    assert {flag.rule_id for flag in evaluate_deal(c)} == {"R12"}
 
 
 def test_scoring_decay_caps_tiers_and_empty_flags():

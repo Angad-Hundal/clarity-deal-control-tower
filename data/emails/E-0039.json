@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "Hi there \u2014 the company elects to purchase the noticed shares under its right of first refusal.",
+  "body": "Hi there \u2014 i am out of the office and will respond when i return.",
   "channel": "email",
   "counterparty_role": "issuer",
   "deal_id": "D-13-008",
   "direction": "INBOUND",
   "email_id": "E-0039",
-  "expected_category": "rofr_exercised",
+  "expected_category": "out_of_office",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-17T10:00:00Z",
-  "subject": "Election to purchase"
+  "subject": "Automatic reply"
 }

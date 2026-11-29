@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "We dispute the stated share count and request that the file be reviewed.\n\n----- Original Message -----\nThanks for the update.",
+  "body": "Could you clarify which version of the transfer form is required?\n\n----- Original Message -----\nThanks for the update.",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-09-002",
+  "deal_id": "D-08-001",
   "direction": "INBOUND",
   "email_id": "E-0146",
-  "expected_category": "dispute_or_complaint",
+  "expected_category": "question",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-30T10:00:00Z",
-  "subject": "Concern about the process"
+  "subject": "Question about transfer"
 }

@@ -221,9 +221,10 @@ def rule_r12(ctx: DealContext) -> Flag | None:
         classification=event.get("classification")
         if _category(event)!="rofr_exercised":
             continue
-        if isinstance(classification,dict) and classification.get("needs_human"):
-            continue
-        if event.get("confirmed") is not True:
+        confirmed = event.get("confirmed") is True or (
+            isinstance(classification, dict) and classification.get("confirmed") is True
+        )
+        if not confirmed:
             continue
         cfg=RISK_THRESHOLDS["R12"]
         return _flag(ctx,"R12",cfg["severity"],cfg["weight"],event_id=event.get("event_id"),occurred_at=str(event.get("occurred_at")))
@@ -235,8 +236,8 @@ def rule_r13(ctx: DealContext) -> Flag | None:
     required_missing=ctx.rules.rofr_exists and any(value is None for value in (ctx.rules.rofr_period_days,ctx.rules.rofr_period_unit,ctx.rules.notice_deemed_received))
     if required_missing:
         return _flag(ctx,"R13",cfg["missing_required_severity"],cfg["weight"],rules_status=ctx.rules.rules_status,missing_required_fields=[name for name in ("rofr_period_days","rofr_period_unit","notice_deemed_received") if getattr(ctx.rules,name) is None])
-    if ctx.rules.rules_status in {"UNVERIFIED","NEEDS_REVIEW"}:
-        return _flag(ctx,"R13",cfg["severity"],cfg["weight"],rules_status=ctx.rules.rules_status)
+    # Complete but unverified rules are surfaced once per issuer in the UI.
+    # Keep deal-level R13 for missing deadline-critical rules only.
     return None
 
 
@@ -244,6 +245,11 @@ RULES = (rule_r01,rule_r02,rule_r03,rule_r04,rule_r05,rule_r06,rule_r07,rule_r08
 
 
 def evaluate_deal(ctx: DealContext) -> list[Flag]:
+    if ctx.deal.get("stage") == "ROFR_EXERCISED":
+        # Exercise ends this buyer's transfer path. Keep the confirmed election
+        # alert visible while suppressing document, deadline, and stall rules.
+        flag = rule_r12(ctx)
+        return [flag] if flag is not None else []
     return [flag for evaluator in RULES if (flag:=evaluator(ctx)) is not None]
 
 

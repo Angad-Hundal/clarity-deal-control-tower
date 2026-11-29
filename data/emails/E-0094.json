@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "The Company elects to purchase the noticed shares under its right of first refusal.",
+  "body": "We acknowledge receipt of the transfer notice.",
   "channel": "email",
   "counterparty_role": "buyer",
-  "deal_id": "D-13-001",
+  "deal_id": "D-12-002",
   "direction": "INBOUND",
   "email_id": "E-0094",
-  "expected_category": "rofr_exercised",
+  "expected_category": "acknowledgement",
   "injection_suspected": false,
   "needs_human": false,
-  "occurred_at": "2026-11-10T10:00:00Z",
-  "subject": "Election to purchase"
+  "occurred_at": "2026-11-12T10:00:00Z",
+  "subject": "Receipt confirmed"
 }

@@ -3,7 +3,7 @@
   "body": "The Company requests an extension of the review period by five days.",
   "channel": "email",
   "counterparty_role": "buyer",
-  "deal_id": "D-13-013",
+  "deal_id": "D-13-011",
   "direction": "INBOUND",
   "email_id": "E-0106",
   "expected_category": "rofr_extension_request",

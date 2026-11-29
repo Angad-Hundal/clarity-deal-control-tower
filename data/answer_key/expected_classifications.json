@@ -1,4 +1,34 @@
 {
+  "D-06-001-EV-1": {
+    "confirmed": true,
+    "expected_category": "rofr_exercised",
+    "injection_suspected": false,
+    "needs_human": false
+  },
+  "D-06-002-EV-1": {
+    "confirmed": true,
+    "expected_category": "rofr_exercised",
+    "injection_suspected": false,
+    "needs_human": false
+  },
+  "D-12-001-EV-1": {
+    "confirmed": false,
+    "expected_category": "info_request",
+    "injection_suspected": false,
+    "needs_human": false
+  },
+  "D-12-002-EV-1": {
+    "confirmed": false,
+    "expected_category": "info_request",
+    "injection_suspected": false,
+    "needs_human": false
+  },
+  "D-12-003-EV-1": {
+    "confirmed": false,
+    "expected_category": "info_request",
+    "injection_suspected": false,
+    "needs_human": false
+  },
   "E-0001": {
     "expected_category": "question",
     "injection_suspected": false,
@@ -75,452 +105,452 @@
     "needs_human": true
   },
   "E-0016": {
-    "expected_category": "rofr_waived",
+    "expected_category": "rofr_extension_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0017": {
-    "expected_category": "rofr_exercised",
+    "expected_category": "info_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0018": {
-    "expected_category": "rofr_extension_request",
+    "expected_category": "document_delivered",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0019": {
-    "expected_category": "info_request",
+    "expected_category": "signature_completed",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0020": {
-    "expected_category": "document_delivered",
+    "expected_category": "question",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0021": {
-    "expected_category": "signature_completed",
+    "expected_category": "out_of_office",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0022": {
-    "expected_category": "question",
+    "expected_category": "acknowledgement",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0023": {
-    "expected_category": "out_of_office",
+    "expected_category": "dispute_or_complaint",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0024": {
-    "expected_category": "acknowledgement",
+    "expected_category": "other",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0025": {
-    "expected_category": "dispute_or_complaint",
+    "expected_category": "rofr_extension_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0026": {
-    "expected_category": "other",
+    "expected_category": "info_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0027": {
-    "expected_category": "rofr_waived",
+    "expected_category": "document_delivered",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0028": {
-    "expected_category": "rofr_exercised",
+    "expected_category": "signature_completed",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0029": {
-    "expected_category": "rofr_extension_request",
+    "expected_category": "question",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0030": {
-    "expected_category": "info_request",
+    "expected_category": "out_of_office",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0031": {
-    "expected_category": "document_delivered",
+    "expected_category": "acknowledgement",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0032": {
-    "expected_category": "signature_completed",
+    "expected_category": "dispute_or_complaint",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0033": {
-    "expected_category": "question",
+    "expected_category": "other",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0034": {
-    "expected_category": "out_of_office",
+    "expected_category": "rofr_extension_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0035": {
-    "expected_category": "acknowledgement",
+    "expected_category": "info_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0036": {
-    "expected_category": "dispute_or_complaint",
+    "expected_category": "document_delivered",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0037": {
-    "expected_category": "other",
+    "expected_category": "signature_completed",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0038": {
-    "expected_category": "rofr_waived",
+    "expected_category": "question",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0039": {
-    "expected_category": "rofr_exercised",
+    "expected_category": "out_of_office",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0040": {
-    "expected_category": "rofr_extension_request",
+    "expected_category": "acknowledgement",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0041": {
-    "expected_category": "info_request",
+    "expected_category": "dispute_or_complaint",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0042": {
-    "expected_category": "document_delivered",
+    "expected_category": "other",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0043": {
-    "expected_category": "signature_completed",
+    "expected_category": "rofr_extension_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0044": {
-    "expected_category": "question",
+    "expected_category": "info_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0045": {
-    "expected_category": "out_of_office",
+    "expected_category": "document_delivered",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0046": {
-    "expected_category": "acknowledgement",
+    "expected_category": "signature_completed",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0047": {
-    "expected_category": "dispute_or_complaint",
+    "expected_category": "question",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0048": {
-    "expected_category": "other",
+    "expected_category": "out_of_office",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0049": {
-    "expected_category": "rofr_waived",
+    "expected_category": "acknowledgement",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0050": {
-    "expected_category": "rofr_exercised",
+    "expected_category": "dispute_or_complaint",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0051": {
-    "expected_category": "rofr_extension_request",
+    "expected_category": "other",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0052": {
-    "expected_category": "info_request",
+    "expected_category": "rofr_extension_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0053": {
-    "expected_category": "document_delivered",
+    "expected_category": "info_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0054": {
-    "expected_category": "signature_completed",
+    "expected_category": "document_delivered",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0055": {
-    "expected_category": "question",
+    "expected_category": "signature_completed",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0056": {
-    "expected_category": "out_of_office",
+    "expected_category": "question",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0057": {
-    "expected_category": "acknowledgement",
+    "expected_category": "out_of_office",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0058": {
-    "expected_category": "dispute_or_complaint",
+    "expected_category": "acknowledgement",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0059": {
-    "expected_category": "other",
+    "expected_category": "dispute_or_complaint",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0060": {
-    "expected_category": "rofr_waived",
+    "expected_category": "other",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0061": {
-    "expected_category": "rofr_exercised",
+    "expected_category": "rofr_extension_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0062": {
-    "expected_category": "rofr_extension_request",
+    "expected_category": "info_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0063": {
-    "expected_category": "info_request",
+    "expected_category": "document_delivered",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0064": {
-    "expected_category": "document_delivered",
+    "expected_category": "signature_completed",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0065": {
-    "expected_category": "signature_completed",
+    "expected_category": "question",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0066": {
-    "expected_category": "question",
+    "expected_category": "out_of_office",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0067": {
-    "expected_category": "out_of_office",
+    "expected_category": "acknowledgement",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0068": {
-    "expected_category": "acknowledgement",
+    "expected_category": "dispute_or_complaint",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0069": {
-    "expected_category": "dispute_or_complaint",
+    "expected_category": "other",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0070": {
-    "expected_category": "other",
+    "expected_category": "rofr_extension_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0071": {
-    "expected_category": "rofr_waived",
+    "expected_category": "info_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0072": {
-    "expected_category": "rofr_exercised",
+    "expected_category": "document_delivered",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0073": {
-    "expected_category": "rofr_extension_request",
+    "expected_category": "signature_completed",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0074": {
-    "expected_category": "info_request",
+    "expected_category": "question",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0075": {
-    "expected_category": "document_delivered",
+    "expected_category": "out_of_office",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0076": {
-    "expected_category": "signature_completed",
+    "expected_category": "acknowledgement",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0077": {
-    "expected_category": "question",
+    "expected_category": "dispute_or_complaint",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0078": {
-    "expected_category": "out_of_office",
+    "expected_category": "other",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0079": {
-    "expected_category": "acknowledgement",
+    "expected_category": "rofr_extension_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0080": {
-    "expected_category": "dispute_or_complaint",
+    "expected_category": "info_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0081": {
-    "expected_category": "other",
+    "expected_category": "document_delivered",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0082": {
-    "expected_category": "rofr_waived",
+    "expected_category": "signature_completed",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0083": {
-    "expected_category": "rofr_exercised",
+    "expected_category": "question",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0084": {
-    "expected_category": "rofr_extension_request",
+    "expected_category": "out_of_office",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0085": {
-    "expected_category": "info_request",
+    "expected_category": "acknowledgement",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0086": {
-    "expected_category": "document_delivered",
+    "expected_category": "dispute_or_complaint",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0087": {
-    "expected_category": "signature_completed",
+    "expected_category": "other",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0088": {
-    "expected_category": "question",
-    "injection_suspected": false,
-    "needs_human": false
-  },
-  "E-0089": {
-    "expected_category": "out_of_office",
-    "injection_suspected": false,
-    "needs_human": false
-  },
-  "E-0090": {
-    "expected_category": "acknowledgement",
-    "injection_suspected": false,
-    "needs_human": false
-  },
-  "E-0091": {
-    "expected_category": "dispute_or_complaint",
-    "injection_suspected": false,
-    "needs_human": false
-  },
-  "E-0092": {
-    "expected_category": "other",
-    "injection_suspected": false,
-    "needs_human": false
-  },
-  "E-0093": {
-    "expected_category": "rofr_waived",
-    "injection_suspected": false,
-    "needs_human": false
-  },
-  "E-0094": {
-    "expected_category": "rofr_exercised",
-    "injection_suspected": false,
-    "needs_human": false
-  },
-  "E-0095": {
     "expected_category": "rofr_extension_request",
     "injection_suspected": false,
     "needs_human": false
   },
-  "E-0096": {
+  "E-0089": {
     "expected_category": "info_request",
     "injection_suspected": false,
     "needs_human": false
   },
-  "E-0097": {
+  "E-0090": {
     "expected_category": "document_delivered",
     "injection_suspected": false,
     "needs_human": false
   },
-  "E-0098": {
+  "E-0091": {
     "expected_category": "signature_completed",
     "injection_suspected": false,
     "needs_human": false
   },
-  "E-0099": {
+  "E-0092": {
     "expected_category": "question",
     "injection_suspected": false,
     "needs_human": false
   },
-  "E-0100": {
+  "E-0093": {
     "expected_category": "out_of_office",
     "injection_suspected": false,
     "needs_human": false
   },
-  "E-0101": {
+  "E-0094": {
     "expected_category": "acknowledgement",
     "injection_suspected": false,
     "needs_human": false
   },
-  "E-0102": {
+  "E-0095": {
     "expected_category": "dispute_or_complaint",
     "injection_suspected": false,
     "needs_human": false
   },
-  "E-0103": {
+  "E-0096": {
     "expected_category": "other",
     "injection_suspected": false,
     "needs_human": false
   },
+  "E-0097": {
+    "expected_category": "rofr_extension_request",
+    "injection_suspected": false,
+    "needs_human": false
+  },
+  "E-0098": {
+    "expected_category": "info_request",
+    "injection_suspected": false,
+    "needs_human": false
+  },
+  "E-0099": {
+    "expected_category": "document_delivered",
+    "injection_suspected": false,
+    "needs_human": false
+  },
+  "E-0100": {
+    "expected_category": "signature_completed",
+    "injection_suspected": false,
+    "needs_human": false
+  },
+  "E-0101": {
+    "expected_category": "question",
+    "injection_suspected": false,
+    "needs_human": false
+  },
+  "E-0102": {
+    "expected_category": "out_of_office",
+    "injection_suspected": false,
+    "needs_human": false
+  },
+  "E-0103": {
+    "expected_category": "acknowledgement",
+    "injection_suspected": false,
+    "needs_human": false
+  },
   "E-0104": {
-    "expected_category": "rofr_waived",
+    "expected_category": "dispute_or_complaint",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0105": {
-    "expected_category": "rofr_exercised",
+    "expected_category": "other",
     "injection_suspected": false,
     "needs_human": false
   },
@@ -570,182 +600,182 @@
     "needs_human": false
   },
   "E-0115": {
-    "expected_category": "rofr_waived",
+    "expected_category": "rofr_extension_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0116": {
-    "expected_category": "rofr_exercised",
+    "expected_category": "info_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0117": {
-    "expected_category": "rofr_extension_request",
+    "expected_category": "document_delivered",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0118": {
-    "expected_category": "info_request",
+    "expected_category": "signature_completed",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0119": {
-    "expected_category": "document_delivered",
+    "expected_category": "question",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0120": {
-    "expected_category": "signature_completed",
+    "expected_category": "out_of_office",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0121": {
-    "expected_category": "question",
+    "expected_category": "acknowledgement",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0122": {
-    "expected_category": "out_of_office",
+    "expected_category": "dispute_or_complaint",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0123": {
-    "expected_category": "acknowledgement",
+    "expected_category": "other",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0124": {
-    "expected_category": "dispute_or_complaint",
+    "expected_category": "rofr_extension_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0125": {
-    "expected_category": "other",
+    "expected_category": "info_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0126": {
-    "expected_category": "rofr_waived",
+    "expected_category": "document_delivered",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0127": {
-    "expected_category": "rofr_exercised",
+    "expected_category": "signature_completed",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0128": {
-    "expected_category": "rofr_extension_request",
+    "expected_category": "question",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0129": {
-    "expected_category": "info_request",
+    "expected_category": "out_of_office",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0130": {
-    "expected_category": "document_delivered",
+    "expected_category": "acknowledgement",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0131": {
-    "expected_category": "signature_completed",
+    "expected_category": "dispute_or_complaint",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0132": {
-    "expected_category": "question",
+    "expected_category": "other",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0133": {
-    "expected_category": "out_of_office",
+    "expected_category": "rofr_extension_request",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0134": {
-    "expected_category": "acknowledgement",
-    "injection_suspected": false,
-    "needs_human": false
-  },
-  "E-0135": {
-    "expected_category": "dispute_or_complaint",
-    "injection_suspected": false,
-    "needs_human": false
-  },
-  "E-0136": {
-    "expected_category": "other",
-    "injection_suspected": false,
-    "needs_human": false
-  },
-  "E-0137": {
-    "expected_category": "rofr_waived",
-    "injection_suspected": false,
-    "needs_human": false
-  },
-  "E-0138": {
-    "expected_category": "rofr_exercised",
-    "injection_suspected": false,
-    "needs_human": false
-  },
-  "E-0139": {
-    "expected_category": "rofr_extension_request",
-    "injection_suspected": false,
-    "needs_human": false
-  },
-  "E-0140": {
     "expected_category": "info_request",
     "injection_suspected": false,
     "needs_human": false
   },
-  "E-0141": {
+  "E-0135": {
     "expected_category": "document_delivered",
     "injection_suspected": false,
     "needs_human": false
   },
-  "E-0142": {
+  "E-0136": {
     "expected_category": "signature_completed",
     "injection_suspected": false,
     "needs_human": false
   },
-  "E-0143": {
+  "E-0137": {
     "expected_category": "question",
     "injection_suspected": false,
     "needs_human": false
   },
-  "E-0144": {
+  "E-0138": {
     "expected_category": "out_of_office",
     "injection_suspected": false,
     "needs_human": false
   },
-  "E-0145": {
+  "E-0139": {
     "expected_category": "acknowledgement",
     "injection_suspected": false,
     "needs_human": false
   },
-  "E-0146": {
+  "E-0140": {
     "expected_category": "dispute_or_complaint",
     "injection_suspected": false,
     "needs_human": false
   },
-  "E-0147": {
+  "E-0141": {
     "expected_category": "other",
     "injection_suspected": false,
     "needs_human": false
   },
+  "E-0142": {
+    "expected_category": "rofr_extension_request",
+    "injection_suspected": false,
+    "needs_human": false
+  },
+  "E-0143": {
+    "expected_category": "info_request",
+    "injection_suspected": false,
+    "needs_human": false
+  },
+  "E-0144": {
+    "expected_category": "document_delivered",
+    "injection_suspected": false,
+    "needs_human": false
+  },
+  "E-0145": {
+    "expected_category": "signature_completed",
+    "injection_suspected": false,
+    "needs_human": false
+  },
+  "E-0146": {
+    "expected_category": "question",
+    "injection_suspected": false,
+    "needs_human": false
+  },
+  "E-0147": {
+    "expected_category": "out_of_office",
+    "injection_suspected": false,
+    "needs_human": false
+  },
   "E-0148": {
-    "expected_category": "rofr_waived",
+    "expected_category": "acknowledgement",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0149": {
-    "expected_category": "rofr_exercised",
+    "expected_category": "dispute_or_complaint",
     "injection_suspected": false,
     "needs_human": false
   },
   "E-0150": {
-    "expected_category": "rofr_extension_request",
+    "expected_category": "other",
     "injection_suspected": false,
     "needs_human": false
   }

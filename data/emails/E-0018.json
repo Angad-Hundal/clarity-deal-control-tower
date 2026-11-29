@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "Hi there \u2014 the company requests an extension of the review period by five days.",
+  "body": "Hi there \u2014 attached are the requested transfer documents for review.",
   "channel": "email",
   "counterparty_role": "issuer",
   "deal_id": "D-08-001",
   "direction": "INBOUND",
   "email_id": "E-0018",
-  "expected_category": "rofr_extension_request",
+  "expected_category": "document_delivered",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-14T10:00:00Z",
-  "subject": "Request for more time"
+  "subject": "Documents attached"
 }

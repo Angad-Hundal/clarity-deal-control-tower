@@ -9,7 +9,7 @@ done)
 PYTHON := .venv/bin/python
 AS_OF_DATE ?= 2026-12-01
 
-.PHONY: setup reset seed extract run-agent app eval test lint
+.PHONY: setup reset seed extract run-agent app eval eval-live test lint
 
 setup:
 	@test -n "$(PYTHON_BOOTSTRAP)" || (echo "Python 3.11+ is required" && exit 1)
@@ -35,6 +35,9 @@ app:
 
 eval:
 	$(PYTHON) -m evals.run_evals
+
+eval-live:
+	$(PYTHON) -m evals.run_evals --mode live
 
 test:
 	$(PYTHON) -m pytest

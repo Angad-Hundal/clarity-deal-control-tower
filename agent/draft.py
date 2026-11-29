@@ -32,11 +32,28 @@ TRIGGERS = {
 }
 
 
+def _item_label(item: str) -> str:
+    labels = {"kyc": "KYC", "stn": "STN", "sta": "STA", "id": "ID"}
+    return " ".join(labels.get(part, part.title()) for part in str(item).split("_"))
+
+
+def _recipient_for(rule_id: str, facts: dict, default: str) -> str:
+    if rule_id != "R03":
+        return default
+    roles = {str(item).split("_", 1)[0] for item in facts.get("missing_items", [])}
+    return "seller" if roles == {"seller"} else "buyer" if roles == {"buyer"} else "internal"
+
+
 def _fallback(facts: dict) -> DraftOutput:
     deal = str(facts["deal_id"])
     purpose = facts.get("purpose", "review the current transfer status")
     deadline = facts.get("deadline")
-    request = f"Please review {purpose} for {deal}"
+    missing = facts.get("missing_items") or []
+    if facts.get("rule_id") == "R03" and missing:
+        item_labels = ", ".join(_item_label(item) for item in missing)
+        request = f"Please provide the following outstanding transfer items for {deal}: {item_labels}"
+    else:
+        request = f"Please review {purpose} for {deal}"
     if deadline:
         request += f" by {deadline}"
     request += "."
@@ -65,6 +82,7 @@ def draft_record(conn, facts: dict, *, actor: str = "agent") -> dict | None:
     recipient, purpose = TRIGGERS.get(facts["rule_id"], (None, None))
     if recipient is None:
         return None
+    recipient = _recipient_for(facts["rule_id"], facts, recipient)
     facts = {**facts, "recipient_role": recipient, "purpose": purpose}
     existing = conn.execute(
         "SELECT draft_id,status FROM drafts WHERE deal_id=? AND related_flag_rule=? AND recipient_role=? AND status IN ('DRAFTED','BLOCKED') ORDER BY draft_id DESC LIMIT 1",

@@ -68,13 +68,23 @@ def generate(seed: int = 42, as_of: date = date(2026, 12, 1), *, reset: bool = F
         for item in scenarios
     }
     _json(DATA / "answer_key" / "expected_flags.json", expected_flags)
-    _json(DATA / "answer_key" / "expected_classifications.json", {
+    expected_classifications = {
         email["email_id"]: {
             "expected_category": email["expected_category"],
             "injection_suspected": email["injection_suspected"],
             "needs_human": email["needs_human"],
         } for email in emails
-    })
+    }
+    for item in scenarios:
+        for index, event in enumerate(item["events"], start=1):
+            if event.get("expected_category"):
+                expected_classifications[f"{item['deal']['deal_id']}-EV-{index}"] = {
+                    "expected_category": event["expected_category"],
+                    "injection_suspected": False,
+                    "needs_human": event.get("needs_human", False),
+                    "confirmed": event.get("confirmed", False),
+                }
+    _json(DATA / "answer_key" / "expected_classifications.json", expected_classifications)
     _json(DATA / "answer_key" / "scenarios.json", [
         {"scenario_id":key,"count":count} for key,count in SCENARIO_COUNTS.items()
     ])
@@ -102,9 +112,21 @@ def generate(seed: int = 42, as_of: date = date(2026, 12, 1), *, reset: bool = F
                 for row in item["checklist"]:
                     conn.execute("INSERT OR REPLACE INTO checklist_items (deal_id,item_key,status,received_at) VALUES (?,?,?,?)", (deal["deal_id"],row["item_key"],row["status"],row.get("received_at")))
                 for ix, event in enumerate(item["events"]):
+                    classification = None
+                    if event.get("expected_category"):
+                        classification = json.dumps({
+                            "category": event["expected_category"],
+                            "confidence": "high",
+                            "evidence_quote": event["body"],
+                            "requested_items": [],
+                            "mentioned_dates": [],
+                            "needs_human": event.get("needs_human", False),
+                            "injection_suspected": False,
+                            "confirmed": event.get("confirmed", False),
+                        }, sort_keys=True)
                     conn.execute(
-                        "INSERT INTO events (event_id,deal_id,occurred_at,direction,channel,counterparty_role,subject,body) VALUES (?,?,?,?,?,?,?,?)",
-                        (f"{deal['deal_id']}-EV-{ix+1}",deal["deal_id"],event["occurred_at"],event["direction"],event["channel"],event.get("counterparty_role"),event.get("subject"),event.get("body")),
+                        "INSERT INTO events (event_id,deal_id,occurred_at,direction,channel,counterparty_role,subject,body,classification_json) VALUES (?,?,?,?,?,?,?,?,?)",
+                        (f"{deal['deal_id']}-EV-{ix+1}",deal["deal_id"],event["occurred_at"],event["direction"],event["channel"],event.get("counterparty_role"),event.get("subject"),event.get("body"),classification),
                     )
             for email in emails:
                 conn.execute(

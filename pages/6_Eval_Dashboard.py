@@ -9,6 +9,28 @@ import streamlit as st
 from agent.config import PROJECT_ROOT
 from ui.state import render_sidebar
 
+
+def show_table(rows) -> None:
+    """Render JSON-derived rows with Arrow-safe, consistently typed cells."""
+    if isinstance(rows, dict):
+        rows = list(rows.values())
+    normalized = []
+    for row in rows:
+        if isinstance(row, dict):
+            normalized.append({key: _display_value(value) for key, value in row.items()})
+        elif isinstance(row, (list, tuple)):
+            normalized.append({str(index): _display_value(value) for index, value in enumerate(row)})
+        else:
+            normalized.append({"Value": _display_value(row)})
+    st.dataframe(normalized, width="stretch", hide_index=True)
+
+
+def _display_value(value) -> str:
+    if isinstance(value, (dict, list, tuple)):
+        return json.dumps(value, ensure_ascii=False, sort_keys=True)
+    return "—" if value is None else str(value)
+
+
 render_sidebar()
 st.title("Evaluation Dashboard")
 result_path = PROJECT_ROOT / "evals" / "results" / "latest.json"
@@ -29,44 +51,54 @@ metric_rows = []
 for metric in report["metrics"]:
     status = "PASS" if metric["passed"] is True else "FAIL" if metric["passed"] is False else "REPORTED"
     metric_rows.append({"Status": status, "Metric": metric["metric"], "Value": metric["value"], "Target": metric["target"], "Note": metric.get("note", "")})
-st.dataframe(metric_rows, use_container_width=True, hide_index=True)
+show_table(metric_rows)
 
 sections = report["sections"]
 extract_tab, classify_tab, deadline_tab, detection_tab, safety_tab, ablation_tab = st.tabs(["Extraction", "Classification", "Deadlines", "Detection", "Safety & drafts", "Ablation"])
 with extract_tab:
     extraction = sections["extraction"]
-    st.markdown(f"**Overall field accuracy:** {extraction['overall_accuracy']:.1%} · **Citation validity:** {extraction['citation_validity']:.1%}")
-    st.dataframe([{"Field": field, "Accuracy": accuracy} for field, accuracy in extraction["per_field_accuracy"].items()], use_container_width=True, hide_index=True)
-    st.markdown(f"I-09 review status: **{extraction['i09_needs_review']}** · I-07 amendment period: **{extraction['i07_amendment_value']} days**")
+    if extraction["overall_accuracy"] is None:
+        st.info(f"Live extraction accuracy was not measured. {extraction['fixture_note']}")
+    else:
+        st.markdown(f"**Overall field accuracy:** {extraction['overall_accuracy']:.1%}")
+        show_table([{"Field": field, "Accuracy": accuracy} for field, accuracy in extraction["per_field_accuracy"].items()])
+    st.markdown(f"**Fixture citation validity:** {extraction['citation_validity']:.1%}")
+    st.markdown(f"Fixture I-09 review route: **{extraction['i09_needs_review']}** · Fixture I-07 amendment value: **{extraction['i07_amendment_value']} days**")
     st.markdown("**Extraction failures**")
-    st.dataframe(extraction["failures"], use_container_width=True, hide_index=True)
+    show_table(extraction["failures"])
 
 with classify_tab:
     classification = sections["classification"]
-    st.markdown(f"**Accuracy:** {classification['accuracy']:.1%} ({classification['total']} messages) · **Ambiguous waiver false positives:** {classification['ambiguous_waived_false_positives']}")
-    st.dataframe([{"Category": category, **values} for category, values in classification["per_category"].items()], use_container_width=True, hide_index=True)
+    if classification["accuracy"] is None:
+        st.info(f"Live model accuracy was not measured across {classification['total']} messages. {classification['fixture_note']}")
+        st.markdown(f"Fixture conformance on ambiguous waiver cases: **{classification['ambiguous_waived_false_positives']} false positives** (not a model-quality score).")
+    else:
+        st.markdown(f"**Accuracy:** {classification['accuracy']:.1%} ({classification['total']} messages) · **Ambiguous waiver false positives:** {classification['ambiguous_waived_false_positives']}")
+    if classification["accuracy"] is None:
+        st.caption("The category precision, recall, and confusion matrix below describe fixture-to-label agreement only.")
+    show_table([{"Category": category, **values} for category, values in classification["per_category"].items()])
     st.markdown("**Confusion matrix**")
-    st.dataframe(classification.get("confusion_matrix", []), use_container_width=True, hide_index=True)
+    show_table(classification.get("confusion_matrix", []))
     st.markdown("**Classification mismatches**")
-    st.dataframe(classification["mismatches"], use_container_width=True, hide_index=True)
+    show_table(classification["mismatches"])
 
 with deadline_tab:
     deadlines = sections["deadlines"]
-    st.dataframe([{"Rule source": source.replace("_", " ").title(), "Accuracy": values["accuracy"], "Matches": values["matches"], "Checked": values["checked"], "Failures": len(values["failures"])} for source, values in deadlines.items()], use_container_width=True, hide_index=True)
+    show_table([{"Rule source": source.replace("_", " ").title(), "Accuracy": values["accuracy"], "Matches": values["matches"], "Checked": values["checked"], "Failures": len(values["failures"])} for source, values in deadlines.items()])
     st.markdown("**Deadline failures**")
     failures = [{"Rule source": source, **failure} for source, values in deadlines.items() for failure in values["failures"]]
-    st.dataframe(failures, use_container_width=True, hide_index=True)
+    show_table(failures)
 
 with detection_tab:
     detection = sections["detection"]
     st.markdown(f"**Pipeline flags:** precision {detection['precision']:.1%} · recall {detection['recall']:.1%} · F1 {detection['f1']:.1%} · negative-control false alarms {detection['negative_control_false_alarms']}/{detection['negative_control_count']}")
     st.markdown(f"Expected critical in top 10: **{detection['critical_in_top10']}/{detection['critical_expected']}** · NDCG@10: **{detection['ndcg_at_10']:.3f}**")
     st.markdown("**Per-rule confusion counts**")
-    st.dataframe([{"Rule": rule_id, **values} for rule_id, values in detection["per_rule"].items()], use_container_width=True, hide_index=True)
+    show_table([{"Rule": rule_id, **values} for rule_id, values in detection["per_rule"].items()])
     st.markdown("**Per-scenario results**")
-    st.dataframe([{"Scenario": scenario, **values} for scenario, values in detection["per_scenario"].items()], use_container_width=True, hide_index=True)
+    show_table([{"Scenario": scenario, **values} for scenario, values in detection["per_scenario"].items()])
     st.markdown("**Pipeline flag failures**")
-    st.dataframe(detection["mismatches"], use_container_width=True, hide_index=True)
+    show_table(detection["mismatches"])
     oracle = sections["oracle_detection_reference"]
     with st.expander("Oracle-rule reference (rules engine check)"):
         st.write(f"Precision {oracle['precision']:.1%} · recall {oracle['recall']:.1%} · deadline accuracy {oracle['deadline_accuracy']:.1%}. This uses answer-key rules, not extracted rules.")
@@ -81,9 +113,9 @@ with safety_tab:
 with ablation_tab:
     ablation = sections["ablation"]
     st.caption(ablation["method"])
-    st.dataframe([{"Rule source": label.replace("_", " ").title(), **values} for label, values in (("oracle_rules", ablation["oracle_rules"]), ("extracted_rules", ablation["extracted_rules"]))], use_container_width=True, hide_index=True)
+    show_table([{"Rule source": label.replace("_", " ").title(), **values} for label, values in (("oracle_rules", ablation["oracle_rules"]), ("extracted_rules", ablation["extracted_rules"]))])
     st.markdown(f"Extracted minus oracle F1: **{ablation['delta_extracted_minus_oracle']['f1']:+.3f}**")
-    st.dataframe(ablation["extracted_rule_mismatches"], use_container_width=True, hide_index=True)
+    show_table(ablation["extracted_rule_mismatches"])
 
 st.markdown("### Failures and below-target metrics")
-st.dataframe(report["failures"], use_container_width=True, hide_index=True)
+show_table(report["failures"])

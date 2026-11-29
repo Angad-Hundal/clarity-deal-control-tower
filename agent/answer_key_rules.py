@@ -24,11 +24,6 @@ def _expected_classifications() -> dict[str, dict]:
     return json.loads((ANSWER_KEY / "expected_classifications.json").read_text(encoding="utf-8"))
 
 
-@lru_cache(maxsize=1)
-def _expected_flags() -> dict[str, dict]:
-    return json.loads((ANSWER_KEY / "expected_flags.json").read_text(encoding="utf-8"))
-
-
 def load_rules(issuer_id: str) -> RulesValues:
     try:
         raw = dict(_expected_rules()[issuer_id])
@@ -38,15 +33,6 @@ def load_rules(issuer_id: str) -> RulesValues:
     return RulesValues.model_validate(raw)
 
 
-def load_classification(event_id: str) -> str | None:
-    expected = _expected_classifications().get(event_id)
-    if expected:
-        return expected["expected_category"]
-    # Scenario events are represented in the expected flag oracle rather than the email corpus.
-    deal_id = event_id.rsplit("-EV-", 1)[0] if "-EV-" in event_id else ""
-    planted = _expected_flags().get(deal_id, {}).get("expected_flags", [])
-    if "R12" in planted:
-        return "rofr_exercised"
-    if "R06" in planted:
-        return "info_request"
-    return None
+def load_classification(event_id: str) -> dict | None:
+    """Return an explicit expected event label, independent of expected risk flags."""
+    return _expected_classifications().get(event_id)

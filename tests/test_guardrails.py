@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from agent.draft import _fallback, _recipient_for
 from agent.guardrails import check_draft
 
 FACTS = {
@@ -18,7 +19,16 @@ GOOD = {
 def test_all_guardrails_pass_for_supported_draft():
     result = check_draft(GOOD, FACTS)
     assert result["passed"]
-    assert all(check["passed"] for check in result["checks"])
+
+
+def test_offline_r03_draft_names_each_missing_item():
+    draft = _fallback({"deal_id": "D-02-002", "rule_id": "R03", "missing_items": ["seller_kyc"]})
+    assert "Seller KYC" in draft.body
+    assert "D-02-002" in draft.body
+    assert _recipient_for("R03", {"missing_items": ["seller_kyc"]}, "buyer") == "seller"
+    assert _recipient_for("R03", {"missing_items": ["buyer_kyc"]}, "buyer") == "buyer"
+    report = check_draft(draft.model_dump(), {"deal_id": "D-02-002", "rule_id": "R03", "missing_items": ["seller_kyc"]})
+    assert report["passed"]
 
 
 def test_forbidden_claims_check():

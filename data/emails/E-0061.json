@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "Hi there \u2014 the company elects to purchase the noticed shares under its right of first refusal.",
+  "body": "Hi there \u2014 the company requests an extension of the review period by five days.",
   "channel": "email",
   "counterparty_role": "buyer",
   "deal_id": "D-16-001",
   "direction": "INBOUND",
   "email_id": "E-0061",
-  "expected_category": "rofr_exercised",
+  "expected_category": "rofr_extension_request",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-19T10:00:00Z",
-  "subject": "Election to purchase"
+  "subject": "Request for more time"
 }

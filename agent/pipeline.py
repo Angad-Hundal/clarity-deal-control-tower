@@ -132,7 +132,9 @@ def run_pipeline(as_of: date, mode: str | None = None) -> dict:
         _extract_stale_rules(conn, stats)
         _classify_pending(conn, stats)
 
-        open_ids = [row[0] for row in conn.execute("SELECT deal_id FROM deals WHERE stage NOT IN ('SETTLED','ROFR_EXERCISED','CANCELLED') ORDER BY deal_id").fetchall()]
+        # ROFR_EXERCISED is terminal for transfer progression, but remains
+        # actionable for a confirmed R12 flag and its review record.
+        open_ids = [row[0] for row in conn.execute("SELECT deal_id FROM deals WHERE stage NOT IN ('SETTLED','CANCELLED') ORDER BY deal_id").fetchall()]
         contexts: dict[str, object] = {}
         evaluated: dict[str, list[Flag]] = {}
         for deal_id in open_ids:

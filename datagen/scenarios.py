@@ -10,7 +10,7 @@ from datagen.reference_dates import add_period, find_notice_date, rofr_deadline
 SCENARIO_COUNTS = {
     "S01": 3, "S02": 2, "S03": 3, "S04": 3, "S05": 2, "S06": 2,
     "S07": 2, "S08": 3, "S09": 3, "S10": 3, "S11": 2, "S12": 3,
-    "S13": 25, "S14": 2, "S15": 2, "S16": 2,
+    "S13": 25, "S14": 2, "S15": 2, "S16": 2, "S17": 2,
 }
 
 
@@ -88,7 +88,8 @@ def _builder(scenario_id: str):
         elif scenario_id == "S05":
             flags, tier = ["R07"], "HIGH"
         elif scenario_id == "S06":
-            events = [{"occurred_at":(as_of - timedelta(days=1)).isoformat(),"direction":"INBOUND","channel":"email","counterparty_role":"issuer","subject":"ROFR election","body":"The Company elects to purchase all noticed shares under its right of first refusal."}]
+            stage, stage_entered = "ROFR_EXERCISED", as_of - timedelta(days=1)
+            events = [{"occurred_at":(as_of - timedelta(days=1)).isoformat(),"direction":"INBOUND","channel":"email","counterparty_role":"issuer","subject":"ROFR election","body":"The Company elects to purchase all noticed shares under its right of first refusal.","expected_category":"rofr_exercised","needs_human":False,"confirmed":True}]
             flags, tier = ["R12"], "CRITICAL"
         elif scenario_id == "S07":
             notice_date = as_of - timedelta(days=10)
@@ -114,11 +115,13 @@ def _builder(scenario_id: str):
             expected_deadline = deadline.isoformat()
             flags, tier = ["R11"], "HIGH"
         elif scenario_id == "S12":
-            events = [{"occurred_at":_business_days_back(as_of, 4).isoformat(),"direction":"INBOUND","channel":"email","counterparty_role":"issuer","subject":"Information requested","body":"Please provide the updated ownership ledger and transfer form."}]
+            events = [{"occurred_at":_business_days_back(as_of, 4).isoformat(),"direction":"INBOUND","channel":"email","counterparty_role":"issuer","subject":"Information requested","body":"Please provide the updated ownership ledger and transfer form.","expected_category":"info_request"}]
             flags, tier = ["R06"], "HIGH"
         elif scenario_id == "S15":
             rules["rules_status"] = "NEEDS_REVIEW"
-            flags, tier = ["R13"], "NEEDS_REVIEW"
+            # The issuer warning is represented once per issuer in the UI,
+            # not duplicated as an alarm on every healthy deal.
+            flags, tier = [], "LOW"
         elif scenario_id == "S16":
             flags, tier = ["R01"], "MEDIUM"
             stage_entered = as_of - timedelta(days=3)

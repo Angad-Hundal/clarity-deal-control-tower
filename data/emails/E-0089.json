@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "I am out of the office and will respond when I return.\n\n----- Original Message -----\nThanks for the update.",
+  "body": "Please provide the updated ownership ledger and signed transfer notice.\n\n----- Original Message -----\nThanks for the update.",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-11-001",
+  "deal_id": "D-10-002",
   "direction": "INBOUND",
   "email_id": "E-0089",
-  "expected_category": "out_of_office",
+  "expected_category": "info_request",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-15T10:00:00Z",
-  "subject": "Automatic reply"
+  "subject": "Additional information"
 }

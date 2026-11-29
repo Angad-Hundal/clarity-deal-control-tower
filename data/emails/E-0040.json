@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "The Company requests an extension of the review period by five days.",
+  "body": "We acknowledge receipt of the transfer notice.",
   "channel": "email",
   "counterparty_role": "buyer",
   "deal_id": "D-13-009",
   "direction": "INBOUND",
   "email_id": "E-0040",
-  "expected_category": "rofr_extension_request",
+  "expected_category": "acknowledgement",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-16T10:00:00Z",
-  "subject": "Request for more time"
+  "subject": "Receipt confirmed"
 }

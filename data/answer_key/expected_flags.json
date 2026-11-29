@@ -413,18 +413,14 @@
   },
   "D-15-001": {
     "expected_deadline": "2026-12-21",
-    "expected_flags": [
-      "R13"
-    ],
-    "expected_tier": "NEEDS_REVIEW",
+    "expected_flags": [],
+    "expected_tier": "LOW",
     "scenario_id": "S15"
   },
   "D-15-002": {
     "expected_deadline": "2026-12-21",
-    "expected_flags": [
-      "R13"
-    ],
-    "expected_tier": "NEEDS_REVIEW",
+    "expected_flags": [],
+    "expected_tier": "LOW",
     "scenario_id": "S15"
   },
   "D-16-001": {
@@ -442,5 +438,17 @@
     ],
     "expected_tier": "MEDIUM",
     "scenario_id": "S16"
+  },
+  "D-17-001": {
+    "expected_deadline": "2026-12-21",
+    "expected_flags": [],
+    "expected_tier": "LOW",
+    "scenario_id": "S17"
+  },
+  "D-17-002": {
+    "expected_deadline": "2026-12-21",
+    "expected_flags": [],
+    "expected_tier": "LOW",
+    "scenario_id": "S17"
   }
 }

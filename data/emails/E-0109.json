@@ -3,7 +3,7 @@
   "body": "Hi there \u2014 i have signed the agreement and returned the completed copy.",
   "channel": "email",
   "counterparty_role": "buyer",
-  "deal_id": "D-13-016",
+  "deal_id": "D-13-014",
   "direction": "INBOUND",
   "email_id": "E-0109",
   "expected_category": "signature_completed",

@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "Could you clarify which version of the transfer form is required?",
+  "body": "We acknowledge receipt of the transfer notice.",
   "channel": "email",
   "counterparty_role": "buyer",
-  "deal_id": "D-15-001",
+  "deal_id": "D-14-001",
   "direction": "INBOUND",
   "email_id": "E-0121",
-  "expected_category": "question",
+  "expected_category": "acknowledgement",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-12-01T10:00:00Z",
-  "subject": "Question about transfer"
+  "subject": "Receipt confirmed"
 }

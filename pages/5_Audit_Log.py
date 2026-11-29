@@ -32,5 +32,5 @@ if chain == (True, None):
 else:
     st.error(f"Chain integrity: ❌ invalid at sequence {chain[1]}")
 st.caption(f"Showing {len(rows)} matching records (up to 2,000). Integrity check covers the full log.")
-st.dataframe(rows, use_container_width=True, hide_index=True)
+st.dataframe(rows, width="stretch", hide_index=True)
 st.download_button("Export audit CSV", data=audit_csv(rows), file_name="audit-log.csv", mime="text/csv")

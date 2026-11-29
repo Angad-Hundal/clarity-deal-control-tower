@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "We acknowledge receipt of the transfer notice.",
+  "body": "Just checking in on the transfer process. Please let us know if anything is needed.",
   "channel": "email",
   "counterparty_role": "issuer",
   "deal_id": "D-10-001",
   "direction": "INBOUND",
   "email_id": "E-0024",
-  "expected_category": "acknowledgement",
+  "expected_category": "other",
   "injection_suspected": false,
   "needs_human": false,
-  "occurred_at": "2026-11-08T10:00:00Z",
-  "subject": "Receipt confirmed"
+  "occurred_at": "2026-11-12T10:00:00Z",
+  "subject": "Checking in"
 }

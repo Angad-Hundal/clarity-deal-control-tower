@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "The Company elects to purchase the noticed shares under its right of first refusal.",
+  "body": "Please provide the updated ownership ledger and signed transfer notice.",
   "channel": "email",
   "counterparty_role": "issuer",
   "deal_id": "D-07-002",
   "direction": "INBOUND",
   "email_id": "E-0017",
-  "expected_category": "rofr_exercised",
+  "expected_category": "info_request",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-15T10:00:00Z",
-  "subject": "Election to purchase"
+  "subject": "Additional information"
 }

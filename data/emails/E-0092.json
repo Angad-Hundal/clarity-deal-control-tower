@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "Just checking in on the transfer process. Please let us know if anything is needed.",
+  "body": "Could you clarify which version of the transfer form is required?",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-12-002",
+  "deal_id": "D-11-002",
   "direction": "INBOUND",
   "email_id": "E-0092",
-  "expected_category": "other",
+  "expected_category": "question",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-12T10:00:00Z",
-  "subject": "Checking in"
+  "subject": "Question about transfer"
 }

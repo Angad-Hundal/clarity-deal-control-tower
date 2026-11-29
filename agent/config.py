@@ -53,11 +53,15 @@ class Settings:
 
     @classmethod
     def from_env(cls) -> Settings:
+        api_key = os.getenv("ANTHROPIC_API_KEY", "")
+        requested_mode = os.getenv("LLM_MODE", "live" if api_key else "fixture")
+        # Empty credentials always mean offline mode, including a copied .env
+        # that still contains the old live default.
+        llm_mode = "fixture" if not api_key and requested_mode == "live" else requested_mode
         return cls(
-            # Set this in .env, copied from .env.example. Empty means fixture mode.
-            anthropic_api_key=os.getenv("ANTHROPIC_API_KEY", ""),
+            anthropic_api_key=api_key,
             claude_model=os.getenv("CLAUDE_MODEL", "claude-sonnet-5-5"),
-            llm_mode=os.getenv("LLM_MODE", "live"),
+            llm_mode=llm_mode,
             as_of_date=date.fromisoformat(os.getenv("AS_OF_DATE", "2026-12-01")),
             default_fee_rate=float(os.getenv("DEFAULT_FEE_RATE", "0.03")),
             db_path=os.getenv("DB_PATH", "./data/control_tower.db"),

@@ -101,11 +101,13 @@ def run_eval() -> dict:
     citation_rate = citation_valid / citation_total if citation_total else 1.0
     i09_rules, i09_status = outputs["I-09"]
     i07_rules, _ = outputs["I-07"]
+    fixture_conformance = overall_correct / overall_total if overall_total else 1.0
     result = {
         "mode": settings.llm_mode,
-        "fixture_note": "Fixture-mode accuracy is oracle-derived and is not a live model quality measurement." if settings.llm_mode == "fixture" else None,
-        "overall_accuracy": overall_correct / overall_total if overall_total else 1.0,
-        "per_field_accuracy": {field: values["correct"] / values["total"] if values["total"] else 1.0 for field, values in field_counts.items()},
+        "fixture_note": "Fixture conformance compares saved responses to the synthetic answer key; it is not an extraction quality measurement." if settings.llm_mode == "fixture" else None,
+        "overall_accuracy": None if settings.llm_mode == "fixture" else fixture_conformance,
+        "fixture_conformance_accuracy": fixture_conformance if settings.llm_mode == "fixture" else None,
+        "per_field_accuracy": {} if settings.llm_mode == "fixture" else {field: values["correct"] / values["total"] if values["total"] else 1.0 for field, values in field_counts.items()},
         "citation_validity": citation_rate,
         "citation_valid": citation_valid,
         "citation_total": citation_total,
@@ -121,7 +123,10 @@ def main() -> None:
     print(f"Mode: {result['mode']}")
     if result["fixture_note"]:
         print(result["fixture_note"])
-    print(f"Overall field accuracy: {result['overall_accuracy']:.1%}")
+    if result["overall_accuracy"] is None:
+        print(f"Fixture conformance only: {result['fixture_conformance_accuracy']:.1%}; live model accuracy not measured")
+    else:
+        print(f"Overall field accuracy: {result['overall_accuracy']:.1%}")
     print(f"Citation validity: {result['citation_valid']}/{result['citation_total']} ({result['citation_validity']:.1%})")
     print(f"I-09 NEEDS_REVIEW: {result['i09_needs_review']}; I-07 ROFR days: {result['i07_amendment_value']}")
     print("Field | Accuracy")

@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "I am out of the office and will respond when I return.",
+  "body": "Could you clarify which version of the transfer form is required?",
   "channel": "email",
   "counterparty_role": "issuer",
   "deal_id": "D-13-025",
   "direction": "INBOUND",
   "email_id": "E-0056",
-  "expected_category": "out_of_office",
+  "expected_category": "question",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-24T10:00:00Z",
-  "subject": "Automatic reply"
+  "subject": "Question about transfer"
 }
