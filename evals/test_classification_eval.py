@@ -53,6 +53,10 @@ def run_eval() -> dict:
         }
         for category, counts in labels.items()
     }
+    confusion_labels = sorted({category for pair in predictions for category in pair if category is not None} | {"NEEDS_REVIEW"})
+    confusion = {expected: {actual: 0 for actual in confusion_labels} for expected in confusion_labels}
+    for expected, actual in predictions:
+        confusion[expected][actual or "NEEDS_REVIEW"] += 1
     return {
         "mode": settings.llm_mode,
         "fixture_note": "Fixture-mode classifications are answer-key-derived and do not measure live model performance." if settings.llm_mode == "fixture" else None,
@@ -61,6 +65,7 @@ def run_eval() -> dict:
         "needs_review": needs_review,
         "ambiguous_waived_false_positives": ambiguous_waiver_fp,
         "per_category": per_category,
+        "confusion_matrix": [{"expected": expected, **counts} for expected, counts in confusion.items()],
         "mismatches": mismatches,
     }
 
