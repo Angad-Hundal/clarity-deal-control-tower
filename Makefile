@@ -8,7 +8,7 @@ done)
 
 PYTHON := .venv/bin/python
 
-.PHONY: setup reset seed test lint
+.PHONY: setup reset seed extract test lint
 
 setup:
 	@test -n "$(PYTHON_BOOTSTRAP)" || (echo "Python 3.11+ is required" && exit 1)
@@ -21,6 +21,10 @@ reset:
 
 seed: reset
 	$(PYTHON) -m datagen.generate --seed 42 --as-of 2026-12-01
+
+extract:
+	$(PYTHON) -m agent.extract
+	$(PYTHON) -m agent.classify
 
 test:
 	$(PYTHON) -m pytest

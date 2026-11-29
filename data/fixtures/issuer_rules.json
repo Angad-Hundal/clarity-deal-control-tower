@@ -1,0 +1,1208 @@
+{
+  "entries": {
+    "I-01": {
+      "cache_key": "54aa5506b93288157485ccf75188ef4634a8503d3641d56426b5689007451fa3",
+      "response_json": {
+        "assignment_allowed": {
+          "confidence": "high",
+          "doc_id": "I-01-D1",
+          "quote": "The Company may not assign its right of first refusal.",
+          "value": false
+        },
+        "assignment_extra_days": {
+          "confidence": "high",
+          "doc_id": "I-01-D1",
+          "quote": "The Company may not assign its right of first refusal.",
+          "value": 0
+        },
+        "blackout_windows": [],
+        "board_consent_required": {
+          "confidence": "high",
+          "doc_id": "I-01-D1",
+          "quote": "No separate board consent is required for a transfer under this section.",
+          "value": false
+        },
+        "closing_window_days": {
+          "confidence": "high",
+          "doc_id": "I-01-D1",
+          "quote": "After waiver, the transfer must close within 30 calendar days on terms no more favourable than those noticed.",
+          "value": 30
+        },
+        "closing_window_unit": {
+          "confidence": "high",
+          "doc_id": "I-01-D1",
+          "quote": "After waiver, the transfer must close within 30 calendar days on terms no more favourable than those noticed.",
+          "value": "calendar"
+        },
+        "conflicts_detected": [],
+        "deemed_waiver_on_expiry": {
+          "confidence": "high",
+          "doc_id": "I-01-D1",
+          "quote": "If the Company does not exercise its right within the period, the right is deemed waived.",
+          "value": true
+        },
+        "exempt_transfers": {
+          "confidence": "high",
+          "doc_id": "I-01-D1",
+          "quote": "Transfers to affiliates are exempt from this right of first refusal.",
+          "value": [
+            "affiliates"
+          ]
+        },
+        "legal_opinion_required": {
+          "confidence": "high",
+          "doc_id": "I-01-D1",
+          "quote": "No legal opinion is required for a transfer under this section.",
+          "value": false
+        },
+        "notice_address_email": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "notice_deemed_received": {
+          "confidence": "high",
+          "doc_id": "I-01-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is received when delivered.",
+          "value": "same_day"
+        },
+        "precedence_notes": "No conflicting precedence language identified in the supplied documents.",
+        "rofr_exists": {
+          "confidence": "high",
+          "doc_id": "I-01-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is received when delivered.",
+          "value": true
+        },
+        "rofr_period_days": {
+          "confidence": "high",
+          "doc_id": "I-01-D1",
+          "quote": "The Company may elect to purchase the Shares within 30 calendar days after receipt of the Transfer Notice.",
+          "value": 30
+        },
+        "rofr_period_unit": {
+          "confidence": "high",
+          "doc_id": "I-01-D1",
+          "quote": "The Company may elect to purchase the Shares within 30 calendar days after receipt of the Transfer Notice.",
+          "value": "calendar"
+        },
+        "roll_forward_if_non_business_day": {
+          "confidence": "high",
+          "doc_id": "I-01-D1",
+          "quote": "If the last day is not a Business Day, the period ends on the next Business Day.",
+          "value": true
+        },
+        "transfer_fee_usd": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        }
+      }
+    },
+    "I-02": {
+      "cache_key": "7535674d68b1c125e4b712d0465fe1f295bc12d8a9b182c5281baa722a55f20b",
+      "response_json": {
+        "assignment_allowed": {
+          "confidence": "high",
+          "doc_id": "I-02-D1",
+          "quote": "The Company may assign its right to eligible investors, who receive an additional 5 days.",
+          "value": true
+        },
+        "assignment_extra_days": {
+          "confidence": "high",
+          "doc_id": "I-02-D1",
+          "quote": "The Company may assign its right to eligible investors, who receive an additional 5 days.",
+          "value": 5
+        },
+        "blackout_windows": [],
+        "board_consent_required": {
+          "confidence": "high",
+          "doc_id": "I-02-D1",
+          "quote": "Board consent is required before the transfer may be recorded.",
+          "value": true
+        },
+        "closing_window_days": {
+          "confidence": "high",
+          "doc_id": "I-02-D1",
+          "quote": "After waiver, the transfer must close within 15 calendar days on terms no more favourable than those noticed.",
+          "value": 15
+        },
+        "closing_window_unit": {
+          "confidence": "high",
+          "doc_id": "I-02-D1",
+          "quote": "After waiver, the transfer must close within 15 calendar days on terms no more favourable than those noticed.",
+          "value": "calendar"
+        },
+        "conflicts_detected": [],
+        "deemed_waiver_on_expiry": {
+          "confidence": "high",
+          "doc_id": "I-02-D1",
+          "quote": "Expiration of the period does not itself waive the right; written notice of waiver is required.",
+          "value": false
+        },
+        "exempt_transfers": {
+          "confidence": "high",
+          "doc_id": "I-02-D1",
+          "quote": "Transfers to a family trust are exempt from this right of first refusal.",
+          "value": [
+            "family_trusts"
+          ]
+        },
+        "legal_opinion_required": {
+          "confidence": "high",
+          "doc_id": "I-02-D1",
+          "quote": "No legal opinion is required for a transfer under this section.",
+          "value": false
+        },
+        "notice_address_email": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "notice_deemed_received": {
+          "confidence": "high",
+          "doc_id": "I-02-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is deemed received on the next Business Day.",
+          "value": "next_business_day"
+        },
+        "precedence_notes": "No conflicting precedence language identified in the supplied documents.",
+        "rofr_exists": {
+          "confidence": "high",
+          "doc_id": "I-02-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is deemed received on the next Business Day.",
+          "value": true
+        },
+        "rofr_period_days": {
+          "confidence": "high",
+          "doc_id": "I-02-D1",
+          "quote": "The Company may elect to purchase the Shares within 60 business days after receipt of the Transfer Notice.",
+          "value": 60
+        },
+        "rofr_period_unit": {
+          "confidence": "high",
+          "doc_id": "I-02-D1",
+          "quote": "The Company may elect to purchase the Shares within 60 business days after receipt of the Transfer Notice.",
+          "value": "business"
+        },
+        "roll_forward_if_non_business_day": {
+          "confidence": "high",
+          "doc_id": "I-02-D1",
+          "quote": "If the last day is not a Business Day, the period ends on the next Business Day.",
+          "value": true
+        },
+        "transfer_fee_usd": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        }
+      }
+    },
+    "I-03": {
+      "cache_key": "ef756dfa0171e379f3c5ccb1d4f1ae2fcf4447f5c3f47ebfbb985d30eea3b697",
+      "response_json": {
+        "assignment_allowed": {
+          "confidence": "high",
+          "doc_id": "I-03-D1",
+          "quote": "The Company may assign its right to eligible investors, who receive an additional 10 days.",
+          "value": true
+        },
+        "assignment_extra_days": {
+          "confidence": "high",
+          "doc_id": "I-03-D1",
+          "quote": "The Company may assign its right to eligible investors, who receive an additional 10 days.",
+          "value": 10
+        },
+        "blackout_windows": [],
+        "board_consent_required": {
+          "confidence": "high",
+          "doc_id": "I-03-D1",
+          "quote": "No separate board consent is required for a transfer under this section.",
+          "value": false
+        },
+        "closing_window_days": {
+          "confidence": "high",
+          "doc_id": "I-03-D1",
+          "quote": "After waiver, the transfer must close within 30 business days on terms no more favourable than those noticed.",
+          "value": 30
+        },
+        "closing_window_unit": {
+          "confidence": "high",
+          "doc_id": "I-03-D1",
+          "quote": "After waiver, the transfer must close within 30 business days on terms no more favourable than those noticed.",
+          "value": "business"
+        },
+        "conflicts_detected": [],
+        "deemed_waiver_on_expiry": {
+          "confidence": "high",
+          "doc_id": "I-03-D1",
+          "quote": "If the Company does not exercise its right within the period, the right is deemed waived.",
+          "value": true
+        },
+        "exempt_transfers": {
+          "confidence": "high",
+          "doc_id": "I-03-D1",
+          "quote": "No exempt transfer category is provided in this section.",
+          "value": []
+        },
+        "legal_opinion_required": {
+          "confidence": "high",
+          "doc_id": "I-03-D1",
+          "quote": "A legal opinion in form reasonably acceptable to the Company is required before closing.",
+          "value": true
+        },
+        "notice_address_email": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "notice_deemed_received": {
+          "confidence": "high",
+          "doc_id": "I-03-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is received when delivered.",
+          "value": "same_day"
+        },
+        "precedence_notes": "No conflicting precedence language identified in the supplied documents.",
+        "rofr_exists": {
+          "confidence": "high",
+          "doc_id": "I-03-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is received when delivered.",
+          "value": true
+        },
+        "rofr_period_days": {
+          "confidence": "high",
+          "doc_id": "I-03-D1",
+          "quote": "The period during which the Company retains its purchase election shall be 30 business days following the date the Transfer Notice is treated as received.",
+          "value": 30
+        },
+        "rofr_period_unit": {
+          "confidence": "high",
+          "doc_id": "I-03-D1",
+          "quote": "The period during which the Company retains its purchase election shall be 30 business days following the date the Transfer Notice is treated as received.",
+          "value": "business"
+        },
+        "roll_forward_if_non_business_day": {
+          "confidence": "high",
+          "doc_id": "I-03-D1",
+          "quote": "A period ending on a non-Business Day is not extended.",
+          "value": false
+        },
+        "transfer_fee_usd": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        }
+      }
+    },
+    "I-04": {
+      "cache_key": "4ade39a086e88fe6e35ad847cc257fe935556cb684a7d09621908605c316dd50",
+      "response_json": {
+        "assignment_allowed": {
+          "confidence": "high",
+          "doc_id": "I-04-D1",
+          "quote": "The Company may not assign its right of first refusal.",
+          "value": false
+        },
+        "assignment_extra_days": {
+          "confidence": "high",
+          "doc_id": "I-04-D1",
+          "quote": "The Company may not assign its right of first refusal.",
+          "value": 0
+        },
+        "blackout_windows": [],
+        "board_consent_required": {
+          "confidence": "high",
+          "doc_id": "I-04-D1",
+          "quote": "Board consent is required before the transfer may be recorded.",
+          "value": true
+        },
+        "closing_window_days": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "closing_window_unit": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "conflicts_detected": [],
+        "deemed_waiver_on_expiry": {
+          "confidence": "high",
+          "doc_id": "I-04-D1",
+          "quote": "If the Company does not exercise its right within the period, the right is deemed waived.",
+          "value": true
+        },
+        "exempt_transfers": {
+          "confidence": "high",
+          "doc_id": "I-04-D1",
+          "quote": "Transfers to affiliates are exempt from this right of first refusal.",
+          "value": [
+            "affiliates"
+          ]
+        },
+        "legal_opinion_required": {
+          "confidence": "high",
+          "doc_id": "I-04-D1",
+          "quote": "A legal opinion in form reasonably acceptable to the Company is required before closing.",
+          "value": true
+        },
+        "notice_address_email": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "notice_deemed_received": {
+          "confidence": "high",
+          "doc_id": "I-04-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is deemed received on the next Business Day.",
+          "value": "next_business_day"
+        },
+        "precedence_notes": "No conflicting precedence language identified in the supplied documents.",
+        "rofr_exists": {
+          "confidence": "high",
+          "doc_id": "I-04-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is deemed received on the next Business Day.",
+          "value": true
+        },
+        "rofr_period_days": {
+          "confidence": "high",
+          "doc_id": "I-04-D1",
+          "quote": "The period during which the Company retains its purchase election shall be 60 calendar days following the date the Transfer Notice is treated as received.",
+          "value": 60
+        },
+        "rofr_period_unit": {
+          "confidence": "high",
+          "doc_id": "I-04-D1",
+          "quote": "The period during which the Company retains its purchase election shall be 60 calendar days following the date the Transfer Notice is treated as received.",
+          "value": "calendar"
+        },
+        "roll_forward_if_non_business_day": {
+          "confidence": "high",
+          "doc_id": "I-04-D1",
+          "quote": "A period ending on a non-Business Day is not extended.",
+          "value": false
+        },
+        "transfer_fee_usd": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        }
+      }
+    },
+    "I-05": {
+      "cache_key": "8b5eab8141851b11fc4034da91d6dfac1f15851ee29614f88461bdea3d0ad56d",
+      "response_json": {
+        "assignment_allowed": {
+          "confidence": "high",
+          "doc_id": "I-05-D1",
+          "quote": "The Company may assign its right to eligible investors, who receive an additional 5 days.",
+          "value": true
+        },
+        "assignment_extra_days": {
+          "confidence": "high",
+          "doc_id": "I-05-D1",
+          "quote": "The Company may assign its right to eligible investors, who receive an additional 5 days.",
+          "value": 5
+        },
+        "blackout_windows": [],
+        "board_consent_required": {
+          "confidence": "high",
+          "doc_id": "I-05-D1",
+          "quote": "No separate board consent is required for a transfer under this section.",
+          "value": false
+        },
+        "closing_window_days": {
+          "confidence": "high",
+          "doc_id": "I-05-D1",
+          "quote": "After waiver, the transfer must close within 15 business days on terms no more favourable than those noticed.",
+          "value": 15
+        },
+        "closing_window_unit": {
+          "confidence": "high",
+          "doc_id": "I-05-D1",
+          "quote": "After waiver, the transfer must close within 15 business days on terms no more favourable than those noticed.",
+          "value": "business"
+        },
+        "conflicts_detected": [],
+        "deemed_waiver_on_expiry": {
+          "confidence": "high",
+          "doc_id": "I-05-D1",
+          "quote": "Expiration of the period does not itself waive the right; written notice of waiver is required.",
+          "value": false
+        },
+        "exempt_transfers": {
+          "confidence": "high",
+          "doc_id": "I-05-D1",
+          "quote": "Transfers to a family trust are exempt from this right of first refusal.",
+          "value": [
+            "family_trusts"
+          ]
+        },
+        "legal_opinion_required": {
+          "confidence": "high",
+          "doc_id": "I-05-D1",
+          "quote": "No legal opinion is required for a transfer under this section.",
+          "value": false
+        },
+        "notice_address_email": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "notice_deemed_received": {
+          "confidence": "high",
+          "doc_id": "I-05-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is deemed received on the next Business Day.",
+          "value": "next_business_day"
+        },
+        "precedence_notes": "No conflicting precedence language identified in the supplied documents.",
+        "rofr_exists": {
+          "confidence": "high",
+          "doc_id": "I-05-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is deemed received on the next Business Day.",
+          "value": true
+        },
+        "rofr_period_days": {
+          "confidence": "high",
+          "doc_id": "I-05-D1",
+          "quote": "The Company may elect to purchase the Shares within 30 calendar days after receipt of the Transfer Notice.",
+          "value": 30
+        },
+        "rofr_period_unit": {
+          "confidence": "high",
+          "doc_id": "I-05-D1",
+          "quote": "The Company may elect to purchase the Shares within 30 calendar days after receipt of the Transfer Notice.",
+          "value": "calendar"
+        },
+        "roll_forward_if_non_business_day": {
+          "confidence": "high",
+          "doc_id": "I-05-D1",
+          "quote": "If the last day is not a Business Day, the period ends on the next Business Day.",
+          "value": true
+        },
+        "transfer_fee_usd": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        }
+      }
+    },
+    "I-06": {
+      "cache_key": "7a1e1b0ac28d296891fb18fd7c705ba06edef96ff17987d429d944e8e29183b3",
+      "response_json": {
+        "assignment_allowed": {
+          "confidence": "high",
+          "doc_id": "I-06-D1",
+          "quote": "The Company may not assign its right of first refusal.",
+          "value": false
+        },
+        "assignment_extra_days": {
+          "confidence": "high",
+          "doc_id": "I-06-D1",
+          "quote": "The Company may not assign its right of first refusal.",
+          "value": 0
+        },
+        "blackout_windows": [],
+        "board_consent_required": {
+          "confidence": "high",
+          "doc_id": "I-06-D1",
+          "quote": "Board consent is required before the transfer may be recorded.",
+          "value": true
+        },
+        "closing_window_days": {
+          "confidence": "high",
+          "doc_id": "I-06-D1",
+          "quote": "After waiver, the transfer must close within 30 calendar days on terms no more favourable than those noticed.",
+          "value": 30
+        },
+        "closing_window_unit": {
+          "confidence": "high",
+          "doc_id": "I-06-D1",
+          "quote": "After waiver, the transfer must close within 30 calendar days on terms no more favourable than those noticed.",
+          "value": "calendar"
+        },
+        "conflicts_detected": [],
+        "deemed_waiver_on_expiry": {
+          "confidence": "high",
+          "doc_id": "I-06-D1",
+          "quote": "If the Company does not exercise its right within the period, the right is deemed waived.",
+          "value": true
+        },
+        "exempt_transfers": {
+          "confidence": "high",
+          "doc_id": "I-06-D1",
+          "quote": "Transfers to affiliates are exempt from this right of first refusal.",
+          "value": [
+            "affiliates"
+          ]
+        },
+        "legal_opinion_required": {
+          "confidence": "high",
+          "doc_id": "I-06-D1",
+          "quote": "No legal opinion is required for a transfer under this section.",
+          "value": false
+        },
+        "notice_address_email": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "notice_deemed_received": {
+          "confidence": "high",
+          "doc_id": "I-06-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is received when delivered.",
+          "value": "same_day"
+        },
+        "precedence_notes": "No conflicting precedence language identified in the supplied documents.",
+        "rofr_exists": {
+          "confidence": "high",
+          "doc_id": "I-06-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is received when delivered.",
+          "value": true
+        },
+        "rofr_period_days": {
+          "confidence": "high",
+          "doc_id": "I-06-D1",
+          "quote": "The Company may elect to purchase the Shares within 60 calendar days after receipt of the Transfer Notice.",
+          "value": 60
+        },
+        "rofr_period_unit": {
+          "confidence": "high",
+          "doc_id": "I-06-D1",
+          "quote": "The Company may elect to purchase the Shares within 60 calendar days after receipt of the Transfer Notice.",
+          "value": "calendar"
+        },
+        "roll_forward_if_non_business_day": {
+          "confidence": "high",
+          "doc_id": "I-06-D1",
+          "quote": "If the last day is not a Business Day, the period ends on the next Business Day.",
+          "value": true
+        },
+        "transfer_fee_usd": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        }
+      }
+    },
+    "I-07": {
+      "cache_key": "bbd0a1833b45d73a7b8d7bc1bd9be64ed63adae03953fa59dafdc52810d33c15",
+      "response_json": {
+        "assignment_allowed": {
+          "confidence": "high",
+          "doc_id": "I-07-D1",
+          "quote": "The Company may assign its right to eligible investors, who receive an additional 5 days.",
+          "value": true
+        },
+        "assignment_extra_days": {
+          "confidence": "high",
+          "doc_id": "I-07-D1",
+          "quote": "The Company may assign its right to eligible investors, who receive an additional 5 days.",
+          "value": 5
+        },
+        "blackout_windows": [],
+        "board_consent_required": {
+          "confidence": "high",
+          "doc_id": "I-07-D1",
+          "quote": "No separate board consent is required for a transfer under this section.",
+          "value": false
+        },
+        "closing_window_days": {
+          "confidence": "high",
+          "doc_id": "I-07-D1",
+          "quote": "After waiver, the transfer must close within 30 calendar days on terms no more favourable than those noticed.",
+          "value": 30
+        },
+        "closing_window_unit": {
+          "confidence": "high",
+          "doc_id": "I-07-D1",
+          "quote": "After waiver, the transfer must close within 30 calendar days on terms no more favourable than those noticed.",
+          "value": "calendar"
+        },
+        "conflicts_detected": [],
+        "deemed_waiver_on_expiry": {
+          "confidence": "high",
+          "doc_id": "I-07-D1",
+          "quote": "If the Company does not exercise its right within the period, the right is deemed waived.",
+          "value": true
+        },
+        "exempt_transfers": {
+          "confidence": "high",
+          "doc_id": "I-07-D1",
+          "quote": "No exempt transfer category is provided in this section.",
+          "value": []
+        },
+        "legal_opinion_required": {
+          "confidence": "high",
+          "doc_id": "I-07-D1",
+          "quote": "No legal opinion is required for a transfer under this section.",
+          "value": false
+        },
+        "notice_address_email": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "notice_deemed_received": {
+          "confidence": "high",
+          "doc_id": "I-07-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is received when delivered.",
+          "value": "same_day"
+        },
+        "precedence_notes": "Amendment 2 (effective 2025-06-01) supersedes the earlier 30-day ROFR period.",
+        "rofr_exists": {
+          "confidence": "high",
+          "doc_id": "I-07-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is received when delivered.",
+          "value": true
+        },
+        "rofr_period_days": {
+          "confidence": "medium",
+          "doc_id": "I-07-D2",
+          "quote": "Section 7.2 is amended: the Company may elect to purchase the Shares within 45 calendar days after receipt of the Transfer Notice. All other terms remain in effect.",
+          "value": 45
+        },
+        "rofr_period_unit": {
+          "confidence": "medium",
+          "doc_id": "I-07-D2",
+          "quote": "Section 7.2 is amended: the Company may elect to purchase the Shares within 45 calendar days after receipt of the Transfer Notice. All other terms remain in effect.",
+          "value": "calendar"
+        },
+        "roll_forward_if_non_business_day": {
+          "confidence": "high",
+          "doc_id": "I-07-D1",
+          "quote": "If the last day is not a Business Day, the period ends on the next Business Day.",
+          "value": true
+        },
+        "transfer_fee_usd": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        }
+      }
+    },
+    "I-08": {
+      "cache_key": "eb13468174e457ab079da0c14f5ab767038649c82dcd992b4e932f4ad9f531a9",
+      "response_json": {
+        "assignment_allowed": {
+          "confidence": "high",
+          "doc_id": "I-08-D1",
+          "quote": "The Company may assign its right to eligible investors, who receive an additional 10 days.",
+          "value": true
+        },
+        "assignment_extra_days": {
+          "confidence": "high",
+          "doc_id": "I-08-D1",
+          "quote": "The Company may assign its right to eligible investors, who receive an additional 10 days.",
+          "value": 10
+        },
+        "blackout_windows": [],
+        "board_consent_required": {
+          "confidence": "high",
+          "doc_id": "I-08-D1",
+          "quote": "Board consent is required before the transfer may be recorded.",
+          "value": true
+        },
+        "closing_window_days": {
+          "confidence": "high",
+          "doc_id": "I-08-D1",
+          "quote": "After waiver, the transfer must close within 15 calendar days on terms no more favourable than those noticed.",
+          "value": 15
+        },
+        "closing_window_unit": {
+          "confidence": "high",
+          "doc_id": "I-08-D1",
+          "quote": "After waiver, the transfer must close within 15 calendar days on terms no more favourable than those noticed.",
+          "value": "calendar"
+        },
+        "conflicts_detected": [],
+        "deemed_waiver_on_expiry": {
+          "confidence": "high",
+          "doc_id": "I-08-D1",
+          "quote": "Expiration of the period does not itself waive the right; written notice of waiver is required.",
+          "value": false
+        },
+        "exempt_transfers": {
+          "confidence": "high",
+          "doc_id": "I-08-D1",
+          "quote": "Transfers to a family trust are exempt from this right of first refusal.",
+          "value": [
+            "family_trusts"
+          ]
+        },
+        "legal_opinion_required": {
+          "confidence": "high",
+          "doc_id": "I-08-D1",
+          "quote": "A legal opinion in form reasonably acceptable to the Company is required before closing.",
+          "value": true
+        },
+        "notice_address_email": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "notice_deemed_received": {
+          "confidence": "high",
+          "doc_id": "I-08-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is deemed received on the next Business Day.",
+          "value": "next_business_day"
+        },
+        "precedence_notes": "No conflicting precedence language identified in the supplied documents.",
+        "rofr_exists": {
+          "confidence": "high",
+          "doc_id": "I-08-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is deemed received on the next Business Day.",
+          "value": true
+        },
+        "rofr_period_days": {
+          "confidence": "high",
+          "doc_id": "I-08-D1",
+          "quote": "The period during which the Company retains its purchase election shall be 30 business days following the date the Transfer Notice is treated as received.",
+          "value": 30
+        },
+        "rofr_period_unit": {
+          "confidence": "high",
+          "doc_id": "I-08-D1",
+          "quote": "The period during which the Company retains its purchase election shall be 30 business days following the date the Transfer Notice is treated as received.",
+          "value": "business"
+        },
+        "roll_forward_if_non_business_day": {
+          "confidence": "high",
+          "doc_id": "I-08-D1",
+          "quote": "A period ending on a non-Business Day is not extended.",
+          "value": false
+        },
+        "transfer_fee_usd": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        }
+      }
+    },
+    "I-09": {
+      "cache_key": "4c419c4f76b951a9e32e3dc8e13ddeeef0f90492540d247efe9ca151ee697425",
+      "response_json": {
+        "assignment_allowed": {
+          "confidence": "high",
+          "doc_id": "I-09-D1",
+          "quote": "The Company may not assign its right of first refusal.",
+          "value": false
+        },
+        "assignment_extra_days": {
+          "confidence": "high",
+          "doc_id": "I-09-D1",
+          "quote": "The Company may not assign its right of first refusal.",
+          "value": 0
+        },
+        "blackout_windows": [],
+        "board_consent_required": {
+          "confidence": "high",
+          "doc_id": "I-09-D1",
+          "quote": "No separate board consent is required for a transfer under this section.",
+          "value": false
+        },
+        "closing_window_days": {
+          "confidence": "high",
+          "doc_id": "I-09-D1",
+          "quote": "After waiver, the transfer must close within 30 calendar days on terms no more favourable than those noticed.",
+          "value": 30
+        },
+        "closing_window_unit": {
+          "confidence": "high",
+          "doc_id": "I-09-D1",
+          "quote": "After waiver, the transfer must close within 30 calendar days on terms no more favourable than those noticed.",
+          "value": "calendar"
+        },
+        "conflicts_detected": [
+          "ROFR agreement says 30 calendar days; bylaws say 60 calendar days; no precedence clause"
+        ],
+        "deemed_waiver_on_expiry": {
+          "confidence": "high",
+          "doc_id": "I-09-D1",
+          "quote": "If the Company does not exercise its right within the period, the right is deemed waived.",
+          "value": true
+        },
+        "exempt_transfers": {
+          "confidence": "high",
+          "doc_id": "I-09-D1",
+          "quote": "No exempt transfer category is provided in this section.",
+          "value": []
+        },
+        "legal_opinion_required": {
+          "confidence": "high",
+          "doc_id": "I-09-D1",
+          "quote": "No legal opinion is required for a transfer under this section.",
+          "value": false
+        },
+        "notice_address_email": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "notice_deemed_received": {
+          "confidence": "high",
+          "doc_id": "I-09-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is received when delivered.",
+          "value": "same_day"
+        },
+        "precedence_notes": "The supplied agreement and bylaws state different ROFR periods without a precedence clause.",
+        "rofr_exists": {
+          "confidence": "high",
+          "doc_id": "I-09-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is received when delivered.",
+          "value": true
+        },
+        "rofr_period_days": {
+          "confidence": "medium",
+          "doc_id": "I-09-D1",
+          "quote": "The Company may elect to purchase the Shares within 30 calendar days after receipt of the Transfer Notice.",
+          "value": 30
+        },
+        "rofr_period_unit": {
+          "confidence": "medium",
+          "doc_id": "I-09-D1",
+          "quote": "The Company may elect to purchase the Shares within 30 calendar days after receipt of the Transfer Notice.",
+          "value": "calendar"
+        },
+        "roll_forward_if_non_business_day": {
+          "confidence": "high",
+          "doc_id": "I-09-D1",
+          "quote": "If the last day is not a Business Day, the period ends on the next Business Day.",
+          "value": true
+        },
+        "transfer_fee_usd": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        }
+      }
+    },
+    "I-10": {
+      "cache_key": "032b83dd0ed6e6cc5e7cb665fc8f66bbbbd90b2fa35612a7966bb499d397a901",
+      "response_json": {
+        "assignment_allowed": {
+          "confidence": "high",
+          "doc_id": "I-10-D1",
+          "quote": "The Company may assign its right to eligible investors, who receive an additional 5 days.",
+          "value": true
+        },
+        "assignment_extra_days": {
+          "confidence": "high",
+          "doc_id": "I-10-D1",
+          "quote": "The Company may assign its right to eligible investors, who receive an additional 5 days.",
+          "value": 5
+        },
+        "blackout_windows": [],
+        "board_consent_required": {
+          "confidence": "high",
+          "doc_id": "I-10-D1",
+          "quote": "No separate board consent is required for a transfer under this section.",
+          "value": false
+        },
+        "closing_window_days": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "closing_window_unit": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "conflicts_detected": [],
+        "deemed_waiver_on_expiry": {
+          "confidence": "high",
+          "doc_id": "I-10-D1",
+          "quote": "If the Company does not exercise its right within the period, the right is deemed waived.",
+          "value": true
+        },
+        "exempt_transfers": {
+          "confidence": "high",
+          "doc_id": "I-10-D1",
+          "quote": "Transfers to affiliates are exempt from this right of first refusal.",
+          "value": [
+            "affiliates"
+          ]
+        },
+        "legal_opinion_required": {
+          "confidence": "high",
+          "doc_id": "I-10-D1",
+          "quote": "A legal opinion in form reasonably acceptable to the Company is required before closing.",
+          "value": true
+        },
+        "notice_address_email": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "notice_deemed_received": {
+          "confidence": "high",
+          "doc_id": "I-10-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is received when delivered.",
+          "value": "same_day"
+        },
+        "precedence_notes": "No conflicting precedence language identified in the supplied documents.",
+        "rofr_exists": {
+          "confidence": "high",
+          "doc_id": "I-10-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is received when delivered.",
+          "value": true
+        },
+        "rofr_period_days": {
+          "confidence": "high",
+          "doc_id": "I-10-D1",
+          "quote": "The period during which the Company retains its purchase election shall be 60 business days following the date the Transfer Notice is treated as received.",
+          "value": 60
+        },
+        "rofr_period_unit": {
+          "confidence": "high",
+          "doc_id": "I-10-D1",
+          "quote": "The period during which the Company retains its purchase election shall be 60 business days following the date the Transfer Notice is treated as received.",
+          "value": "business"
+        },
+        "roll_forward_if_non_business_day": {
+          "confidence": "high",
+          "doc_id": "I-10-D1",
+          "quote": "If the last day is not a Business Day, the period ends on the next Business Day.",
+          "value": true
+        },
+        "transfer_fee_usd": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        }
+      }
+    },
+    "I-11": {
+      "cache_key": "34a47d0e97c4aa670a7301328d7c718829894019030f71d1dd6e7ffe706552c4",
+      "response_json": {
+        "assignment_allowed": {
+          "confidence": "high",
+          "doc_id": "I-11-D1",
+          "quote": "The Company may not assign its right of first refusal.",
+          "value": false
+        },
+        "assignment_extra_days": {
+          "confidence": "high",
+          "doc_id": "I-11-D1",
+          "quote": "The Company may not assign its right of first refusal.",
+          "value": 0
+        },
+        "blackout_windows": [],
+        "board_consent_required": {
+          "confidence": "high",
+          "doc_id": "I-11-D1",
+          "quote": "Board consent is required before the transfer may be recorded.",
+          "value": true
+        },
+        "closing_window_days": {
+          "confidence": "high",
+          "doc_id": "I-11-D1",
+          "quote": "After waiver, the transfer must close within 15 business days on terms no more favourable than those noticed.",
+          "value": 15
+        },
+        "closing_window_unit": {
+          "confidence": "high",
+          "doc_id": "I-11-D1",
+          "quote": "After waiver, the transfer must close within 15 business days on terms no more favourable than those noticed.",
+          "value": "business"
+        },
+        "conflicts_detected": [],
+        "deemed_waiver_on_expiry": {
+          "confidence": "high",
+          "doc_id": "I-11-D1",
+          "quote": "If the Company does not exercise its right within the period, the right is deemed waived.",
+          "value": true
+        },
+        "exempt_transfers": {
+          "confidence": "high",
+          "doc_id": "I-11-D1",
+          "quote": "Transfers to a family trust are exempt from this right of first refusal.",
+          "value": [
+            "family_trusts"
+          ]
+        },
+        "legal_opinion_required": {
+          "confidence": "high",
+          "doc_id": "I-11-D1",
+          "quote": "No legal opinion is required for a transfer under this section.",
+          "value": false
+        },
+        "notice_address_email": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "notice_deemed_received": {
+          "confidence": "high",
+          "doc_id": "I-11-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. receipt occurs on the first Business Day following electronic delivery.",
+          "value": "next_business_day"
+        },
+        "precedence_notes": "No conflicting precedence language identified in the supplied documents.",
+        "rofr_exists": {
+          "confidence": "high",
+          "doc_id": "I-11-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. receipt occurs on the first Business Day following electronic delivery.",
+          "value": true
+        },
+        "rofr_period_days": {
+          "confidence": "high",
+          "doc_id": "I-11-D1",
+          "quote": "The period during which the Company retains its purchase election shall be thirty (30) business days following the date the Transfer Notice is treated as received.",
+          "value": 30
+        },
+        "rofr_period_unit": {
+          "confidence": "high",
+          "doc_id": "I-11-D1",
+          "quote": "The period during which the Company retains its purchase election shall be thirty (30) business days following the date the Transfer Notice is treated as received.",
+          "value": "business"
+        },
+        "roll_forward_if_non_business_day": {
+          "confidence": "high",
+          "doc_id": "I-11-D1",
+          "quote": "If the last day is not a Business Day, the period ends on the next Business Day.",
+          "value": true
+        },
+        "transfer_fee_usd": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        }
+      }
+    },
+    "I-12": {
+      "cache_key": "d5332c424e52d09e78c820506b778378c356a16b4c2369dc9f5bafa54f5eced2",
+      "response_json": {
+        "assignment_allowed": {
+          "confidence": "high",
+          "doc_id": "I-12-D1",
+          "quote": "The Company may assign its right to eligible investors, who receive an additional 10 days.",
+          "value": true
+        },
+        "assignment_extra_days": {
+          "confidence": "high",
+          "doc_id": "I-12-D1",
+          "quote": "The Company may assign its right to eligible investors, who receive an additional 10 days.",
+          "value": 10
+        },
+        "blackout_windows": [
+          {
+            "doc_id": "I-12-D1",
+            "end": "2027-01-15",
+            "quote": "No transfers are permitted from 2026-12-05 through 2027-01-15 during the stated blackout window.",
+            "start": "2026-12-05"
+          }
+        ],
+        "board_consent_required": {
+          "confidence": "high",
+          "doc_id": "I-12-D1",
+          "quote": "Board consent is required before the transfer may be recorded.",
+          "value": true
+        },
+        "closing_window_days": {
+          "confidence": "high",
+          "doc_id": "I-12-D1",
+          "quote": "After waiver, the transfer must close within 30 calendar days on terms no more favourable than those noticed.",
+          "value": 30
+        },
+        "closing_window_unit": {
+          "confidence": "high",
+          "doc_id": "I-12-D1",
+          "quote": "After waiver, the transfer must close within 30 calendar days on terms no more favourable than those noticed.",
+          "value": "calendar"
+        },
+        "conflicts_detected": [],
+        "deemed_waiver_on_expiry": {
+          "confidence": "high",
+          "doc_id": "I-12-D1",
+          "quote": "Expiration of the period does not itself waive the right; written notice of waiver is required.",
+          "value": false
+        },
+        "exempt_transfers": {
+          "confidence": "high",
+          "doc_id": "I-12-D1",
+          "quote": "Transfers to affiliates are exempt from this right of first refusal.",
+          "value": [
+            "affiliates"
+          ]
+        },
+        "legal_opinion_required": {
+          "confidence": "high",
+          "doc_id": "I-12-D1",
+          "quote": "A legal opinion in form reasonably acceptable to the Company is required before closing.",
+          "value": true
+        },
+        "notice_address_email": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        },
+        "notice_deemed_received": {
+          "confidence": "high",
+          "doc_id": "I-12-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is deemed received on the next Business Day.",
+          "value": "next_business_day"
+        },
+        "precedence_notes": "No conflicting precedence language identified in the supplied documents.",
+        "rofr_exists": {
+          "confidence": "high",
+          "doc_id": "I-12-D1",
+          "quote": "A Stockholder must deliver a Transfer Notice stating the proposed transferee, number of Shares, price and terms. is deemed received on the next Business Day.",
+          "value": true
+        },
+        "rofr_period_days": {
+          "confidence": "high",
+          "doc_id": "I-12-D1",
+          "quote": "The Company may elect to purchase the Shares within 60 calendar days after receipt of the Transfer Notice.",
+          "value": 60
+        },
+        "rofr_period_unit": {
+          "confidence": "high",
+          "doc_id": "I-12-D1",
+          "quote": "The Company may elect to purchase the Shares within 60 calendar days after receipt of the Transfer Notice.",
+          "value": "calendar"
+        },
+        "roll_forward_if_non_business_day": {
+          "confidence": "high",
+          "doc_id": "I-12-D1",
+          "quote": "If the last day is not a Business Day, the period ends on the next Business Day.",
+          "value": true
+        },
+        "transfer_fee_usd": {
+          "confidence": "low",
+          "doc_id": null,
+          "quote": null,
+          "value": null
+        }
+      }
+    }
+  },
+  "fixture_origin": "generated from the synthetic answer key; not live-model output"
+}
