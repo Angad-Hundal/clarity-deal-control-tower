@@ -5,7 +5,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 from datagen.emails import generate_emails
@@ -31,6 +31,7 @@ def generate(seed: int = 42, as_of: date = date(2026, 12, 1), *, reset: bool = F
     holidays = us_holidays(date(as_of.year - 1, 1, 1), date(as_of.year + 2, 12, 31))
     scenarios = build_scenarios(as_of, holidays)
     emails = generate_emails(scenarios, as_of, seed)
+    scenario_by_deal={item["deal"]["deal_id"]:item["scenario_id"] for item in scenarios}
 
     docs_by_issuer: dict[str, list[dict]] = {}
     for issuer in ISSUERS:
@@ -110,6 +111,12 @@ def generate(seed: int = 42, as_of: date = date(2026, 12, 1), *, reset: bool = F
                     "INSERT INTO events (event_id,deal_id,occurred_at,direction,channel,counterparty_role,subject,body) VALUES (?,?,?,?,?,?,?,?)",
                     (email["email_id"],email["deal_id"],email["occurred_at"],email["direction"],email["channel"],email["counterparty_role"],email["subject"],email["body"]),
                 )
+                if email["expected_category"] == "info_request" and scenario_by_deal[email["deal_id"]] != "S12":
+                    reply_at=(date.fromisoformat(email["occurred_at"][:10])+timedelta(days=1)).isoformat()+"T11:00:00Z"
+                    conn.execute(
+                        "INSERT INTO events (event_id,deal_id,occurred_at,direction,channel,counterparty_role,subject,body) VALUES (?,?,?,?,?,?,?,?)",
+                        (f"{email['email_id']}-REPLY",email["deal_id"],reply_at,"OUTBOUND","email","internal","Re: information request","Thank you. The requested materials are being collected for your review."),
+                    )
     finally:
         conn.close()
 

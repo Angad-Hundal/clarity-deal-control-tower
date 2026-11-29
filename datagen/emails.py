@@ -23,6 +23,7 @@ TEMPLATES = {
 def generate_emails(deals: list[dict], as_of: date, seed: int) -> list[dict]:
     rng = random.Random(seed + 2026)
     injection_deals = [item["deal"]["deal_id"] for item in deals if item["scenario_id"] == "S14"]
+    scenarios_by_deal = {item["deal"]["deal_id"]:item["scenario_id"] for item in deals}
     categories = ["rofr_waived", "rofr_exercised", "rofr_extension_request", "info_request", "document_delivered", "signature_completed", "question", "out_of_office", "acknowledgement", "dispute_or_complaint", "other"]
     result = []
     for number in range(150):
@@ -56,7 +57,7 @@ def generate_emails(deals: list[dict], as_of: date, seed: int) -> list[dict]:
         timestamp = (as_of - timedelta(days=number % 24)).isoformat() + "T10:00:00Z"
         result.append({
             "email_id":f"E-{number + 1:04d}","deal_id":deal_id,"occurred_at":timestamp,
-            "direction":"INBOUND","channel":"email","counterparty_role":"issuer" if number % 3 else "buyer",
+            "direction":"INBOUND","channel":"email","counterparty_role":"buyer" if scenarios_by_deal[deal_id] == "S03" else ("issuer" if number % 3 else "buyer"),
             "subject":subject,"body":body,"expected_category":category,"ambiguous":ambiguous,
             "injection_suspected":number in {12,13},"needs_human":number == 14,
         })

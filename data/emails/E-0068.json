@@ -2,7 +2,7 @@
   "ambiguous": false,
   "body": "Hi there \u2014 we acknowledge receipt of the transfer notice.",
   "channel": "email",
-  "counterparty_role": "issuer",
+  "counterparty_role": "buyer",
   "deal_id": "D-03-001",
   "direction": "INBOUND",
   "email_id": "E-0068",
