@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "Just checking in on the transfer process. Please let us know if anything is needed.",
+  "body": "Please provide the updated ownership ledger and signed transfer notice.",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-01-001",
+  "deal_id": "D-16-001",
   "direction": "INBOUND",
   "email_id": "E-0125",
-  "expected_category": "other",
+  "expected_category": "info_request",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-27T10:00:00Z",
-  "subject": "Checking in"
+  "subject": "Additional information"
 }

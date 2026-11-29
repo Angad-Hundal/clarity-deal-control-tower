@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "I am out of the office and will respond when I return.\n\n----- Original Message -----\nThanks for the update.",
+  "body": "I have signed the agreement and returned the completed copy.\n\n----- Original Message -----\nThanks for the update.",
   "channel": "email",
   "counterparty_role": "buyer",
-  "deal_id": "D-13-007",
+  "deal_id": "D-13-005",
   "direction": "INBOUND",
   "email_id": "E-0100",
-  "expected_category": "out_of_office",
+  "expected_category": "signature_completed",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-28T10:00:00Z",
-  "subject": "Automatic reply"
+  "subject": "Signature complete"
 }

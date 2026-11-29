@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "I have signed the agreement and returned the completed copy.\n\nRegards,\nTransaction Services",
+  "body": "Could you clarify which version of the transfer form is required?\n\nRegards,\nTransaction Services",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-01-003",
+  "deal_id": "D-01-001",
   "direction": "INBOUND",
   "email_id": "E-0065",
-  "expected_category": "signature_completed",
+  "expected_category": "question",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-15T10:00:00Z",
-  "subject": "Signature complete"
+  "subject": "Question about transfer"
 }

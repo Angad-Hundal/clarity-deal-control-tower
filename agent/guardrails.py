@@ -62,6 +62,10 @@ def check_draft(draft: dict, facts: dict) -> dict:
         if not supported:
             unsupported.append(number)
     allowed_names = {name.casefold() for name in known_names if name}
+    item_acronyms = {"kyc": "KYC", "stn": "STN", "sta": "STA", "id": "ID"}
+    for item in facts.get("missing_items", []):
+        label = " ".join(item_acronyms.get(part, part.title()) for part in str(item).split("_"))
+        allowed_names.add(label.casefold())
     candidate_names = re.findall(r"\b[A-Z][a-z]+(?:\s+[A-Z][a-z]+)+\b", text)
     common_phrases = {"Clarity Transaction Services", "Hello I", "Regards Clarity", "Thank You", "Please Let"}
     other_names = [name for name in candidate_names if name.casefold() not in allowed_names and name not in common_phrases]

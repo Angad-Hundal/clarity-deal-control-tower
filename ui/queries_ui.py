@@ -45,7 +45,7 @@ def get_attention_rows(as_of: date) -> list[dict]:
     try:
         latest = conn.execute("SELECT run_id FROM runs WHERE finished_at IS NOT NULL ORDER BY started_at DESC LIMIT 1").fetchone()
         run_id = latest["run_id"] if latest else None
-        rows = conn.execute("SELECT d.deal_id,d.issuer_id,i.name AS issuer_name,d.buyer_name,d.seller_name,d.shares,d.price_per_share,d.deal_value,d.stage,d.owner FROM deals d JOIN issuers i USING(issuer_id) WHERE d.stage NOT IN ('SETTLED','ROFR_EXERCISED','CANCELLED') ORDER BY d.deal_id").fetchall()
+        rows = conn.execute("SELECT d.deal_id,d.issuer_id,i.name AS issuer_name,d.buyer_name,d.seller_name,d.shares,d.price_per_share,d.deal_value,d.stage,d.owner FROM deals d JOIN issuers i USING(issuer_id) WHERE d.stage NOT IN ('SETTLED','CANCELLED') ORDER BY d.deal_id").fetchall()
         result = []
         for raw in rows:
             deal = dict(raw)
@@ -55,8 +55,15 @@ def get_attention_rows(as_of: date) -> list[dict]:
                 ctx = load_deal_context(conn, deal["deal_id"], as_of, rules_source="db")
                 deadline = ctx.rofr_deadline.isoformat() if ctx.rofr_deadline else None
                 provisional = ctx.rules.rules_status != "VERIFIED"
+                deal["rules_status"] = ctx.rules.rules_status
+                deal["rules_review_details"] = [
+                    name for name in ("rofr_period_days", "rofr_period_unit", "notice_deemed_received")
+                    if getattr(ctx.rules, name) is None
+                ]
             except (KeyError, ValueError):
                 deadline, provisional = None, True
+                deal["rules_status"] = "NEEDS_REVIEW"
+                deal["rules_review_details"] = ["issuer rule set unavailable or invalid"]
             deal.update(dict(score) if score else {"risk_score": 0.0, "exposure_score": 0.0, "priority_score": 0.0, "tier": "LOW", "explanation": "No pipeline result yet."})
             deal["top_flag"] = deal["flags"][0]["rule_id"] if deal["flags"] else "—"
             deal["deadline"] = deadline
@@ -136,7 +143,15 @@ def decide_transition(proposal_event_id: str, *, reviewer: str, confirm: bool) -
             proposal.update({"awaiting_confirmation": False, "confirmed": confirm, "dismissed": not confirm, "reviewed_by": reviewer_name, "reviewed_at": now})
             conn.execute("UPDATE events SET classification_json=? WHERE event_id=?", (json.dumps(proposal, sort_keys=True), proposal_event_id))
             if confirm:
-                conn.execute("UPDATE deals SET stage=?,stage_entered_at=? WHERE deal_id=?", (target, now, row["deal_id"]))
+                waiver_at = None
+                if target in {"ROFR_WAIVED", "ROFR_EXPIRED_DEEMED_WAIVED"}:
+                    source = conn.execute("SELECT occurred_at FROM events WHERE event_id=?", (proposal.get("source_event_id"),)).fetchone()
+                    waiver_at = (source["occurred_at"] if source else None) or now
+                    waiver_at = str(waiver_at)[:10]
+                conn.execute(
+                    "UPDATE deals SET stage=?,stage_entered_at=?,waiver_at=COALESCE(?,waiver_at) WHERE deal_id=?",
+                    (target, now, waiver_at, row["deal_id"]),
+                )
                 _mark_source_confirmation(conn, proposal["source_event_id"], reviewer_name)
             action = "TRANSITION_CONFIRMED" if confirm else "TRANSITION_DISMISSED"
             append_audit(conn, _actor(reviewer), action, "deal", row["deal_id"], {"proposal_event_id": proposal_event_id, "source_event_id": proposal.get("source_event_id"), "from_stage": deal["stage"], "target_stage": target, "confirmed": confirm})

@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "Attached are the requested transfer documents for review.",
+  "body": "Please provide the updated ownership ledger and signed transfer notice.",
   "channel": "email",
   "counterparty_role": "issuer",
   "deal_id": "D-13-022",
   "direction": "INBOUND",
   "email_id": "E-0053",
-  "expected_category": "document_delivered",
+  "expected_category": "info_request",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-27T10:00:00Z",
-  "subject": "Documents attached"
+  "subject": "Additional information"
 }

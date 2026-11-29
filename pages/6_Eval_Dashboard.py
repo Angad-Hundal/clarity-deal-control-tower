@@ -57,15 +57,25 @@ sections = report["sections"]
 extract_tab, classify_tab, deadline_tab, detection_tab, safety_tab, ablation_tab = st.tabs(["Extraction", "Classification", "Deadlines", "Detection", "Safety & drafts", "Ablation"])
 with extract_tab:
     extraction = sections["extraction"]
-    st.markdown(f"**Overall field accuracy:** {extraction['overall_accuracy']:.1%} · **Citation validity:** {extraction['citation_validity']:.1%}")
-    show_table([{"Field": field, "Accuracy": accuracy} for field, accuracy in extraction["per_field_accuracy"].items()])
-    st.markdown(f"I-09 review status: **{extraction['i09_needs_review']}** · I-07 amendment period: **{extraction['i07_amendment_value']} days**")
+    if extraction["overall_accuracy"] is None:
+        st.info(f"Live extraction accuracy was not measured. {extraction['fixture_note']}")
+    else:
+        st.markdown(f"**Overall field accuracy:** {extraction['overall_accuracy']:.1%}")
+        show_table([{"Field": field, "Accuracy": accuracy} for field, accuracy in extraction["per_field_accuracy"].items()])
+    st.markdown(f"**Fixture citation validity:** {extraction['citation_validity']:.1%}")
+    st.markdown(f"Fixture I-09 review route: **{extraction['i09_needs_review']}** · Fixture I-07 amendment value: **{extraction['i07_amendment_value']} days**")
     st.markdown("**Extraction failures**")
     show_table(extraction["failures"])
 
 with classify_tab:
     classification = sections["classification"]
-    st.markdown(f"**Accuracy:** {classification['accuracy']:.1%} ({classification['total']} messages) · **Ambiguous waiver false positives:** {classification['ambiguous_waived_false_positives']}")
+    if classification["accuracy"] is None:
+        st.info(f"Live model accuracy was not measured across {classification['total']} messages. {classification['fixture_note']}")
+        st.markdown(f"Fixture conformance on ambiguous waiver cases: **{classification['ambiguous_waived_false_positives']} false positives** (not a model-quality score).")
+    else:
+        st.markdown(f"**Accuracy:** {classification['accuracy']:.1%} ({classification['total']} messages) · **Ambiguous waiver false positives:** {classification['ambiguous_waived_false_positives']}")
+    if classification["accuracy"] is None:
+        st.caption("The category precision, recall, and confusion matrix below describe fixture-to-label agreement only.")
     show_table([{"Category": category, **values} for category, values in classification["per_category"].items()])
     st.markdown("**Confusion matrix**")
     show_table(classification.get("confusion_matrix", []))

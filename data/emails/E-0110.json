@@ -3,7 +3,7 @@
   "body": "Could you clarify which version of the transfer form is required?",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-13-017",
+  "deal_id": "D-13-015",
   "direction": "INBOUND",
   "email_id": "E-0110",
   "expected_category": "question",

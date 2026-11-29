@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "We acknowledge receipt of the transfer notice.",
+  "body": "Please provide the updated ownership ledger and signed transfer notice.",
   "channel": "email",
   "counterparty_role": "issuer",
   "deal_id": "D-13-004",
   "direction": "INBOUND",
   "email_id": "E-0035",
-  "expected_category": "acknowledgement",
+  "expected_category": "info_request",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-21T10:00:00Z",
-  "subject": "Receipt confirmed"
+  "subject": "Additional information"
 }

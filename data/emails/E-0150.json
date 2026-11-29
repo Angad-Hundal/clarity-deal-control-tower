@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "The Company requests an extension of the review period by five days.",
+  "body": "Just checking in on the transfer process. Please let us know if anything is needed.",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-10-003",
+  "deal_id": "D-09-002",
   "direction": "INBOUND",
   "email_id": "E-0150",
-  "expected_category": "rofr_extension_request",
+  "expected_category": "other",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-26T10:00:00Z",
-  "subject": "Request for more time"
+  "subject": "Checking in"
 }

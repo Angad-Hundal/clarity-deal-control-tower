@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "The Company elects to purchase the noticed shares under its right of first refusal.",
+  "body": "Could you clarify which version of the transfer form is required?",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-09-001",
+  "deal_id": "D-08-002",
   "direction": "INBOUND",
   "email_id": "E-0083",
-  "expected_category": "rofr_exercised",
+  "expected_category": "question",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-21T10:00:00Z",
-  "subject": "Election to purchase"
+  "subject": "Question about transfer"
 }

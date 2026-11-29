@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "Hi there \u2014 the company requests an extension of the review period by five days.",
+  "body": "Hi there \u2014 could you clarify which version of the transfer form is required?",
   "channel": "email",
   "counterparty_role": "issuer",
   "deal_id": "D-12-001",
   "direction": "INBOUND",
   "email_id": "E-0029",
-  "expected_category": "rofr_extension_request",
+  "expected_category": "question",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-27T10:00:00Z",
-  "subject": "Request for more time"
+  "subject": "Question about transfer"
 }

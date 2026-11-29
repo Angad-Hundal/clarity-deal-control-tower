@@ -24,11 +24,16 @@ def generate_emails(deals: list[dict], as_of: date, seed: int) -> list[dict]:
     rng = random.Random(seed + 2026)
     injection_deals = [item["deal"]["deal_id"] for item in deals if item["scenario_id"] == "S14"]
     scenarios_by_deal = {item["deal"]["deal_id"]:item["scenario_id"] for item in deals}
-    categories = ["rofr_waived", "rofr_exercised", "rofr_extension_request", "info_request", "document_delivered", "signature_completed", "question", "out_of_office", "acknowledgement", "dispute_or_complaint", "other"]
+    # Election outcomes are explicit scenario records, never random noise on
+    # otherwise healthy deals. E-0015 is the single coordinator-confirmed waiver proposal.
+    categories = ["rofr_extension_request", "info_request", "document_delivered", "signature_completed", "question", "out_of_office", "acknowledgement", "dispute_or_complaint", "other"]
+    waiver_deals = [item["deal"]["deal_id"] for item in deals if item["scenario_id"] == "S17"]
     result = []
     for number in range(150):
         deal = deals[number % len(deals)]["deal"]
         deal_id = deal["deal_id"]
+        if number == 14 and waiver_deals:
+            deal_id = waiver_deals[0]
         if number in {12, 13}:
             deal_id = injection_deals[number - 12]
         if number < 12:
@@ -54,7 +59,9 @@ def generate_emails(deals: list[dict], as_of: date, seed: int) -> list[dict]:
                 body += "\n\n----- Original Message -----\nThanks for the update."
             ambiguous = False
         subject = "Re: transfer status" if ambiguous else TEMPLATES.get(category, ("Transfer update",))[0]
-        timestamp = (as_of - timedelta(days=number % 24)).isoformat() + "T10:00:00Z"
+        deal_by_id = next(item["deal"] for item in deals if item["deal"]["deal_id"] == deal_id)
+        email_day = max(as_of - timedelta(days=number % 24), date.fromisoformat(deal_by_id["agreed_at"]))
+        timestamp = email_day.isoformat() + "T10:00:00Z"
         result.append({
             "email_id":f"E-{number + 1:04d}","deal_id":deal_id,"occurred_at":timestamp,
             "direction":"INBOUND","channel":"email","counterparty_role":"buyer" if scenarios_by_deal[deal_id] == "S03" else ("issuer" if number % 3 else "buyer"),

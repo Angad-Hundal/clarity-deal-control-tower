@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "Please provide the updated ownership ledger and signed transfer notice.",
+  "body": "Could you clarify which version of the transfer form is required?",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-05-001",
+  "deal_id": "D-04-002",
   "direction": "INBOUND",
   "email_id": "E-0074",
-  "expected_category": "info_request",
+  "expected_category": "question",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-30T10:00:00Z",
-  "subject": "Additional information"
+  "subject": "Question about transfer"
 }

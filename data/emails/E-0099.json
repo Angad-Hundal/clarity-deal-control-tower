@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "Could you clarify which version of the transfer form is required?",
+  "body": "Attached are the requested transfer documents for review.",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-13-006",
+  "deal_id": "D-13-004",
   "direction": "INBOUND",
   "email_id": "E-0099",
-  "expected_category": "question",
+  "expected_category": "document_delivered",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-29T10:00:00Z",
-  "subject": "Question about transfer"
+  "subject": "Documents attached"
 }

@@ -27,6 +27,14 @@ st.title("Attention List")
 as_of = st.session_state.as_of
 rows = _rows(as_of, settings.db_path)
 awaiting = _awaiting_drafts(settings.db_path)
+issuer_review = {}
+for row in rows:
+    if row.get("rules_status") != "VERIFIED":
+        issuer_review[row["issuer_id"]] = row
+for row in issuer_review.values():
+    details = ", ".join(row.get("rules_review_details", []))
+    detail_text = f" Missing or invalid deadline fields: {details}." if details else " Deadlines are provisional until a reviewer verifies this issuer's rules."
+    st.warning(f"{row['issuer_name']} rules need review.{detail_text}")
 critical = [row for row in rows if row["tier"] == "CRITICAL"]
 high = [row for row in rows if row["tier"] == "HIGH"]
 fee_at_risk = sum(float(row.get("deal_value") or 0) * settings.default_fee_rate for row in rows if row["tier"] in {"CRITICAL", "HIGH"})

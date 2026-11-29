@@ -37,6 +37,9 @@ def template_explanation(facts: dict) -> dict:
     if deadline:
         reason += f" The current deadline is {deadline}."
     gaps = facts.get("missing_items", [])
+    if gaps:
+        labels = ", ".join(str(item).replace("_", " ") for item in gaps)
+        reason = f"Outstanding transfer items: {labels}. The assessment uses the deal facts currently recorded in the system."
     next_step = f"Review {', '.join(gaps)} for {deal_id}." if gaps else f"Review the open items for {deal_id}."
     return {"explanation": f"{deal_id}: {reason}", "recommended_next_step": next_step, "source": "template"}
 

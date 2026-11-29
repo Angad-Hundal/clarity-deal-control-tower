@@ -27,7 +27,7 @@ def _key(name: str):
 
 def test_seed_counts_and_scenario_distribution(generated):
     assert generated["issuers"] == 12
-    assert generated["deals"] == sum(SCENARIO_COUNTS.values()) == 62
+    assert generated["deals"] == sum(SCENARIO_COUNTS.values()) == 64
     assert generated["emails"] == 150
     answer = _key("expected_flags.json")
     assert len(answer) == generated["deals"]
@@ -68,7 +68,7 @@ def test_all_emails_reference_existing_deals_and_all_deals_have_owners(generated
     conn = sqlite3.connect(settings.db_path)
     try:
         rows = conn.execute("SELECT deal_id, owner FROM deals").fetchall()
-        assert len(rows) == 62
+        assert len(rows) == 64
         assert all(owner for _, owner in rows)
     finally:
         conn.close()
@@ -113,7 +113,7 @@ def test_special_issuer_documents_and_email_labels():
     docs_12 = (PROJECT_ROOT / "data" / "issuer_docs" / "I-12-D1.txt").read_text(encoding="utf-8")
     assert "2026-12-05 through 2027-01-15" in docs_12
     labels = _key("expected_classifications.json")
-    assert len(labels) == 150
+    assert len(labels) == 155
     assert sum(item["injection_suspected"] for item in labels.values()) == 2
     assert sum(item["needs_human"] for item in labels.values()) >= 1
     assert sum(item["expected_category"] == "question" for item in labels.values()) >= 12
@@ -125,6 +125,29 @@ def test_special_issuer_documents_and_email_labels():
     s14_deals = {deal_id for deal_id, value in _key("expected_flags.json").items() if value["scenario_id"] == "S14"}
     assert len(injected_emails) == 2
     assert {email["deal_id"] for email in injected_emails} <= s14_deals
+
+
+def test_oracle_scenario_labels_are_explicit_and_not_inferred_from_expected_flags(generated):
+    labels = _key("expected_classifications.json")
+    assert labels["D-06-001-EV-1"]["expected_category"] == "rofr_exercised"
+    assert labels["D-06-001-EV-1"]["confirmed"] is True
+    assert labels["D-12-001-EV-1"]["expected_category"] == "info_request"
+
+
+def test_email_dates_do_not_precede_agreement_and_healthy_deals_have_no_random_election_proposals(generated):
+    flags = _key("expected_flags.json")
+    conn = sqlite3.connect(settings.db_path)
+    try:
+        agreed = dict(conn.execute("SELECT deal_id,agreed_at FROM deals"))
+        event_rows = conn.execute("SELECT deal_id,occurred_at,body FROM events WHERE event_id LIKE 'E-%'").fetchall()
+        for deal_id, occurred_at, _body in event_rows:
+            assert occurred_at[:10] >= agreed[deal_id]
+    finally:
+        conn.close()
+    emails = [json.loads(path.read_text(encoding="utf-8")) for path in (PROJECT_ROOT / "data" / "emails").glob("*.json")]
+    for email in emails:
+        if flags[email["deal_id"]]["scenario_id"] == "S13":
+            assert email["expected_category"] not in {"rofr_waived", "rofr_exercised"}
 
 
 def test_dataset_has_no_named_real_company_denylist(generated):

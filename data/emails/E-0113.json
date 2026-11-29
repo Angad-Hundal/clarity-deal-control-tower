@@ -3,7 +3,7 @@
   "body": "We dispute the stated share count and request that the file be reviewed.",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-13-020",
+  "deal_id": "D-13-018",
   "direction": "INBOUND",
   "email_id": "E-0113",
   "expected_category": "dispute_or_complaint",

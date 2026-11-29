@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "Hi there \u2014 could you clarify which version of the transfer form is required?\n\n----- Original Message -----\nThanks for the update.",
+  "body": "Hi there \u2014 i have signed the agreement and returned the completed copy.\n\n----- Original Message -----\nThanks for the update.",
   "channel": "email",
   "counterparty_role": "buyer",
   "deal_id": "D-13-024",
   "direction": "INBOUND",
   "email_id": "E-0055",
-  "expected_category": "question",
+  "expected_category": "signature_completed",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-25T10:00:00Z",
-  "subject": "Question about transfer"
+  "subject": "Signature complete"
 }

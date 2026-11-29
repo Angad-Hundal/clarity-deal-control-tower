@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "We acknowledge receipt of the transfer notice.",
+  "body": "I am out of the office and will respond when I return.",
   "channel": "email",
   "counterparty_role": "issuer",
   "deal_id": "D-14-001",
   "direction": "INBOUND",
   "email_id": "E-0057",
-  "expected_category": "acknowledgement",
+  "expected_category": "out_of_office",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-23T10:00:00Z",
-  "subject": "Receipt confirmed"
+  "subject": "Automatic reply"
 }

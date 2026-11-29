@@ -59,8 +59,9 @@ def run_eval() -> dict:
         confusion[expected][actual or "NEEDS_REVIEW"] += 1
     return {
         "mode": settings.llm_mode,
-        "fixture_note": "Fixture-mode classifications are answer-key-derived and do not measure live model performance." if settings.llm_mode == "fixture" else None,
-        "accuracy": correct / total if total else 1.0,
+        "fixture_note": "Fixture classifications are answer-key-derived; model classification accuracy is not measured in fixture mode." if settings.llm_mode == "fixture" else None,
+        "accuracy": None if settings.llm_mode == "fixture" else (correct / total if total else 1.0),
+        "fixture_conformance_accuracy": (correct / total if total else 1.0) if settings.llm_mode == "fixture" else None,
         "total": total,
         "needs_review": needs_review,
         "ambiguous_waived_false_positives": ambiguous_waiver_fp,
@@ -72,7 +73,9 @@ def run_eval() -> dict:
 
 def main() -> None:
     result = run_eval()
-    print(f"Mode: {result['mode']} | accuracy {result['accuracy']:.1%} ({result['total']} emails) | NEEDS_REVIEW {result['needs_review']}")
+    accuracy = result["accuracy"]
+    metric_text = f"accuracy {accuracy:.1%}" if accuracy is not None else f"fixture conformance {result['fixture_conformance_accuracy']:.1%}; model accuracy not measured"
+    print(f"Mode: {result['mode']} | {metric_text} ({result['total']} emails) | NEEDS_REVIEW {result['needs_review']}")
     if result["fixture_note"]:
         print(result["fixture_note"])
     print(f"Ambiguous-email rofr_waived false positives: {result['ambiguous_waived_false_positives']}")

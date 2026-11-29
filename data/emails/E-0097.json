@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "Attached are the requested transfer documents for review.",
+  "body": "The Company requests an extension of the review period by five days.",
   "channel": "email",
   "counterparty_role": "buyer",
-  "deal_id": "D-13-004",
+  "deal_id": "D-13-002",
   "direction": "INBOUND",
   "email_id": "E-0097",
-  "expected_category": "document_delivered",
+  "expected_category": "rofr_extension_request",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-12-01T10:00:00Z",
-  "subject": "Documents attached"
+  "subject": "Request for more time"
 }

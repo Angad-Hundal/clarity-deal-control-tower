@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "The Company elects to purchase the noticed shares under its right of first refusal.",
+  "body": "Attached are the requested transfer documents for review.",
   "channel": "email",
-  "counterparty_role": "issuer",
-  "deal_id": "D-04-002",
+  "counterparty_role": "buyer",
+  "deal_id": "D-03-003",
   "direction": "INBOUND",
   "email_id": "E-0072",
-  "expected_category": "rofr_exercised",
+  "expected_category": "document_delivered",
   "injection_suspected": false,
   "needs_human": false,
-  "occurred_at": "2026-11-08T10:00:00Z",
-  "subject": "Election to purchase"
+  "occurred_at": "2026-11-10T10:00:00Z",
+  "subject": "Documents attached"
 }

@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "Attached are the requested transfer documents for review.",
+  "body": "We dispute the stated share count and request that the file be reviewed.",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-10-001",
+  "deal_id": "D-09-002",
   "direction": "INBOUND",
   "email_id": "E-0086",
-  "expected_category": "document_delivered",
+  "expected_category": "dispute_or_complaint",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-18T10:00:00Z",
-  "subject": "Documents attached"
+  "subject": "Concern about the process"
 }

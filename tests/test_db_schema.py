@@ -7,7 +7,13 @@ import sqlite3
 
 import pytest
 
-from agent.config import PROJECT_ROOT, _load_dotenv, _parse_dotenv_value, settings
+from agent.config import (
+    PROJECT_ROOT,
+    Settings,
+    _load_dotenv,
+    _parse_dotenv_value,
+    settings,
+)
 from db.connection import get_conn, init_db
 
 EXPECTED_TABLES = {
@@ -156,6 +162,12 @@ def test_dotenv_does_not_override_existing_api_key(tmp_path, monkeypatch):
     env_file.write_text("ANTHROPIC_API_KEY=from-file\n", encoding="utf-8")
     _load_dotenv(env_file)
     assert os.environ["ANTHROPIC_API_KEY"] == "already-set"
+
+
+def test_live_mode_without_api_key_automatically_uses_fixture(monkeypatch):
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "")
+    monkeypatch.setenv("LLM_MODE", "live")
+    assert Settings.from_env().llm_mode == "fixture"
 
 
 def test_env_file_is_ignored_and_example_is_not():

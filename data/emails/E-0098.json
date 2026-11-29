@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "I have signed the agreement and returned the completed copy.",
+  "body": "Please provide the updated ownership ledger and signed transfer notice.",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-13-005",
+  "deal_id": "D-13-003",
   "direction": "INBOUND",
   "email_id": "E-0098",
-  "expected_category": "signature_completed",
+  "expected_category": "info_request",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-30T10:00:00Z",
-  "subject": "Signature complete"
+  "subject": "Additional information"
 }

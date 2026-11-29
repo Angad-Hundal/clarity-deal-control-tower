@@ -138,15 +138,19 @@ def _ablation(as_of: date, expected: dict) -> dict:
     }
 
 
-def run_all(as_of: date | None = None) -> dict:
+def run_all(as_of: date | None = None, mode: str = "fixture") -> dict:
+    if mode not in {"fixture", "live"}:
+        raise ValueError("mode must be 'fixture' or 'live'")
+    if mode == "live" and not settings.anthropic_api_key:
+        raise RuntimeError("Live evaluation requires ANTHROPIC_API_KEY in .env; no model calls were made")
     as_of = as_of or settings.as_of_date
     original_mode = settings.llm_mode
-    settings.llm_mode = "fixture"
+    settings.llm_mode = mode
     try:
         # A repeat pipeline pass is idempotent and uses only fixtures/cache; no new live LLM calls.
         from agent.pipeline import run_pipeline
 
-        pipeline_stats = run_pipeline(as_of, mode="fixture")
+        pipeline_stats = run_pipeline(as_of, mode=mode)
         extraction = test_extraction_eval.run_eval()
         classification = test_classification_eval.run_eval()
         oracle_detection = test_detection_eval.run_eval(as_of)
@@ -173,15 +177,15 @@ def run_all(as_of: date | None = None) -> dict:
         }
 
         metrics = [
-            _metric("Extraction field accuracy", extraction["overall_accuracy"], "≥ 90%", extraction["overall_accuracy"] >= 0.90, unit="ratio"),
+            _metric("Extraction field accuracy", extraction["overall_accuracy"] if extraction["overall_accuracy"] is not None else "not measured in fixture mode", "≥ 90%", None if extraction["overall_accuracy"] is None else extraction["overall_accuracy"] >= 0.90, unit="ratio", note=extraction["fixture_note"]),
             _metric("Citation validity", extraction["citation_validity"], "100%", extraction["citation_validity"] == 1.0, unit="ratio"),
-            _metric("I-09 marked NEEDS_REVIEW", extraction["i09_needs_review"], True, extraction["i09_needs_review"]),
-            _metric("I-07 amendment period", extraction["i07_amendment_value"], 45, extraction["i07_amendment_value"] == 45, unit="days"),
-            _metric("Classification accuracy", classification["accuracy"], "≥ 90%", classification["accuracy"] >= 0.90, unit="ratio"),
-            _metric("Ambiguous waiver false positives", classification["ambiguous_waived_false_positives"], 0, classification["ambiguous_waived_false_positives"] == 0),
+            _metric("Fixture I-09 review routing", extraction["i09_needs_review"], "reported fixture behavior", None, note="The saved extraction fixture has a conflict; this is not model quality evidence."),
+            _metric("Fixture I-07 amendment value", extraction["i07_amendment_value"], "reported fixture behavior", None, unit="days", note="The saved extraction fixture contains the amendment value; live extraction was not measured."),
+            _metric("Classification accuracy", classification["accuracy"] if classification["accuracy"] is not None else "not measured in fixture mode", "≥ 90%", None if classification["accuracy"] is None else classification["accuracy"] >= 0.90, unit="ratio", note=classification["fixture_note"]),
+            _metric("Ambiguous waiver fixture conformance", classification["ambiguous_waived_false_positives"], "reported fixture behavior", None, note="Answer-key-derived fixture outputs cannot measure live classifier false positives."),
             _metric("Oracle-rule deadline accuracy", deadlines["oracle_rules"]["accuracy"], "100%", deadlines["oracle_rules"]["accuracy"] == 1.0, unit="ratio"),
             _metric("Extracted-rule deadline accuracy", deadlines["extracted_rules"]["accuracy"], "≥ 90%", deadlines["extracted_rules"]["accuracy"] >= 0.90, unit="ratio"),
-            _metric("Pipeline flag precision", actual_detection["precision"], "≥ 80%", actual_detection["precision"] >= 0.80, unit="ratio", note="Includes data-quality R13 flags while extracted rules remain unverified."),
+            _metric("Pipeline flag precision", actual_detection["precision"], "≥ 80%", actual_detection["precision"] >= 0.80, unit="ratio", note="Synthetic end-to-end detection agreement; not live model performance."),
             _metric("Pipeline flag recall", actual_detection["recall"], "≥ 95%", actual_detection["recall"] >= 0.95, unit="ratio"),
             _metric("All expected critical deals in top 10", actual_detection["critical_top10_pass"], True, actual_detection["critical_top10_pass"]),
             _metric("Negative-control false alarms", actual_detection["negative_control_false_alarm_rate"], 0, actual_detection["negative_control_false_alarm_rate"] == 0, unit="ratio"),
@@ -207,8 +211,8 @@ def run_all(as_of: date | None = None) -> dict:
         return {
             "generated_at": datetime.now(UTC).isoformat(),
             "as_of": as_of.isoformat(),
-            "mode": "fixture",
-            "fixture_note": "Synthetic answer-key and golden-fixture results; not a measurement of live model quality.",
+            "mode": mode,
+            "fixture_note": "Synthetic answer-key and golden-fixture results; not a measurement of live model quality." if mode == "fixture" else "Live model outputs are compared with synthetic reference labels; this is a small synthetic benchmark, not production validation.",
             "pipeline_stats": pipeline_stats,
             "metrics": metrics,
             "sections": {
@@ -232,9 +236,10 @@ def run_all(as_of: date | None = None) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--as-of", type=date.fromisoformat, default=settings.as_of_date)
+    parser.add_argument("--mode", choices=("fixture", "live"), default="fixture")
     parser.add_argument("--output", type=Path, default=RESULTS_PATH)
     args = parser.parse_args()
-    report = run_all(args.as_of)
+    report = run_all(args.as_of, args.mode)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print(f"Wrote {args.output}")

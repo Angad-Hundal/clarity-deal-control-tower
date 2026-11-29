@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "I have signed the agreement and returned the completed copy.\n\n----- Original Message -----\nThanks for the update.",
+  "body": "The Company requests an extension of the review period by five days.\n\n----- Original Message -----\nThanks for the update.",
   "channel": "email",
   "counterparty_role": "buyer",
-  "deal_id": "D-08-001",
+  "deal_id": "D-06-001",
   "direction": "INBOUND",
   "email_id": "E-0142",
-  "expected_category": "signature_completed",
+  "expected_category": "rofr_extension_request",
   "injection_suspected": false,
   "needs_human": false,
-  "occurred_at": "2026-11-10T10:00:00Z",
-  "subject": "Signature complete"
+  "occurred_at": "2026-11-12T10:00:00Z",
+  "subject": "Request for more time"
 }

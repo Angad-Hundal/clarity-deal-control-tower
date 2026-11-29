@@ -3,7 +3,7 @@
   "body": "Attached are the requested transfer documents for review.",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-13-015",
+  "deal_id": "D-13-013",
   "direction": "INBOUND",
   "email_id": "E-0108",
   "expected_category": "document_delivered",

@@ -7,11 +7,12 @@ import re
 from datetime import date
 
 import holidays as holiday_lib
+from pydantic import ValidationError
 
 from agent.answer_key_rules import load_classification, load_rules
 from agent.config import HOLIDAY_COUNTRIES
 from agent.deadlines import closing_deadline, rofr_deadline
-from agent.models import DealContext, RulesValues
+from agent.models import DealContext, IssuerRules, RulesValues
 
 
 def _dict(row) -> dict:
@@ -36,20 +37,39 @@ def _from_db(conn, issuer_id: str) -> RulesValues | None:
     row=conn.execute("SELECT rules_json,status FROM issuer_rules WHERE issuer_id=? ORDER BY version DESC LIMIT 1",(issuer_id,)).fetchone()
     if row is None:
         return None
-    raw=json.loads(row["rules_json"])
-    for key,value in list(raw.items()):
-        if isinstance(value,dict) and "value" in value:
-            raw[key]=value["value"]
-    windows=[]
-    for window in raw.get("blackout_windows",[]):
-        if isinstance(window,dict):
-            windows.append((window["start"],window["end"]))
-        else:
-            windows.append(window)
-    raw["blackout_windows"]=windows
-    raw["rules_status"] = row["status"]
-    # Extractor models can contain fields unused by the deterministic engine.
-    return RulesValues.model_validate(raw)
+    try:
+        extracted = IssuerRules.model_validate_json(row["rules_json"])
+        values = extracted.to_values()
+    except (ValidationError, ValueError, TypeError, json.JSONDecodeError):
+        return _unknown_rules()
+    status = row["status"]
+    if values.rules_status == "NEEDS_REVIEW" or status == "NEEDS_REVIEW":
+        effective_status = "NEEDS_REVIEW"
+    elif status == "VERIFIED":
+        effective_status = "VERIFIED"
+    else:
+        effective_status = "UNVERIFIED"
+    return values.model_copy(update={"rules_status": effective_status})
+
+
+def _unknown_rules() -> RulesValues:
+    """Conservative deadline inputs when extraction is absent or invalid."""
+    return RulesValues(
+        rofr_exists=True,
+        rofr_period_days=None,
+        rofr_period_unit=None,
+        notice_deemed_received=None,
+        roll_forward_if_non_business_day=False,
+        deemed_waiver_on_expiry=False,
+        assignment_allowed=False,
+        assignment_extra_days=0,
+        closing_window_days=None,
+        closing_window_unit=None,
+        board_consent_required=False,
+        legal_opinion_required=False,
+        blackout_windows=[],
+        rules_status="NEEDS_REVIEW",
+    )
 
 
 def _add_mismatch_fields(deal: dict) -> None:
@@ -74,7 +94,7 @@ def load_deal_context(conn, deal_id: str, as_of: date, rules_source: str = "db")
     if rules_source == "answer_key":
         rules=load_rules(issuer["issuer_id"])
     elif rules_source == "db":
-        rules=_from_db(conn,issuer["issuer_id"]) or load_rules(issuer["issuer_id"])
+        rules=_from_db(conn,issuer["issuer_id"]) or _unknown_rules()
     else:
         raise ValueError("rules_source must be 'answer_key' or 'db'")
     checklist=[_dict(item) for item in conn.execute("SELECT item_key,status,received_at FROM checklist_items WHERE deal_id=? ORDER BY item_key",(deal_id,)).fetchall()]
@@ -82,12 +102,10 @@ def load_deal_context(conn, deal_id: str, as_of: date, rules_source: str = "db")
     for event_row in conn.execute("SELECT * FROM events WHERE deal_id=? ORDER BY occurred_at,event_id",(deal_id,)).fetchall():
         event=_dict(event_row)
         if rules_source == "answer_key":
-            category = load_classification(event["event_id"])
-            if category:
-                event["classification"] = category
-                # Scenario event rows encode the answer-key confirmation; inbound
-                # emails remain unconfirmed proposals even in oracle mode.
-                if category == "rofr_exercised" and "-EV-" in event["event_id"]:
+            expected = load_classification(event["event_id"])
+            if expected:
+                event["classification"] = expected["expected_category"]
+                if expected.get("confirmed"):
                     event["confirmed"] = True
         elif event.get("classification_json"):
             try:

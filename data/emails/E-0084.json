@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "The Company requests an extension of the review period by five days.",
+  "body": "I am out of the office and will respond when I return.",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-09-002",
+  "deal_id": "D-08-003",
   "direction": "INBOUND",
   "email_id": "E-0084",
-  "expected_category": "rofr_extension_request",
+  "expected_category": "out_of_office",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-20T10:00:00Z",
-  "subject": "Request for more time"
+  "subject": "Automatic reply"
 }

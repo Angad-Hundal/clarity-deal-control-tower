@@ -78,3 +78,35 @@ def test_one_deal_failure_does_not_abort_others(tmp_path, monkeypatch):
     stats = pipeline.run_pipeline(date(2026, 12, 1), "fixture")
     assert stats["deals_scanned"] == 1
     assert stats["deal_errors"][0]["deal_id"] == "D-0002"
+
+
+def test_pipeline_scans_terminal_rofr_exercise_for_r12(tmp_path, monkeypatch):
+    from agent.config import settings
+    from agent.risk import evaluate_deal
+
+    monkeypatch.setattr(settings, "db_path", str(tmp_path / "exercise.db"))
+    monkeypatch.setattr(settings, "llm_mode", "fixture")
+    init_db(reset=True)
+    conn = get_conn()
+    with conn:
+        conn.execute("INSERT INTO issuers(issuer_id,name) VALUES ('I-01','Aster Labs')")
+        conn.execute("INSERT INTO deals(deal_id,issuer_id,buyer_name,buyer_type,seller_name,seller_type,share_class,shares,price_per_share,agreed_at,stage,stage_entered_at) VALUES ('D-EX','I-01','Jordan Lee','individual','Morgan Chen','individual','Common',120,20.0,'2026-11-01','ROFR_EXERCISED','2026-11-30')")
+    conn.close()
+    monkeypatch.setattr(pipeline, "_extract_stale_rules", lambda *_args: None)
+    monkeypatch.setattr(pipeline, "_classify_pending", lambda *_args: None)
+
+    def load_exercise(_conn, deal_id, as_of, rules_source="db"):
+        ctx = _context(deal_id, as_of)
+        ctx.deal["stage"] = "ROFR_EXERCISED"
+        ctx.events.append({"event_id": "E-EX", "occurred_at": "2026-11-30", "classification": {"category": "rofr_exercised", "confirmed": True}})
+        return ctx
+
+    monkeypatch.setattr(pipeline, "load_deal_context", load_exercise)
+    monkeypatch.setattr(pipeline, "evaluate_deal", evaluate_deal)
+    stats = pipeline.run_pipeline(date(2026, 12, 1), "fixture")
+    assert stats["deals_scanned"] == 1
+    conn = get_conn()
+    try:
+        assert conn.execute("SELECT severity FROM flags WHERE deal_id='D-EX' AND rule_id='R12'").fetchone()[0] == "CRITICAL"
+    finally:
+        conn.close()

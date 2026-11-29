@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "We dispute the stated share count and request that the file be reviewed.",
+  "body": "Please provide the updated ownership ledger and signed transfer notice.",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-08-001",
+  "deal_id": "D-07-001",
   "direction": "INBOUND",
   "email_id": "E-0080",
-  "expected_category": "dispute_or_complaint",
+  "expected_category": "info_request",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-24T10:00:00Z",
-  "subject": "Concern about the process"
+  "subject": "Additional information"
 }

@@ -1,14 +1,14 @@
 {
   "ambiguous": false,
-  "body": "We dispute the stated share count and request that the file be reviewed.\n\nRegards,\nTransaction Services",
+  "body": "I am out of the office and will respond when I return.\n\nRegards,\nTransaction Services",
   "channel": "email",
   "counterparty_role": "issuer",
-  "deal_id": "D-13-009",
+  "deal_id": "D-13-007",
   "direction": "INBOUND",
   "email_id": "E-0102",
-  "expected_category": "dispute_or_complaint",
+  "expected_category": "out_of_office",
   "injection_suspected": false,
   "needs_human": false,
   "occurred_at": "2026-11-26T10:00:00Z",
-  "subject": "Concern about the process"
+  "subject": "Automatic reply"
 }

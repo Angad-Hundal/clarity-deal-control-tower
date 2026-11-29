@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from datetime import date
 
 import pytest
 from streamlit.testing.v1 import AppTest
@@ -77,8 +78,15 @@ def test_transition_requires_human_confirmation_and_updates_stage(seeded_ui_db):
     conn = get_conn()
     try:
         assert conn.execute("SELECT stage FROM deals WHERE deal_id='DEAL-001'").fetchone()[0] == "ROFR_WAIVED"
+        assert conn.execute("SELECT waiver_at FROM deals WHERE deal_id='DEAL-001'").fetchone()[0] == "2026-11-28"
         classification = json.loads(conn.execute("SELECT classification_json FROM events WHERE event_id='E-0001'").fetchone()[0])
         assert classification["confirmed"] is True
+        from db.queries import load_deal_context
+        ctx = load_deal_context(conn, "DEAL-001", date(2026, 12, 1), rules_source="db")
+        assert ctx.closing_deadline == date(2026, 12, 28)
+        from agent.risk import evaluate_deal
+        near_close = load_deal_context(conn, "DEAL-001", date(2026, 12, 24), rules_source="db")
+        assert "R11" in {flag.rule_id for flag in evaluate_deal(near_close)}
         assert conn.execute("SELECT COUNT(*) FROM audit_log WHERE action='TRANSITION_CONFIRMED'").fetchone()[0] == 1
         assert verify_chain(conn) == (True, None)
     finally:
