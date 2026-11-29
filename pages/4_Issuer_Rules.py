@@ -91,8 +91,10 @@ field_rows = []
 for field in IssuerRules.model_fields:
     value = getattr(rules, field)
     if isinstance(value, Cited):
-        field_rows.append({"Field": field, "Value": value.value, "Confidence": value.confidence, "Quote": value.quote, "Document": value.doc_id})
-st.dataframe(field_rows, use_container_width=True, hide_index=True)
+        # Rule values can mix booleans, integers, dates, and strings; keep this
+        # presentation column consistently typed for Streamlit's Arrow table.
+        field_rows.append({"Field": field, "Value": str(value.value), "Confidence": value.confidence, "Quote": value.quote, "Document": value.doc_id})
+st.dataframe(field_rows, width="stretch", hide_index=True)
 
 with st.expander("Edit cited rule values", expanded=False):
     updated = rules.model_copy(deep=True)
@@ -157,4 +159,4 @@ else:
     st.caption("No cited source text is available for this version.")
 
 st.markdown("### Version history")
-st.dataframe([{"Version": row["version"], "Status": row["status"], "Extracted": row["extracted_at"], "Verified by": row.get("verified_by") or "—"} for row in versions], use_container_width=True, hide_index=True)
+st.dataframe([{"Version": row["version"], "Status": row["status"], "Extracted": row["extracted_at"], "Verified by": row.get("verified_by") or "—"} for row in versions], width="stretch", hide_index=True)

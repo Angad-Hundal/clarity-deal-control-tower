@@ -80,7 +80,7 @@ with right:
         st.success("No active flags.")
 
 st.markdown("### Checklist")
-st.dataframe([{"Item": row["item_key"], "Status": row["status"], "Received": row.get("received_at") or "—", "Needed by": row.get("needed_by", "—")} for row in data["checklist"]], use_container_width=True, hide_index=True)
+st.dataframe([{"Item": row["item_key"], "Status": row["status"], "Received": row.get("received_at") or "—", "Needed by": row.get("needed_by", "—")} for row in data["checklist"]], width="stretch", hide_index=True)
 st.markdown("### Event evidence")
 for event in data["events"]:
     classification = event.get("classification") or {}
@@ -107,7 +107,7 @@ for proposal in data["pending"]:
 
 st.markdown("### Drafts")
 if data["drafts"]:
-    st.dataframe([{"Draft": row["draft_id"], "Flag": row.get("related_flag_rule") or "—", "Recipient": row["recipient_role"], "Subject": row["subject"], "Status": row["status"]} for row in data["drafts"]], use_container_width=True, hide_index=True)
+    st.dataframe([{"Draft": row["draft_id"], "Flag": row.get("related_flag_rule") or "—", "Recipient": row["recipient_role"], "Subject": row["subject"], "Status": row["status"]} for row in data["drafts"]], width="stretch", hide_index=True)
     if st.button("Review Drafts"):
         st.switch_page("pages/3_Draft_Review.py")
 else:

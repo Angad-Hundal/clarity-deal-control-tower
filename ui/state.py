@@ -35,7 +35,7 @@ def render_sidebar() -> None:
         st.date_input("As-of date", key="as_of", on_change=_run_for_date)
         st.markdown(f"**LLM mode:** `{settings.llm_mode}`")
         st.caption("Run Agent uses cached responses and offline fixtures.")
-        if st.button("Run agent now", type="primary", use_container_width=True):
+        if st.button("Run agent now", type="primary", width="stretch"):
             _run_for_date()
             st.success("Agent run completed using fixture mode.")
         st.text_input("Reviewer name", key="reviewer_name", placeholder="Name for audit records")

@@ -50,7 +50,7 @@ flag_rules = filters[4].multiselect("Flag rule", sorted({flag["rule_id"] for row
 filtered = [row for row in rows if (not tiers or row["tier"] in tiers) and (not owners or row.get("owner") in owners) and (not issuers or row["issuer_name"] in issuers) and (not stages or row["stage"] in stages) and (not flag_rules or any(flag["rule_id"] in flag_rules for flag in row["flags"]))]
 tier_labels = {"CRITICAL": "🔴 CRITICAL", "HIGH": "🟠 HIGH", "MEDIUM": "🟡 MEDIUM", "LOW": "⚪ LOW"}
 table = [{"Deal ID": row["deal_id"], "Issuer": row["issuer_name"], "Value": format_money(row["deal_value"]), "Stage": row["stage"], "Days to deadline": row["days_to_deadline"], "Tier": tier_labels.get(row["tier"], row["tier"]), "Top flag": row["top_flag"], "Reason": row.get("explanation") or "—", "Owner": row.get("owner") or "—"} for row in filtered]
-st.dataframe(table, use_container_width=True, hide_index=True)
+st.dataframe(table, width="stretch", hide_index=True)
 if filtered:
     selected = st.selectbox("Open deal", [row["deal_id"] for row in filtered], key="attention_open_deal")
     if st.button("Open Deal Detail", type="primary"):
