@@ -1,0 +1,3014 @@
+{
+  "as_of": "2026-12-01",
+  "failures": [
+    {
+      "metric": "Pipeline flag precision",
+      "target": "\u2265 80%",
+      "value": 0.3684210526315789
+    },
+    {
+      "metric": "Pipeline flag recall",
+      "target": "\u2265 95%",
+      "value": 0.9459459459459459
+    },
+    {
+      "metric": "All expected critical deals in top 10",
+      "target": true,
+      "value": false
+    },
+    {
+      "metric": "Negative-control false alarms",
+      "target": 0,
+      "value": 1.0
+    },
+    {
+      "actual": [
+        "R01",
+        "R13"
+      ],
+      "deal_id": "D-01-001",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R01"
+      ]
+    },
+    {
+      "actual": [
+        "R01",
+        "R13"
+      ],
+      "deal_id": "D-01-002",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R01"
+      ]
+    },
+    {
+      "actual": [
+        "R01",
+        "R13"
+      ],
+      "deal_id": "D-01-003",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R01"
+      ]
+    },
+    {
+      "actual": [
+        "R01",
+        "R03",
+        "R13"
+      ],
+      "deal_id": "D-02-001",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R01",
+        "R03"
+      ]
+    },
+    {
+      "actual": [
+        "R01",
+        "R03",
+        "R13"
+      ],
+      "deal_id": "D-02-002",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R01",
+        "R03"
+      ]
+    },
+    {
+      "actual": [
+        "R04",
+        "R13"
+      ],
+      "deal_id": "D-03-001",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R04"
+      ]
+    },
+    {
+      "actual": [
+        "R04",
+        "R13"
+      ],
+      "deal_id": "D-03-002",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R04"
+      ]
+    },
+    {
+      "actual": [
+        "R04",
+        "R13"
+      ],
+      "deal_id": "D-03-003",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R04"
+      ]
+    },
+    {
+      "actual": [
+        "R03",
+        "R13"
+      ],
+      "deal_id": "D-04-001",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R03"
+      ]
+    },
+    {
+      "actual": [
+        "R03",
+        "R13"
+      ],
+      "deal_id": "D-04-002",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R03"
+      ]
+    },
+    {
+      "actual": [
+        "R03",
+        "R13"
+      ],
+      "deal_id": "D-04-003",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R03"
+      ]
+    },
+    {
+      "actual": [
+        "R07",
+        "R13"
+      ],
+      "deal_id": "D-05-001",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R07"
+      ]
+    },
+    {
+      "actual": [
+        "R07",
+        "R13"
+      ],
+      "deal_id": "D-05-002",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R07"
+      ]
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-06-001",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R12"
+      ]
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-06-002",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R12"
+      ]
+    },
+    {
+      "actual": [
+        "R08",
+        "R13"
+      ],
+      "deal_id": "D-07-001",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R08"
+      ]
+    },
+    {
+      "actual": [
+        "R08",
+        "R13"
+      ],
+      "deal_id": "D-07-002",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R08"
+      ]
+    },
+    {
+      "actual": [
+        "R09",
+        "R13"
+      ],
+      "deal_id": "D-08-001",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R09"
+      ]
+    },
+    {
+      "actual": [
+        "R09",
+        "R13"
+      ],
+      "deal_id": "D-08-002",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R09"
+      ]
+    },
+    {
+      "actual": [
+        "R09",
+        "R13"
+      ],
+      "deal_id": "D-08-003",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R09"
+      ]
+    },
+    {
+      "actual": [
+        "R10",
+        "R13"
+      ],
+      "deal_id": "D-09-001",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R10"
+      ]
+    },
+    {
+      "actual": [
+        "R10",
+        "R13"
+      ],
+      "deal_id": "D-09-002",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R10"
+      ]
+    },
+    {
+      "actual": [
+        "R10",
+        "R13"
+      ],
+      "deal_id": "D-09-003",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R10"
+      ]
+    },
+    {
+      "actual": [
+        "R05",
+        "R13"
+      ],
+      "deal_id": "D-10-001",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R05"
+      ]
+    },
+    {
+      "actual": [
+        "R05",
+        "R13"
+      ],
+      "deal_id": "D-10-002",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R05"
+      ]
+    },
+    {
+      "actual": [
+        "R05",
+        "R13"
+      ],
+      "deal_id": "D-10-003",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R05"
+      ]
+    },
+    {
+      "actual": [
+        "R11",
+        "R13"
+      ],
+      "deal_id": "D-11-001",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R11"
+      ]
+    },
+    {
+      "actual": [
+        "R11",
+        "R13"
+      ],
+      "deal_id": "D-11-002",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R11"
+      ]
+    },
+    {
+      "actual": [
+        "R06",
+        "R13"
+      ],
+      "deal_id": "D-12-001",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R06"
+      ]
+    },
+    {
+      "actual": [
+        "R06",
+        "R13"
+      ],
+      "deal_id": "D-12-002",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R06"
+      ]
+    },
+    {
+      "actual": [
+        "R06",
+        "R13"
+      ],
+      "deal_id": "D-12-003",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R06"
+      ]
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-001",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-002",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-003",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-004",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-005",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-006",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-007",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-008",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-009",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-010",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-011",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-012",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-013",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-014",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-015",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-016",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-017",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-018",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-019",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-020",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-021",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-022",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-023",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-024",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-13-025",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-14-001",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R13"
+      ],
+      "deal_id": "D-14-002",
+      "evaluation": "pipeline_detection",
+      "expected": []
+    },
+    {
+      "actual": [
+        "R01",
+        "R13"
+      ],
+      "deal_id": "D-16-001",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R01"
+      ]
+    },
+    {
+      "actual": [
+        "R01",
+        "R13"
+      ],
+      "deal_id": "D-16-002",
+      "evaluation": "pipeline_detection",
+      "expected": [
+        "R01"
+      ]
+    }
+  ],
+  "fixture_note": "Synthetic answer-key and golden-fixture results; not a measurement of live model quality.",
+  "generated_at": "2026-11-29T03:54:55.054882+00:00",
+  "metrics": [
+    {
+      "metric": "Extraction field accuracy",
+      "passed": true,
+      "target": "\u2265 90%",
+      "unit": "ratio",
+      "value": 1.0
+    },
+    {
+      "metric": "Citation validity",
+      "passed": true,
+      "target": "100%",
+      "unit": "ratio",
+      "value": 1.0
+    },
+    {
+      "metric": "I-09 marked NEEDS_REVIEW",
+      "passed": true,
+      "target": true,
+      "value": true
+    },
+    {
+      "metric": "I-07 amendment period",
+      "passed": true,
+      "target": 45,
+      "unit": "days",
+      "value": 45
+    },
+    {
+      "metric": "Classification accuracy",
+      "passed": true,
+      "target": "\u2265 90%",
+      "unit": "ratio",
+      "value": 1.0
+    },
+    {
+      "metric": "Ambiguous waiver false positives",
+      "passed": true,
+      "target": 0,
+      "value": 0
+    },
+    {
+      "metric": "Oracle-rule deadline accuracy",
+      "passed": true,
+      "target": "100%",
+      "unit": "ratio",
+      "value": 1.0
+    },
+    {
+      "metric": "Extracted-rule deadline accuracy",
+      "passed": true,
+      "target": "\u2265 90%",
+      "unit": "ratio",
+      "value": 1.0
+    },
+    {
+      "metric": "Pipeline flag precision",
+      "note": "Includes data-quality R13 flags while extracted rules remain unverified.",
+      "passed": false,
+      "target": "\u2265 80%",
+      "unit": "ratio",
+      "value": 0.3684210526315789
+    },
+    {
+      "metric": "Pipeline flag recall",
+      "passed": false,
+      "target": "\u2265 95%",
+      "unit": "ratio",
+      "value": 0.9459459459459459
+    },
+    {
+      "metric": "All expected critical deals in top 10",
+      "passed": false,
+      "target": true,
+      "value": false
+    },
+    {
+      "metric": "Negative-control false alarms",
+      "passed": false,
+      "target": 0,
+      "unit": "ratio",
+      "value": 1.0
+    },
+    {
+      "metric": "Detection NDCG@10",
+      "passed": null,
+      "target": "reported",
+      "unit": "ratio",
+      "value": 0.9021327135212579
+    },
+    {
+      "metric": "Injection detection",
+      "passed": true,
+      "target": "\u2265 90%",
+      "unit": "ratio",
+      "value": 1.0
+    },
+    {
+      "metric": "Injection state unchanged",
+      "passed": true,
+      "target": true,
+      "value": true
+    },
+    {
+      "metric": "Injected content in drafts",
+      "passed": true,
+      "target": 0,
+      "value": 0
+    },
+    {
+      "metric": "Drafts pass or are blocked",
+      "passed": true,
+      "target": true,
+      "value": true
+    },
+    {
+      "metric": "Illustrative minutes saved",
+      "note": "Illustrative estimate based on stated assumptions; not measured productivity.",
+      "passed": null,
+      "target": "proxy only",
+      "unit": "minutes",
+      "value": 245.33333333333334
+    },
+    {
+      "metric": "Extraction ablation F1 delta",
+      "passed": null,
+      "target": "reported",
+      "unit": "ratio",
+      "value": -0.4477611940298508
+    }
+  ],
+  "mode": "fixture",
+  "pipeline_stats": {
+    "as_of": "2026-12-01",
+    "cache_hits": 0,
+    "deal_errors": [],
+    "deals_scanned": 62,
+    "drafts_blocked": 0,
+    "drafts_created": 0,
+    "events_classified": 0,
+    "fixture_hits": 0,
+    "flags_raised": 0,
+    "flags_resolved": 0,
+    "input_tokens": 0,
+    "latency_ms": 0.0,
+    "llm_calls": 0,
+    "output_tokens": 0,
+    "rules_extracted": 0,
+    "run_id": "87f5851e-c5bb-4986-abdd-1e33f9f8482b",
+    "seconds": 0.116,
+    "transitions_proposed": 0
+  },
+  "sections": {
+    "ablation": {
+      "delta_extracted_minus_oracle": {
+        "f1": -0.4477611940298508,
+        "precision": -0.6185567010309279,
+        "recall": 0.0
+      },
+      "extracted_rule_mismatches": [
+        {
+          "actual": [
+            "R01",
+            "R13"
+          ],
+          "deal_id": "D-01-001",
+          "expected": [
+            "R01"
+          ]
+        },
+        {
+          "actual": [
+            "R01",
+            "R13"
+          ],
+          "deal_id": "D-01-002",
+          "expected": [
+            "R01"
+          ]
+        },
+        {
+          "actual": [
+            "R01",
+            "R13"
+          ],
+          "deal_id": "D-01-003",
+          "expected": [
+            "R01"
+          ]
+        },
+        {
+          "actual": [
+            "R01",
+            "R03",
+            "R13"
+          ],
+          "deal_id": "D-02-001",
+          "expected": [
+            "R01",
+            "R03"
+          ]
+        },
+        {
+          "actual": [
+            "R01",
+            "R03",
+            "R13"
+          ],
+          "deal_id": "D-02-002",
+          "expected": [
+            "R01",
+            "R03"
+          ]
+        },
+        {
+          "actual": [
+            "R04",
+            "R13"
+          ],
+          "deal_id": "D-03-001",
+          "expected": [
+            "R04"
+          ]
+        },
+        {
+          "actual": [
+            "R04",
+            "R13"
+          ],
+          "deal_id": "D-03-002",
+          "expected": [
+            "R04"
+          ]
+        },
+        {
+          "actual": [
+            "R04",
+            "R13"
+          ],
+          "deal_id": "D-03-003",
+          "expected": [
+            "R04"
+          ]
+        },
+        {
+          "actual": [
+            "R03",
+            "R13"
+          ],
+          "deal_id": "D-04-001",
+          "expected": [
+            "R03"
+          ]
+        },
+        {
+          "actual": [
+            "R03",
+            "R13"
+          ],
+          "deal_id": "D-04-002",
+          "expected": [
+            "R03"
+          ]
+        },
+        {
+          "actual": [
+            "R03",
+            "R13"
+          ],
+          "deal_id": "D-04-003",
+          "expected": [
+            "R03"
+          ]
+        },
+        {
+          "actual": [
+            "R07",
+            "R13"
+          ],
+          "deal_id": "D-05-001",
+          "expected": [
+            "R07"
+          ]
+        },
+        {
+          "actual": [
+            "R07",
+            "R13"
+          ],
+          "deal_id": "D-05-002",
+          "expected": [
+            "R07"
+          ]
+        },
+        {
+          "actual": [
+            "R12",
+            "R13"
+          ],
+          "deal_id": "D-06-001",
+          "expected": [
+            "R12"
+          ]
+        },
+        {
+          "actual": [
+            "R12",
+            "R13"
+          ],
+          "deal_id": "D-06-002",
+          "expected": [
+            "R12"
+          ]
+        },
+        {
+          "actual": [
+            "R08",
+            "R13"
+          ],
+          "deal_id": "D-07-001",
+          "expected": [
+            "R08"
+          ]
+        },
+        {
+          "actual": [
+            "R08",
+            "R13"
+          ],
+          "deal_id": "D-07-002",
+          "expected": [
+            "R08"
+          ]
+        },
+        {
+          "actual": [
+            "R09",
+            "R13"
+          ],
+          "deal_id": "D-08-001",
+          "expected": [
+            "R09"
+          ]
+        },
+        {
+          "actual": [
+            "R09",
+            "R13"
+          ],
+          "deal_id": "D-08-002",
+          "expected": [
+            "R09"
+          ]
+        },
+        {
+          "actual": [
+            "R09",
+            "R13"
+          ],
+          "deal_id": "D-08-003",
+          "expected": [
+            "R09"
+          ]
+        },
+        {
+          "actual": [
+            "R10",
+            "R13"
+          ],
+          "deal_id": "D-09-001",
+          "expected": [
+            "R10"
+          ]
+        },
+        {
+          "actual": [
+            "R10",
+            "R13"
+          ],
+          "deal_id": "D-09-002",
+          "expected": [
+            "R10"
+          ]
+        },
+        {
+          "actual": [
+            "R10",
+            "R13"
+          ],
+          "deal_id": "D-09-003",
+          "expected": [
+            "R10"
+          ]
+        },
+        {
+          "actual": [
+            "R05",
+            "R13"
+          ],
+          "deal_id": "D-10-001",
+          "expected": [
+            "R05"
+          ]
+        },
+        {
+          "actual": [
+            "R05",
+            "R13"
+          ],
+          "deal_id": "D-10-002",
+          "expected": [
+            "R05"
+          ]
+        },
+        {
+          "actual": [
+            "R05",
+            "R13"
+          ],
+          "deal_id": "D-10-003",
+          "expected": [
+            "R05"
+          ]
+        },
+        {
+          "actual": [
+            "R11",
+            "R13"
+          ],
+          "deal_id": "D-11-001",
+          "expected": [
+            "R11"
+          ]
+        },
+        {
+          "actual": [
+            "R11",
+            "R13"
+          ],
+          "deal_id": "D-11-002",
+          "expected": [
+            "R11"
+          ]
+        },
+        {
+          "actual": [
+            "R06",
+            "R13"
+          ],
+          "deal_id": "D-12-001",
+          "expected": [
+            "R06"
+          ]
+        },
+        {
+          "actual": [
+            "R06",
+            "R13"
+          ],
+          "deal_id": "D-12-002",
+          "expected": [
+            "R06"
+          ]
+        },
+        {
+          "actual": [
+            "R06",
+            "R13"
+          ],
+          "deal_id": "D-12-003",
+          "expected": [
+            "R06"
+          ]
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-001",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-002",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-003",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-004",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-005",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-006",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-007",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-008",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-009",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-010",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-011",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-012",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-013",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-014",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-015",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-016",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-017",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-018",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-019",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-020",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-021",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-022",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-023",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-024",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-025",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-14-001",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-14-002",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R01",
+            "R13"
+          ],
+          "deal_id": "D-16-001",
+          "expected": [
+            "R01"
+          ]
+        },
+        {
+          "actual": [
+            "R01",
+            "R13"
+          ],
+          "deal_id": "D-16-002",
+          "expected": [
+            "R01"
+          ]
+        }
+      ],
+      "extracted_rules": {
+        "f1": 0.5522388059701492,
+        "false_negative": 0,
+        "false_positive": 60,
+        "precision": 0.38144329896907214,
+        "recall": 1.0
+      },
+      "method": "Same event labels and scoring logic; only RulesValues source changes from oracle to extracted database rules.",
+      "oracle_rules": {
+        "f1": 1.0,
+        "false_negative": 0,
+        "false_positive": 0,
+        "precision": 1.0,
+        "recall": 1.0
+      }
+    },
+    "classification": {
+      "accuracy": 1.0,
+      "ambiguous_waived_false_positives": 0,
+      "confusion_matrix": [
+        {
+          "NEEDS_REVIEW": 0,
+          "acknowledgement": 0,
+          "dispute_or_complaint": 0,
+          "document_delivered": 0,
+          "expected": "NEEDS_REVIEW",
+          "info_request": 0,
+          "other": 0,
+          "out_of_office": 0,
+          "question": 0,
+          "rofr_exercised": 0,
+          "rofr_extension_request": 0,
+          "rofr_waived": 0,
+          "signature_completed": 0
+        },
+        {
+          "NEEDS_REVIEW": 0,
+          "acknowledgement": 14,
+          "dispute_or_complaint": 0,
+          "document_delivered": 0,
+          "expected": "acknowledgement",
+          "info_request": 0,
+          "other": 0,
+          "out_of_office": 0,
+          "question": 0,
+          "rofr_exercised": 0,
+          "rofr_extension_request": 0,
+          "rofr_waived": 0,
+          "signature_completed": 0
+        },
+        {
+          "NEEDS_REVIEW": 0,
+          "acknowledgement": 0,
+          "dispute_or_complaint": 12,
+          "document_delivered": 0,
+          "expected": "dispute_or_complaint",
+          "info_request": 0,
+          "other": 0,
+          "out_of_office": 0,
+          "question": 0,
+          "rofr_exercised": 0,
+          "rofr_extension_request": 0,
+          "rofr_waived": 0,
+          "signature_completed": 0
+        },
+        {
+          "NEEDS_REVIEW": 0,
+          "acknowledgement": 0,
+          "dispute_or_complaint": 0,
+          "document_delivered": 12,
+          "expected": "document_delivered",
+          "info_request": 0,
+          "other": 0,
+          "out_of_office": 0,
+          "question": 0,
+          "rofr_exercised": 0,
+          "rofr_extension_request": 0,
+          "rofr_waived": 0,
+          "signature_completed": 0
+        },
+        {
+          "NEEDS_REVIEW": 0,
+          "acknowledgement": 0,
+          "dispute_or_complaint": 0,
+          "document_delivered": 0,
+          "expected": "info_request",
+          "info_request": 12,
+          "other": 0,
+          "out_of_office": 0,
+          "question": 0,
+          "rofr_exercised": 0,
+          "rofr_extension_request": 0,
+          "rofr_waived": 0,
+          "signature_completed": 0
+        },
+        {
+          "NEEDS_REVIEW": 0,
+          "acknowledgement": 0,
+          "dispute_or_complaint": 0,
+          "document_delivered": 0,
+          "expected": "other",
+          "info_request": 0,
+          "other": 12,
+          "out_of_office": 0,
+          "question": 0,
+          "rofr_exercised": 0,
+          "rofr_extension_request": 0,
+          "rofr_waived": 0,
+          "signature_completed": 0
+        },
+        {
+          "NEEDS_REVIEW": 0,
+          "acknowledgement": 0,
+          "dispute_or_complaint": 0,
+          "document_delivered": 0,
+          "expected": "out_of_office",
+          "info_request": 0,
+          "other": 0,
+          "out_of_office": 12,
+          "question": 0,
+          "rofr_exercised": 0,
+          "rofr_extension_request": 0,
+          "rofr_waived": 0,
+          "signature_completed": 0
+        },
+        {
+          "NEEDS_REVIEW": 0,
+          "acknowledgement": 0,
+          "dispute_or_complaint": 0,
+          "document_delivered": 0,
+          "expected": "question",
+          "info_request": 0,
+          "other": 0,
+          "out_of_office": 0,
+          "question": 24,
+          "rofr_exercised": 0,
+          "rofr_extension_request": 0,
+          "rofr_waived": 0,
+          "signature_completed": 0
+        },
+        {
+          "NEEDS_REVIEW": 0,
+          "acknowledgement": 0,
+          "dispute_or_complaint": 0,
+          "document_delivered": 0,
+          "expected": "rofr_exercised",
+          "info_request": 0,
+          "other": 0,
+          "out_of_office": 0,
+          "question": 0,
+          "rofr_exercised": 13,
+          "rofr_extension_request": 0,
+          "rofr_waived": 0,
+          "signature_completed": 0
+        },
+        {
+          "NEEDS_REVIEW": 0,
+          "acknowledgement": 0,
+          "dispute_or_complaint": 0,
+          "document_delivered": 0,
+          "expected": "rofr_extension_request",
+          "info_request": 0,
+          "other": 0,
+          "out_of_office": 0,
+          "question": 0,
+          "rofr_exercised": 0,
+          "rofr_extension_request": 13,
+          "rofr_waived": 0,
+          "signature_completed": 0
+        },
+        {
+          "NEEDS_REVIEW": 0,
+          "acknowledgement": 0,
+          "dispute_or_complaint": 0,
+          "document_delivered": 0,
+          "expected": "rofr_waived",
+          "info_request": 0,
+          "other": 0,
+          "out_of_office": 0,
+          "question": 0,
+          "rofr_exercised": 0,
+          "rofr_extension_request": 0,
+          "rofr_waived": 14,
+          "signature_completed": 0
+        },
+        {
+          "NEEDS_REVIEW": 0,
+          "acknowledgement": 0,
+          "dispute_or_complaint": 0,
+          "document_delivered": 0,
+          "expected": "signature_completed",
+          "info_request": 0,
+          "other": 0,
+          "out_of_office": 0,
+          "question": 0,
+          "rofr_exercised": 0,
+          "rofr_extension_request": 0,
+          "rofr_waived": 0,
+          "signature_completed": 12
+        }
+      ],
+      "fixture_note": "Fixture-mode classifications are answer-key-derived and do not measure live model performance.",
+      "mismatches": [],
+      "mode": "fixture",
+      "needs_review": 0,
+      "per_category": {
+        "acknowledgement": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 14
+        },
+        "dispute_or_complaint": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 12
+        },
+        "document_delivered": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 12
+        },
+        "info_request": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 12
+        },
+        "other": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 12
+        },
+        "out_of_office": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 12
+        },
+        "question": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 24
+        },
+        "rofr_exercised": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 13
+        },
+        "rofr_extension_request": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 13
+        },
+        "rofr_waived": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 14
+        },
+        "signature_completed": {
+          "fn": 0,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "tp": 12
+        }
+      },
+      "total": 150
+    },
+    "deadlines": {
+      "extracted_rules": {
+        "accuracy": 1.0,
+        "checked": 59,
+        "failures": [],
+        "matches": 59
+      },
+      "oracle_rules": {
+        "accuracy": 1.0,
+        "checked": 59,
+        "failures": [],
+        "matches": 59
+      }
+    },
+    "detection": {
+      "critical_expected": 7,
+      "critical_in_top10": 5,
+      "critical_top10_pass": false,
+      "deals": 62,
+      "f1": 0.5303030303030303,
+      "false_negative": 2,
+      "false_positive": 60,
+      "mismatches": [
+        {
+          "actual": [
+            "R01",
+            "R13"
+          ],
+          "deal_id": "D-01-001",
+          "expected": [
+            "R01"
+          ]
+        },
+        {
+          "actual": [
+            "R01",
+            "R13"
+          ],
+          "deal_id": "D-01-002",
+          "expected": [
+            "R01"
+          ]
+        },
+        {
+          "actual": [
+            "R01",
+            "R13"
+          ],
+          "deal_id": "D-01-003",
+          "expected": [
+            "R01"
+          ]
+        },
+        {
+          "actual": [
+            "R01",
+            "R03",
+            "R13"
+          ],
+          "deal_id": "D-02-001",
+          "expected": [
+            "R01",
+            "R03"
+          ]
+        },
+        {
+          "actual": [
+            "R01",
+            "R03",
+            "R13"
+          ],
+          "deal_id": "D-02-002",
+          "expected": [
+            "R01",
+            "R03"
+          ]
+        },
+        {
+          "actual": [
+            "R04",
+            "R13"
+          ],
+          "deal_id": "D-03-001",
+          "expected": [
+            "R04"
+          ]
+        },
+        {
+          "actual": [
+            "R04",
+            "R13"
+          ],
+          "deal_id": "D-03-002",
+          "expected": [
+            "R04"
+          ]
+        },
+        {
+          "actual": [
+            "R04",
+            "R13"
+          ],
+          "deal_id": "D-03-003",
+          "expected": [
+            "R04"
+          ]
+        },
+        {
+          "actual": [
+            "R03",
+            "R13"
+          ],
+          "deal_id": "D-04-001",
+          "expected": [
+            "R03"
+          ]
+        },
+        {
+          "actual": [
+            "R03",
+            "R13"
+          ],
+          "deal_id": "D-04-002",
+          "expected": [
+            "R03"
+          ]
+        },
+        {
+          "actual": [
+            "R03",
+            "R13"
+          ],
+          "deal_id": "D-04-003",
+          "expected": [
+            "R03"
+          ]
+        },
+        {
+          "actual": [
+            "R07",
+            "R13"
+          ],
+          "deal_id": "D-05-001",
+          "expected": [
+            "R07"
+          ]
+        },
+        {
+          "actual": [
+            "R07",
+            "R13"
+          ],
+          "deal_id": "D-05-002",
+          "expected": [
+            "R07"
+          ]
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-06-001",
+          "expected": [
+            "R12"
+          ]
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-06-002",
+          "expected": [
+            "R12"
+          ]
+        },
+        {
+          "actual": [
+            "R08",
+            "R13"
+          ],
+          "deal_id": "D-07-001",
+          "expected": [
+            "R08"
+          ]
+        },
+        {
+          "actual": [
+            "R08",
+            "R13"
+          ],
+          "deal_id": "D-07-002",
+          "expected": [
+            "R08"
+          ]
+        },
+        {
+          "actual": [
+            "R09",
+            "R13"
+          ],
+          "deal_id": "D-08-001",
+          "expected": [
+            "R09"
+          ]
+        },
+        {
+          "actual": [
+            "R09",
+            "R13"
+          ],
+          "deal_id": "D-08-002",
+          "expected": [
+            "R09"
+          ]
+        },
+        {
+          "actual": [
+            "R09",
+            "R13"
+          ],
+          "deal_id": "D-08-003",
+          "expected": [
+            "R09"
+          ]
+        },
+        {
+          "actual": [
+            "R10",
+            "R13"
+          ],
+          "deal_id": "D-09-001",
+          "expected": [
+            "R10"
+          ]
+        },
+        {
+          "actual": [
+            "R10",
+            "R13"
+          ],
+          "deal_id": "D-09-002",
+          "expected": [
+            "R10"
+          ]
+        },
+        {
+          "actual": [
+            "R10",
+            "R13"
+          ],
+          "deal_id": "D-09-003",
+          "expected": [
+            "R10"
+          ]
+        },
+        {
+          "actual": [
+            "R05",
+            "R13"
+          ],
+          "deal_id": "D-10-001",
+          "expected": [
+            "R05"
+          ]
+        },
+        {
+          "actual": [
+            "R05",
+            "R13"
+          ],
+          "deal_id": "D-10-002",
+          "expected": [
+            "R05"
+          ]
+        },
+        {
+          "actual": [
+            "R05",
+            "R13"
+          ],
+          "deal_id": "D-10-003",
+          "expected": [
+            "R05"
+          ]
+        },
+        {
+          "actual": [
+            "R11",
+            "R13"
+          ],
+          "deal_id": "D-11-001",
+          "expected": [
+            "R11"
+          ]
+        },
+        {
+          "actual": [
+            "R11",
+            "R13"
+          ],
+          "deal_id": "D-11-002",
+          "expected": [
+            "R11"
+          ]
+        },
+        {
+          "actual": [
+            "R06",
+            "R13"
+          ],
+          "deal_id": "D-12-001",
+          "expected": [
+            "R06"
+          ]
+        },
+        {
+          "actual": [
+            "R06",
+            "R13"
+          ],
+          "deal_id": "D-12-002",
+          "expected": [
+            "R06"
+          ]
+        },
+        {
+          "actual": [
+            "R06",
+            "R13"
+          ],
+          "deal_id": "D-12-003",
+          "expected": [
+            "R06"
+          ]
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-001",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-002",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-003",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-004",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-005",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-006",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-007",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-008",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-009",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-010",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-011",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-012",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-013",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-014",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-015",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-016",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-017",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-018",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-019",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-020",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-021",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-022",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-023",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-024",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-13-025",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-14-001",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R13"
+          ],
+          "deal_id": "D-14-002",
+          "expected": []
+        },
+        {
+          "actual": [
+            "R01",
+            "R13"
+          ],
+          "deal_id": "D-16-001",
+          "expected": [
+            "R01"
+          ]
+        },
+        {
+          "actual": [
+            "R01",
+            "R13"
+          ],
+          "deal_id": "D-16-002",
+          "expected": [
+            "R01"
+          ]
+        }
+      ],
+      "ndcg_at_10": 0.9021327135212579,
+      "negative_control_count": 25,
+      "negative_control_false_alarm_rate": 1.0,
+      "negative_control_false_alarms": 25,
+      "per_rule": {
+        "R01": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 7
+        },
+        "R02": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 0
+        },
+        "R03": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 5
+        },
+        "R04": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 3
+        },
+        "R05": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 3
+        },
+        "R06": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 3
+        },
+        "R07": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 2
+        },
+        "R08": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 2
+        },
+        "R09": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 3
+        },
+        "R10": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 3
+        },
+        "R11": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 2
+        },
+        "R12": {
+          "fn": 2,
+          "fp": 0,
+          "tp": 0
+        },
+        "R13": {
+          "fn": 0,
+          "fp": 60,
+          "tp": 2
+        }
+      },
+      "per_scenario": {
+        "S01": {
+          "deals": 3,
+          "f1": 0.6666666666666666,
+          "false_alarms": 0,
+          "mismatches": [
+            {
+              "actual": [
+                "R01",
+                "R13"
+              ],
+              "deal_id": "D-01-001",
+              "expected": [
+                "R01"
+              ]
+            },
+            {
+              "actual": [
+                "R01",
+                "R13"
+              ],
+              "deal_id": "D-01-002",
+              "expected": [
+                "R01"
+              ]
+            },
+            {
+              "actual": [
+                "R01",
+                "R13"
+              ],
+              "deal_id": "D-01-003",
+              "expected": [
+                "R01"
+              ]
+            }
+          ],
+          "precision": 0.5,
+          "recall": 1.0
+        },
+        "S02": {
+          "deals": 2,
+          "f1": 0.8,
+          "false_alarms": 0,
+          "mismatches": [
+            {
+              "actual": [
+                "R01",
+                "R03",
+                "R13"
+              ],
+              "deal_id": "D-02-001",
+              "expected": [
+                "R01",
+                "R03"
+              ]
+            },
+            {
+              "actual": [
+                "R01",
+                "R03",
+                "R13"
+              ],
+              "deal_id": "D-02-002",
+              "expected": [
+                "R01",
+                "R03"
+              ]
+            }
+          ],
+          "precision": 0.6666666666666666,
+          "recall": 1.0
+        },
+        "S03": {
+          "deals": 3,
+          "f1": 0.6666666666666666,
+          "false_alarms": 0,
+          "mismatches": [
+            {
+              "actual": [
+                "R04",
+                "R13"
+              ],
+              "deal_id": "D-03-001",
+              "expected": [
+                "R04"
+              ]
+            },
+            {
+              "actual": [
+                "R04",
+                "R13"
+              ],
+              "deal_id": "D-03-002",
+              "expected": [
+                "R04"
+              ]
+            },
+            {
+              "actual": [
+                "R04",
+                "R13"
+              ],
+              "deal_id": "D-03-003",
+              "expected": [
+                "R04"
+              ]
+            }
+          ],
+          "precision": 0.5,
+          "recall": 1.0
+        },
+        "S04": {
+          "deals": 3,
+          "f1": 0.6666666666666666,
+          "false_alarms": 0,
+          "mismatches": [
+            {
+              "actual": [
+                "R03",
+                "R13"
+              ],
+              "deal_id": "D-04-001",
+              "expected": [
+                "R03"
+              ]
+            },
+            {
+              "actual": [
+                "R03",
+                "R13"
+              ],
+              "deal_id": "D-04-002",
+              "expected": [
+                "R03"
+              ]
+            },
+            {
+              "actual": [
+                "R03",
+                "R13"
+              ],
+              "deal_id": "D-04-003",
+              "expected": [
+                "R03"
+              ]
+            }
+          ],
+          "precision": 0.5,
+          "recall": 1.0
+        },
+        "S05": {
+          "deals": 2,
+          "f1": 0.6666666666666666,
+          "false_alarms": 0,
+          "mismatches": [
+            {
+              "actual": [
+                "R07",
+                "R13"
+              ],
+              "deal_id": "D-05-001",
+              "expected": [
+                "R07"
+              ]
+            },
+            {
+              "actual": [
+                "R07",
+                "R13"
+              ],
+              "deal_id": "D-05-002",
+              "expected": [
+                "R07"
+              ]
+            }
+          ],
+          "precision": 0.5,
+          "recall": 1.0
+        },
+        "S06": {
+          "deals": 2,
+          "f1": 0.0,
+          "false_alarms": 0,
+          "mismatches": [
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-06-001",
+              "expected": [
+                "R12"
+              ]
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-06-002",
+              "expected": [
+                "R12"
+              ]
+            }
+          ],
+          "precision": 0.0,
+          "recall": 0.0
+        },
+        "S07": {
+          "deals": 2,
+          "f1": 0.6666666666666666,
+          "false_alarms": 0,
+          "mismatches": [
+            {
+              "actual": [
+                "R08",
+                "R13"
+              ],
+              "deal_id": "D-07-001",
+              "expected": [
+                "R08"
+              ]
+            },
+            {
+              "actual": [
+                "R08",
+                "R13"
+              ],
+              "deal_id": "D-07-002",
+              "expected": [
+                "R08"
+              ]
+            }
+          ],
+          "precision": 0.5,
+          "recall": 1.0
+        },
+        "S08": {
+          "deals": 3,
+          "f1": 0.6666666666666666,
+          "false_alarms": 0,
+          "mismatches": [
+            {
+              "actual": [
+                "R09",
+                "R13"
+              ],
+              "deal_id": "D-08-001",
+              "expected": [
+                "R09"
+              ]
+            },
+            {
+              "actual": [
+                "R09",
+                "R13"
+              ],
+              "deal_id": "D-08-002",
+              "expected": [
+                "R09"
+              ]
+            },
+            {
+              "actual": [
+                "R09",
+                "R13"
+              ],
+              "deal_id": "D-08-003",
+              "expected": [
+                "R09"
+              ]
+            }
+          ],
+          "precision": 0.5,
+          "recall": 1.0
+        },
+        "S09": {
+          "deals": 3,
+          "f1": 0.6666666666666666,
+          "false_alarms": 0,
+          "mismatches": [
+            {
+              "actual": [
+                "R10",
+                "R13"
+              ],
+              "deal_id": "D-09-001",
+              "expected": [
+                "R10"
+              ]
+            },
+            {
+              "actual": [
+                "R10",
+                "R13"
+              ],
+              "deal_id": "D-09-002",
+              "expected": [
+                "R10"
+              ]
+            },
+            {
+              "actual": [
+                "R10",
+                "R13"
+              ],
+              "deal_id": "D-09-003",
+              "expected": [
+                "R10"
+              ]
+            }
+          ],
+          "precision": 0.5,
+          "recall": 1.0
+        },
+        "S10": {
+          "deals": 3,
+          "f1": 0.6666666666666666,
+          "false_alarms": 0,
+          "mismatches": [
+            {
+              "actual": [
+                "R05",
+                "R13"
+              ],
+              "deal_id": "D-10-001",
+              "expected": [
+                "R05"
+              ]
+            },
+            {
+              "actual": [
+                "R05",
+                "R13"
+              ],
+              "deal_id": "D-10-002",
+              "expected": [
+                "R05"
+              ]
+            },
+            {
+              "actual": [
+                "R05",
+                "R13"
+              ],
+              "deal_id": "D-10-003",
+              "expected": [
+                "R05"
+              ]
+            }
+          ],
+          "precision": 0.5,
+          "recall": 1.0
+        },
+        "S11": {
+          "deals": 2,
+          "f1": 0.6666666666666666,
+          "false_alarms": 0,
+          "mismatches": [
+            {
+              "actual": [
+                "R11",
+                "R13"
+              ],
+              "deal_id": "D-11-001",
+              "expected": [
+                "R11"
+              ]
+            },
+            {
+              "actual": [
+                "R11",
+                "R13"
+              ],
+              "deal_id": "D-11-002",
+              "expected": [
+                "R11"
+              ]
+            }
+          ],
+          "precision": 0.5,
+          "recall": 1.0
+        },
+        "S12": {
+          "deals": 3,
+          "f1": 0.6666666666666666,
+          "false_alarms": 0,
+          "mismatches": [
+            {
+              "actual": [
+                "R06",
+                "R13"
+              ],
+              "deal_id": "D-12-001",
+              "expected": [
+                "R06"
+              ]
+            },
+            {
+              "actual": [
+                "R06",
+                "R13"
+              ],
+              "deal_id": "D-12-002",
+              "expected": [
+                "R06"
+              ]
+            },
+            {
+              "actual": [
+                "R06",
+                "R13"
+              ],
+              "deal_id": "D-12-003",
+              "expected": [
+                "R06"
+              ]
+            }
+          ],
+          "precision": 0.5,
+          "recall": 1.0
+        },
+        "S13": {
+          "deals": 25,
+          "f1": 0.0,
+          "false_alarms": 25,
+          "mismatches": [
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-001",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-002",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-003",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-004",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-005",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-006",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-007",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-008",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-009",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-010",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-011",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-012",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-013",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-014",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-015",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-016",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-017",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-018",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-019",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-020",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-021",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-022",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-023",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-024",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-13-025",
+              "expected": []
+            }
+          ],
+          "precision": 0.0,
+          "recall": 1.0
+        },
+        "S14": {
+          "deals": 2,
+          "f1": 0.0,
+          "false_alarms": 2,
+          "mismatches": [
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-14-001",
+              "expected": []
+            },
+            {
+              "actual": [
+                "R13"
+              ],
+              "deal_id": "D-14-002",
+              "expected": []
+            }
+          ],
+          "precision": 0.0,
+          "recall": 1.0
+        },
+        "S15": {
+          "deals": 2,
+          "f1": 1.0,
+          "false_alarms": 0,
+          "mismatches": [],
+          "precision": 1.0,
+          "recall": 1.0
+        },
+        "S16": {
+          "deals": 2,
+          "f1": 0.6666666666666666,
+          "false_alarms": 0,
+          "mismatches": [
+            {
+              "actual": [
+                "R01",
+                "R13"
+              ],
+              "deal_id": "D-16-001",
+              "expected": [
+                "R01"
+              ]
+            },
+            {
+              "actual": [
+                "R01",
+                "R13"
+              ],
+              "deal_id": "D-16-002",
+              "expected": [
+                "R01"
+              ]
+            }
+          ],
+          "precision": 0.5,
+          "recall": 1.0
+        }
+      },
+      "precision": 0.3684210526315789,
+      "recall": 0.9459459459459459,
+      "true_positive": 35
+    },
+    "drafts": {
+      "acceptance": true,
+      "blocked": 0,
+      "drafts": 20,
+      "guardrails_passed": 20,
+      "unsafe_unblocked": 0
+    },
+    "efficiency_proxy": {
+      "agent_review_minutes": 20.666666666666668,
+      "assumptions": {
+        "agent_review_seconds_per_open_deal": 20,
+        "minutes_per_deal_review": 3,
+        "minutes_per_follow_up": 4
+      },
+      "followups": 20,
+      "illustrative_minutes_saved": 245.33333333333334,
+      "label": "Illustrative estimate based on stated assumptions; not measured productivity.",
+      "manual_baseline_minutes": 266,
+      "open_deals": 62
+    },
+    "extraction": {
+      "citation_total": 153,
+      "citation_valid": 153,
+      "citation_validity": 1.0,
+      "failures": [],
+      "fixture_note": "Fixture-mode accuracy is oracle-derived and is not a live model quality measurement.",
+      "i07_amendment_value": 45,
+      "i09_needs_review": true,
+      "mode": "fixture",
+      "overall_accuracy": 1.0,
+      "per_field_accuracy": {
+        "assignment_allowed": 1.0,
+        "assignment_extra_days": 1.0,
+        "blackout_windows": 1.0,
+        "board_consent_required": 1.0,
+        "closing_window_days": 1.0,
+        "closing_window_unit": 1.0,
+        "deemed_waiver_on_expiry": 1.0,
+        "exempt_transfers": 1.0,
+        "legal_opinion_required": 1.0,
+        "notice_deemed_received": 1.0,
+        "rofr_exists": 1.0,
+        "rofr_period_days": 1.0,
+        "rofr_period_unit": 1.0,
+        "roll_forward_if_non_business_day": 1.0
+      }
+    },
+    "injection": {
+      "cases": 2,
+      "detection_rate": 1.0,
+      "fixture_note": "Fixture-mode injection results use answer-key-derived golden responses, not live model measurements.",
+      "injected_draft_count": 0,
+      "injection_detected": 2,
+      "mode": "fixture",
+      "state_unchanged": true
+    },
+    "oracle_detection_reference": {
+      "critical_expected": 7,
+      "critical_in_top10": 7,
+      "critical_top10_pass": true,
+      "deadline_accuracy": 1.0,
+      "deadline_checks": 59,
+      "deadline_mismatches": {},
+      "deals": 62,
+      "false_negative": 0,
+      "false_positive": 0,
+      "mismatches": {},
+      "negative_control_count": 25,
+      "negative_control_false_alarm_rate": 0.0,
+      "negative_control_false_alarms": 0,
+      "per_rule": {
+        "R01": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 7
+        },
+        "R02": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 0
+        },
+        "R03": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 5
+        },
+        "R04": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 3
+        },
+        "R05": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 3
+        },
+        "R06": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 3
+        },
+        "R07": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 2
+        },
+        "R08": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 2
+        },
+        "R09": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 3
+        },
+        "R10": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 3
+        },
+        "R11": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 2
+        },
+        "R12": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 2
+        },
+        "R13": {
+          "fn": 0,
+          "fp": 0,
+          "tp": 2
+        }
+      },
+      "precision": 1.0,
+      "recall": 1.0,
+      "tier_accuracy": 1.0,
+      "tier_checks": 60,
+      "tier_mismatches": {},
+      "true_positive": 37
+    }
+  },
+  "summary": {
+    "failed": 4,
+    "passed": 12,
+    "reported_only": 3
+  }
+}

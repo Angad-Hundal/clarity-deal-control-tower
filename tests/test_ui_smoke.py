@@ -40,7 +40,7 @@ def seeded_ui_db(tmp_path, monkeypatch):
 
 
 def test_each_round_six_page_loads_without_exception(seeded_ui_db):
-    paths = [PROJECT_ROOT / "app.py", *sorted((PROJECT_ROOT / "pages").glob("[1-5]_*.py"))]
+    paths = [PROJECT_ROOT / "app.py", *sorted((PROJECT_ROOT / "pages").glob("[1-6]_*.py"))]
     for path in paths:
         result = AppTest.from_file(str(path)).run()
         assert not result.exception, f"{path.name}: {result.exception}"
