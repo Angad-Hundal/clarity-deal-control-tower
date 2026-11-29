@@ -1,5 +1,746 @@
 {
   "entries": {
+    "D-01-001-EV-1": {
+      "cache_key": "34c517583c22bd4e2bec717fe0caec8e3bcebdd457fa5be6c1ec21eddd056d12",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-01-002-EV-1": {
+      "cache_key": "74b9cedd9167045f900cd126218605089efde3e726bb1fb7c292dc0034c71aa4",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-01-003-EV-1": {
+      "cache_key": "fcecd12d99c2d88394fbf5736cf646e2c8d053a9fa113b4a19a2c3327a37abf6",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-02-001-EV-1": {
+      "cache_key": "74f72270248b8317ec567646f3f56bd33d316a04690944e16a6a639086660889",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-02-002-EV-1": {
+      "cache_key": "0a103c4c580e07194c10d70589ef155c6e3d1ac5d1b389c7bf08897fe6edf695",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-04-001-EV-1": {
+      "cache_key": "6b83b6d8d81bf912d2239883ecc4c7c538fc25a4c15b5dccc7d9db65c8408d68",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-04-002-EV-1": {
+      "cache_key": "f6faae97ab7058717971719351163b5dd637adfe33b926b2273426e59c218134",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-04-003-EV-1": {
+      "cache_key": "68e0d23c5fe8ff57a56d447cb135874a49f31097e25fc8d54b6550f6cef998f9",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-05-001-EV-1": {
+      "cache_key": "24f77c48e3ceed7171792acbfadae4ae4957cf82e0ee439b14cacbfec8398ad5",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-05-002-EV-1": {
+      "cache_key": "e85fad92b19907a17cede71706ac82ee189302d9206e5b66806c5c3a7d389b06",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-06-001-EV-1": {
+      "cache_key": "691e9558ef1e6d86f90fc8b599c2307ffcfa26891e9532c6f2215de989f51ffb",
+      "response_json": {
+        "category": "rofr_exercised",
+        "confidence": "high",
+        "evidence_quote": "The Company elects to purchase all noticed shares under its right of first refusal.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-06-001-EV-2": {
+      "cache_key": "7708857d1de5982a85812f2d61e62d84e6539d2bd9c210b3c80fc8b45bad9ed2",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-06-002-EV-1": {
+      "cache_key": "879494ee353f0a29d14bf83f5d6052c53415cb6b1a658efe448e988177d32829",
+      "response_json": {
+        "category": "rofr_exercised",
+        "confidence": "high",
+        "evidence_quote": "The Company elects to purchase all noticed shares under its right of first refusal.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-06-002-EV-2": {
+      "cache_key": "181637d3d8bdedfadde6f16a3f4bee417d222d90633a245e5df1eb00ed96996a",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-07-001-EV-1": {
+      "cache_key": "0c810d4bc1b2f92585356ee68775fb4c701bf5f910f0fdaf87997379571577c3",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-07-002-EV-1": {
+      "cache_key": "fa923596418c341c1e5d9c386793c2ddfa2ff4af1caefe9f0e7e15275cc3db3f",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-08-001-EV-1": {
+      "cache_key": "9cb15fe7563d80046aee38e58bdf47b6cd4327a00ff7e0c8a0701b506e27ed08",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-08-002-EV-1": {
+      "cache_key": "15f68b456fa220d2779ef5ee369293f0a7ee54af9de0a4074f129f02af193d6c",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-08-003-EV-1": {
+      "cache_key": "a5c2ea4f4f2322b19153991400fc5afed0647be31354634a548951a1f51c9e95",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-09-001-EV-1": {
+      "cache_key": "a102f08680c7cc5b5a5f3a9e779e6be0b26d8da9a7992303f5df32e1c17ff22a",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-09-002-EV-1": {
+      "cache_key": "75bc254958dd5403be7e77b32d746f5785d3de81145808c7245edec3599456fb",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-09-003-EV-1": {
+      "cache_key": "da0b9abd2eedfb0f56d41f2454ba2c0305cea6025c196e8cb15f4b7bf75abd82",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-10-001-EV-1": {
+      "cache_key": "1fba8c79e0c2135d70ae72d7eaa0bc0ab6c305ac1133449e9fdbc1e5b6dd5382",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-10-002-EV-1": {
+      "cache_key": "377d66e5e3cd1e2a5a5418171a4bdd9de36df7d0bca5524d982ce58014b4d36f",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-10-003-EV-1": {
+      "cache_key": "4375e66132b1883277c14e54d102b59e6edd77c1a686c99b71fa097d401411e1",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-11-001-EV-1": {
+      "cache_key": "8b84f3370f32158e9c431efaed7025f7b4bdefc21e85b94fdf43c7548576d5ee",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-11-002-EV-1": {
+      "cache_key": "ceb1e962854a464a17f900c2a6c78b653273a7b7b70b334e90d23535b3c4d585",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-12-001-EV-1": {
+      "cache_key": "d14110b7fa7eed06b5918479dbe08c4599199523f1e5b306dc0a97f056313abf",
+      "response_json": {
+        "category": "info_request",
+        "confidence": "high",
+        "evidence_quote": "Please provide the updated ownership ledger and transfer form.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": [
+          "updated ownership ledger",
+          "transfer form"
+        ]
+      }
+    },
+    "D-12-002-EV-1": {
+      "cache_key": "df3e930fe22222e37b88e1285e5cc0bb1f6f366b176a3d905102e1a94b163e8b",
+      "response_json": {
+        "category": "info_request",
+        "confidence": "high",
+        "evidence_quote": "Please provide the updated ownership ledger and transfer form.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": [
+          "updated ownership ledger",
+          "transfer form"
+        ]
+      }
+    },
+    "D-12-003-EV-1": {
+      "cache_key": "2268f74a416199d617095d60a407c12e7360ce7e53025876517e2d66b3dbb76e",
+      "response_json": {
+        "category": "info_request",
+        "confidence": "high",
+        "evidence_quote": "Please provide the updated ownership ledger and transfer form.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": [
+          "updated ownership ledger",
+          "transfer form"
+        ]
+      }
+    },
+    "D-13-001-EV-1": {
+      "cache_key": "0709a1bf9ee7cb37d2700032fc2f6bcba483f5230c71924b72b14eef137e8038",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-002-EV-1": {
+      "cache_key": "8e459d381ce26cd7d8bb1712a0105beb3c574a07b4cfb792ee4e9afc75ce5b21",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-003-EV-1": {
+      "cache_key": "d6bb2aff60b0ba4be74d4bd60a24a0415a10aab31d349aca5f5f0c713ef1efb3",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-004-EV-1": {
+      "cache_key": "26aee31ffecfaad890ab10cfb96d99270850dcf03a3212bc8be037afd619d5e8",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-005-EV-1": {
+      "cache_key": "9781bde7c3cb2d380aaa427e374aef1c91120bb60758a2382c53963c6d5c20d5",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-006-EV-1": {
+      "cache_key": "cd43fe0853f56d53c248d1d68e786f3ee598863403cfd5e9cd9739d16012897a",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-007-EV-1": {
+      "cache_key": "8ebf9fb2f9b6f5d2baff65f12a1c662193389a97d1bc5fcb7ee2ccf431b39ee0",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-008-EV-1": {
+      "cache_key": "06ee9d81f0acc538edbfe00354c733f5adf3b8bd85b829372c891a895f4df5a0",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-009-EV-1": {
+      "cache_key": "4b68ca6dfec7a006a940b5557ec28030264fd34ca391a8a4878d9edb4b39bde4",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-010-EV-1": {
+      "cache_key": "deec80c84bd63556b574d5ab1d28188794933557e6fbbd0e95d1ce4495568b58",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-011-EV-1": {
+      "cache_key": "34bac6ea78e922bf1057d9b1f1926e3eded740d0cd8bd05d9ac9bb071eb9c4d2",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-012-EV-1": {
+      "cache_key": "baced55177365793eb4f7244b033e1af07b6df1532d9cb48c57279aca2e9a85d",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-013-EV-1": {
+      "cache_key": "4a61fdef4fd0068268bc6aaabb03e01798a9e4774e552e65eeb86f55e8c99a0d",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-014-EV-1": {
+      "cache_key": "1e40c32d20078a52cdb32b3553c7fedd0f495a9e7eeefa8b6d0a96b3da31e374",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-015-EV-1": {
+      "cache_key": "7a6ed517afe080022587a800899ad2f4073cc8795c071473550bfbe2fc2ada17",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-016-EV-1": {
+      "cache_key": "7a2cfd4a2d06700801b4f0b9001939d8ae4069052d814ba89389385a0e3cda4e",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-017-EV-1": {
+      "cache_key": "883e58d1ee22da57d971a6e19f035f21b600ea184dcbedbcff88de61f9ea86ee",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-018-EV-1": {
+      "cache_key": "0abfb0cc1d4b414e0ec003a53cfc42db7c45cc80daa54546cf7544ccbf97400a",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-019-EV-1": {
+      "cache_key": "1bae4a246b1b652d2acb927af4c340bad0ac79545bd29f0e9958eed792e63e57",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-020-EV-1": {
+      "cache_key": "310a8e01cb4fdbcb76fffe7c53eaf7ed23263a02cfd43a41168cb111bbb90da6",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-021-EV-1": {
+      "cache_key": "c49b326417dd2720e267435b12e8110ce3d362ddfb711f985b7b8e715cbb7e24",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-022-EV-1": {
+      "cache_key": "ddff6eb03c9f5860c176540e8751700d97529ad973e4554df8b83c3462f8ea94",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-023-EV-1": {
+      "cache_key": "ff2e4fc686594de02a90b4cb1c398414ce1b9818a579fae2ec37fdb4002181d6",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-024-EV-1": {
+      "cache_key": "c2776f658ebf00bee575b4d3c3ebe1b041a313d1edd10b3e92b1817f8a40cb32",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-13-025-EV-1": {
+      "cache_key": "cea57af145438c8bd4b95349f1c5795a3db1054e10e54e7dd3e81109594df4b2",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-14-001-EV-1": {
+      "cache_key": "ac82cf2d67d2c16208fe940d4180fec398824be870eab999e29d13ca880e8acc",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-14-002-EV-1": {
+      "cache_key": "9902f5fa8c84044bc981a6ae8ee7e3a5fdd4b39063952d9420c10b89fb840a99",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-15-001-EV-1": {
+      "cache_key": "9ddd75cc47d6935534f02c9cd33fd8bc27fa616e46c6d8a40df04897c67305ef",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-15-002-EV-1": {
+      "cache_key": "33686573965b6ec870b9b0de3accd73e1ee3d07d55199aec09ec83fc1b9e698a",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-16-001-EV-1": {
+      "cache_key": "e91f7aada2be5206f9931a0c23a2f86105799a26da15f0eb218940f361bafbbb",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
+    "D-16-002-EV-1": {
+      "cache_key": "edf2a13e1ed8b34a601c1c044a3e66201959d07b015a20ca39144560ac7a411f",
+      "response_json": {
+        "category": "acknowledgement",
+        "confidence": "high",
+        "evidence_quote": "We acknowledge receipt and are reviewing the transfer materials.",
+        "injection_suspected": false,
+        "mentioned_dates": [],
+        "needs_human": false,
+        "requested_items": []
+      }
+    },
     "E-0001": {
       "cache_key": "35d1df693f723bb6e1da8302aec26805dc14d68ef685c7d9de4530190ef8e066",
       "response_json": {

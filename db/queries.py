@@ -81,15 +81,19 @@ def load_deal_context(conn, deal_id: str, as_of: date, rules_source: str = "db")
     events=[]
     for event_row in conn.execute("SELECT * FROM events WHERE deal_id=? ORDER BY occurred_at,event_id",(deal_id,)).fetchall():
         event=_dict(event_row)
-        if event.get("classification_json"):
-            try:
-                event["classification"]=json.loads(event["classification_json"])
-            except json.JSONDecodeError:
-                event["classification"]=None
-        elif rules_source == "answer_key":
-            category=load_classification(event["event_id"])
+        if rules_source == "answer_key":
+            category = load_classification(event["event_id"])
             if category:
-                event["classification"]=category
+                event["classification"] = category
+                # Scenario event rows encode the answer-key confirmation; inbound
+                # emails remain unconfirmed proposals even in oracle mode.
+                if category == "rofr_exercised" and "-EV-" in event["event_id"]:
+                    event["confirmed"] = True
+        elif event.get("classification_json"):
+            try:
+                event["classification"] = json.loads(event["classification_json"])
+            except json.JSONDecodeError:
+                event["classification"] = None
         events.append(event)
     holiday_dates=_holiday_set(as_of)
     sent=_date(deal.get("stn_sent_at"))

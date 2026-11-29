@@ -109,6 +109,7 @@ def test_r12_requires_confirmed_classification_and_r13_provisional_status():
     event={"event_id":"E-X","occurred_at":AS_OF.isoformat(),"classification":"rofr_exercised","confirmed":True}
     assert _rule(context(events=[event]),"R12").severity=="CRITICAL"
     assert _rule(context(events=[{**event,"confirmed":False}]),"R12") is None
+    assert _rule(context(events=[{"event_id":"D-06-001-EV-1","occurred_at":AS_OF.isoformat(),"classification":{"category":"rofr_exercised","needs_human":False}}]),"R12") is None
     assert _rule(context(rules={"rules_status":"NEEDS_REVIEW"}),"R13").severity=="LOW"
     assert _rule(context(rules={"rofr_period_days":None,"rules_status":"NEEDS_REVIEW"}),"R13").severity=="HIGH"
 
