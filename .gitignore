@@ -150,7 +150,10 @@ activemq-data/
 *.sage.py
 
 # Environments
+# ANTHROPIC_API_KEY lives in .env. Copy .env.example; never commit .env.
 .env
+.env.*
+!.env.example
 .envrc
 .venv
 env/
@@ -221,3 +224,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+./IMPLEMENTATION_SPEC.md
+IMPLEMENTATION_SPEC.md
+
+# Local database and fixture scratch files
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+data/fixtures/*.tmp

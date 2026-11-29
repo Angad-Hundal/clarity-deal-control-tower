@@ -1,0 +1,13 @@
+anthropic
+streamlit
+pydantic>=2
+pandas
+python-dateutil
+holidays
+pyyaml
+pytest
+pytest-cov
+ruff
+tenacity
+faker
+plotly
