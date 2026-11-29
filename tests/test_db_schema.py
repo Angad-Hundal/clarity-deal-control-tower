@@ -125,9 +125,10 @@ def test_audit_log_rejects_update_and_delete(conn):
             "abc",
         ),
     )
+    conn.commit()
     with pytest.raises(sqlite3.IntegrityError, match="append-only"):
         conn.execute("UPDATE audit_log SET actor = 'tampered' WHERE seq = 1")
-    conn.rollback()
+    conn.commit()
     with pytest.raises(sqlite3.IntegrityError, match="append-only"):
         conn.execute("DELETE FROM audit_log WHERE seq = 1")
 
