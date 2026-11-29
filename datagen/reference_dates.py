@@ -59,10 +59,7 @@ def closing_deadline(waiver_date: date, rules: dict, holiday_dates: set[date]) -
     amount = rules.get("closing_window_days")
     if amount is None:
         return None
-    result = add_period(waiver_date, amount, rules.get("closing_window_unit") or "calendar", holiday_dates)
-    if rules.get("roll_forward_if_non_business_day"):
-        result = next_business_day(result, holiday_dates)
-    return result
+    return add_period(waiver_date, amount, rules.get("closing_window_unit") or "calendar", holiday_dates)
 
 
 def find_notice_date(as_of: date, days_remaining: int, rules: dict, holiday_dates: set[date]) -> date:

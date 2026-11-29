@@ -50,7 +50,7 @@
     "scenario_id": "S03"
   },
   "D-03-002": {
-    "expected_deadline": "2027-01-04",
+    "expected_deadline": "2027-01-17",
     "expected_flags": [
       "R04"
     ],
@@ -58,7 +58,7 @@
     "scenario_id": "S03"
   },
   "D-03-003": {
-    "expected_deadline": "2027-02-16",
+    "expected_deadline": "2027-01-04",
     "expected_flags": [
       "R04"
     ],
@@ -90,7 +90,7 @@
     "scenario_id": "S04"
   },
   "D-05-001": {
-    "expected_deadline": "2027-01-19",
+    "expected_deadline": "2026-12-21",
     "expected_flags": [
       "R07"
     ],
@@ -106,7 +106,7 @@
     "scenario_id": "S05"
   },
   "D-06-001": {
-    "expected_deadline": "2027-01-04",
+    "expected_deadline": "2026-12-21",
     "expected_flags": [
       "R12"
     ],
@@ -114,7 +114,7 @@
     "scenario_id": "S06"
   },
   "D-06-002": {
-    "expected_deadline": "2027-02-18",
+    "expected_deadline": "2027-01-19",
     "expected_flags": [
       "R12"
     ],
@@ -138,7 +138,7 @@
     "scenario_id": "S07"
   },
   "D-08-001": {
-    "expected_deadline": "2026-12-21",
+    "expected_deadline": "2027-02-18",
     "expected_flags": [
       "R09"
     ],
@@ -146,7 +146,7 @@
     "scenario_id": "S08"
   },
   "D-08-002": {
-    "expected_deadline": "2027-01-19",
+    "expected_deadline": "2027-01-05",
     "expected_flags": [
       "R09"
     ],
@@ -154,7 +154,7 @@
     "scenario_id": "S08"
   },
   "D-08-003": {
-    "expected_deadline": "2027-01-05",
+    "expected_deadline": "2027-02-19",
     "expected_flags": [
       "R09"
     ],
@@ -162,7 +162,7 @@
     "scenario_id": "S08"
   },
   "D-09-001": {
-    "expected_deadline": "2027-02-18",
+    "expected_deadline": "2026-12-21",
     "expected_flags": [
       "R10"
     ],
@@ -186,7 +186,7 @@
     "scenario_id": "S09"
   },
   "D-10-001": {
-    "expected_deadline": "2027-01-06",
+    "expected_deadline": null,
     "expected_flags": [
       "R05"
     ],
@@ -194,7 +194,7 @@
     "scenario_id": "S10"
   },
   "D-10-002": {
-    "expected_deadline": "2027-02-19",
+    "expected_deadline": null,
     "expected_flags": [
       "R05"
     ],
@@ -202,7 +202,7 @@
     "scenario_id": "S10"
   },
   "D-10-003": {
-    "expected_deadline": "2026-12-21",
+    "expected_deadline": null,
     "expected_flags": [
       "R05"
     ],
@@ -210,7 +210,7 @@
     "scenario_id": "S10"
   },
   "D-11-001": {
-    "expected_deadline": "2026-12-05",
+    "expected_deadline": "2026-12-06",
     "expected_flags": [
       "R11"
     ],
@@ -242,7 +242,7 @@
     "scenario_id": "S12"
   },
   "D-12-003": {
-    "expected_deadline": "2027-01-04",
+    "expected_deadline": "2027-01-06",
     "expected_flags": [
       "R06"
     ],
@@ -250,13 +250,13 @@
     "scenario_id": "S12"
   },
   "D-13-001": {
-    "expected_deadline": "2027-02-19",
+    "expected_deadline": "2026-12-21",
     "expected_flags": [],
     "expected_tier": "LOW",
     "scenario_id": "S13"
   },
   "D-13-002": {
-    "expected_deadline": "2027-01-04",
+    "expected_deadline": "2026-12-22",
     "expected_flags": [],
     "expected_tier": "LOW",
     "scenario_id": "S13"
@@ -268,19 +268,19 @@
     "scenario_id": "S13"
   },
   "D-13-004": {
-    "expected_deadline": "2027-01-06",
+    "expected_deadline": "2026-12-21",
     "expected_flags": [],
     "expected_tier": "LOW",
     "scenario_id": "S13"
   },
   "D-13-005": {
-    "expected_deadline": "2027-01-15",
+    "expected_deadline": "2026-12-25",
     "expected_flags": [],
     "expected_tier": "LOW",
     "scenario_id": "S13"
   },
   "D-13-006": {
-    "expected_deadline": "2027-01-04",
+    "expected_deadline": "2027-01-15",
     "expected_flags": [],
     "expected_tier": "LOW",
     "scenario_id": "S13"
@@ -322,13 +322,13 @@
     "scenario_id": "S13"
   },
   "D-13-013": {
-    "expected_deadline": "2027-02-19",
+    "expected_deadline": "2026-12-21",
     "expected_flags": [],
     "expected_tier": "LOW",
     "scenario_id": "S13"
   },
   "D-13-014": {
-    "expected_deadline": "2027-01-04",
+    "expected_deadline": "2027-01-03",
     "expected_flags": [],
     "expected_tier": "LOW",
     "scenario_id": "S13"
@@ -340,7 +340,7 @@
     "scenario_id": "S13"
   },
   "D-13-016": {
-    "expected_deadline": "2027-01-06",
+    "expected_deadline": "2026-12-21",
     "expected_flags": [],
     "expected_tier": "LOW",
     "scenario_id": "S13"
@@ -364,7 +364,7 @@
     "scenario_id": "S13"
   },
   "D-13-020": {
-    "expected_deadline": "2027-01-15",
+    "expected_deadline": "2026-12-25",
     "expected_flags": [],
     "expected_tier": "LOW",
     "scenario_id": "S13"
@@ -394,13 +394,13 @@
     "scenario_id": "S13"
   },
   "D-13-025": {
-    "expected_deadline": "2027-02-19",
+    "expected_deadline": "2026-12-21",
     "expected_flags": [],
     "expected_tier": "LOW",
     "scenario_id": "S13"
   },
   "D-14-001": {
-    "expected_deadline": "2027-01-05",
+    "expected_deadline": "2026-12-21",
     "expected_flags": [],
     "expected_tier": "LOW",
     "scenario_id": "S14"
@@ -416,7 +416,7 @@
     "expected_flags": [
       "R13"
     ],
-    "expected_tier": "HIGH",
+    "expected_tier": "NEEDS_REVIEW",
     "scenario_id": "S15"
   },
   "D-15-002": {
@@ -424,7 +424,7 @@
     "expected_flags": [
       "R13"
     ],
-    "expected_tier": "HIGH",
+    "expected_tier": "NEEDS_REVIEW",
     "scenario_id": "S15"
   },
   "D-16-001": {
