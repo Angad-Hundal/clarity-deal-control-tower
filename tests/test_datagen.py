@@ -80,6 +80,14 @@ def test_answer_key_covers_negative_controls():
     assert sum(not value["expected_flags"] for value in answer.values()) >= 25
 
 
+def test_weekend_roll_scenario_uses_the_rolled_deadline_and_tier():
+    scenarios = [value for value in _key("expected_flags.json").values() if value["scenario_id"] == "S16"]
+    assert len(scenarios) == 2
+    assert all(value["expected_flags"] == ["R01"] for value in scenarios)
+    assert all(value["expected_tier"] == "MEDIUM" for value in scenarios)
+    assert all(value["expected_deadline"] == "2026-12-14" for value in scenarios)
+
+
 def test_issuer_rule_clauses_exist_in_rendered_documents():
     for issuer in ISSUERS:
         rule_file = PROJECT_ROOT / "data" / "answer_key" / "expected_rules" / f"{issuer['issuer_id']}.json"

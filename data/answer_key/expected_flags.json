@@ -432,7 +432,7 @@
     "expected_flags": [
       "R01"
     ],
-    "expected_tier": "HIGH",
+    "expected_tier": "MEDIUM",
     "scenario_id": "S16"
   },
   "D-16-002": {
@@ -440,7 +440,7 @@
     "expected_flags": [
       "R01"
     ],
-    "expected_tier": "HIGH",
+    "expected_tier": "MEDIUM",
     "scenario_id": "S16"
   }
 }

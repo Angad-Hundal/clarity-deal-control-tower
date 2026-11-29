@@ -109,7 +109,7 @@ def _builder(scenario_id: str):
             rules["rules_status"] = "NEEDS_REVIEW"
             flags, tier = ["R13"], "HIGH"
         elif scenario_id == "S16":
-            flags, tier = ["R01"], "HIGH"
+            flags, tier = ["R01"], "MEDIUM"
         if scenario_id == "S13":
             flags, tier = [], "LOW"
             stage = "SIGNATURES_PENDING" if index % 3 == 0 else "ROFR_PENDING"
