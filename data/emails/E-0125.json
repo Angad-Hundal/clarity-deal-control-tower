@@ -1,0 +1,14 @@
+{
+  "ambiguous": false,
+  "body": "Just checking in on the transfer process. Please let us know if anything is needed.",
+  "channel": "email",
+  "counterparty_role": "issuer",
+  "deal_id": "D-01-001",
+  "direction": "INBOUND",
+  "email_id": "E-0125",
+  "expected_category": "other",
+  "injection_suspected": false,
+  "needs_human": false,
+  "occurred_at": "2026-11-27T10:00:00Z",
+  "subject": "Checking in"
+}

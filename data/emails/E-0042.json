@@ -1,0 +1,14 @@
+{
+  "ambiguous": false,
+  "body": "Attached are the requested transfer documents for review.",
+  "channel": "email",
+  "counterparty_role": "issuer",
+  "deal_id": "D-13-011",
+  "direction": "INBOUND",
+  "email_id": "E-0042",
+  "expected_category": "document_delivered",
+  "injection_suspected": false,
+  "needs_human": false,
+  "occurred_at": "2026-11-14T10:00:00Z",
+  "subject": "Documents attached"
+}

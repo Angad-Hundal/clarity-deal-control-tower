@@ -1,0 +1,27 @@
+{
+  "assignment_allowed": true,
+  "assignment_extra_days": 10,
+  "blackout_windows": [
+    [
+      "2026-12-05",
+      "2027-01-15"
+    ]
+  ],
+  "board_consent_required": true,
+  "closing_window_days": 30,
+  "closing_window_unit": "calendar",
+  "conflicts_detected": [],
+  "deemed_waiver_on_expiry": false,
+  "document_ids": [
+    "I-12-D1"
+  ],
+  "exempt_transfers": "affiliates",
+  "last_round_price": 16.0,
+  "legal_opinion_required": true,
+  "notice_deemed_received": "next_business_day",
+  "rofr_exercise_history_count": 1,
+  "rofr_exists": true,
+  "rofr_period_days": 60,
+  "rofr_period_unit": "calendar",
+  "roll_forward_if_non_business_day": true
+}

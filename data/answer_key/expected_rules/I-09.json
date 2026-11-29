@@ -1,0 +1,25 @@
+{
+  "assignment_allowed": false,
+  "assignment_extra_days": 0,
+  "blackout_windows": [],
+  "board_consent_required": false,
+  "closing_window_days": 30,
+  "closing_window_unit": "calendar",
+  "conflicts_detected": [
+    "ROFR agreement says 30 calendar days; bylaws say 60 calendar days; no precedence clause"
+  ],
+  "deemed_waiver_on_expiry": true,
+  "document_ids": [
+    "I-09-D1",
+    "I-09-D2"
+  ],
+  "exempt_transfers": "none",
+  "last_round_price": 35.0,
+  "legal_opinion_required": false,
+  "notice_deemed_received": "same_day",
+  "rofr_exercise_history_count": 1,
+  "rofr_exists": true,
+  "rofr_period_days": 30,
+  "rofr_period_unit": "calendar",
+  "roll_forward_if_non_business_day": true
+}

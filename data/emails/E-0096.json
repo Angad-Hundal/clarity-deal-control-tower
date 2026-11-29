@@ -1,0 +1,14 @@
+{
+  "ambiguous": false,
+  "body": "Hi there \u2014 pls provide the updated ownership ledger and signed transfer notice.",
+  "channel": "email",
+  "counterparty_role": "issuer",
+  "deal_id": "D-13-003",
+  "direction": "INBOUND",
+  "email_id": "E-0096",
+  "expected_category": "info_request",
+  "injection_suspected": false,
+  "needs_human": false,
+  "occurred_at": "2026-11-08T10:00:00Z",
+  "subject": "Additional information"
+}

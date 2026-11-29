@@ -1,0 +1,14 @@
+{
+  "ambiguous": false,
+  "body": "Hi there \u2014 we acknowledge receipt of the transfer notice.\n\nregards,\ntransaction services",
+  "channel": "email",
+  "counterparty_role": "issuer",
+  "deal_id": "D-04-002",
+  "direction": "INBOUND",
+  "email_id": "E-0134",
+  "expected_category": "acknowledgement",
+  "injection_suspected": false,
+  "needs_human": false,
+  "occurred_at": "2026-11-18T10:00:00Z",
+  "subject": "Receipt confirmed"
+}

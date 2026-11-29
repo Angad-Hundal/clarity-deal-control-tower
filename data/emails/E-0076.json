@@ -1,0 +1,14 @@
+{
+  "ambiguous": false,
+  "body": "I have signed the agreement and returned the completed copy.",
+  "channel": "email",
+  "counterparty_role": "buyer",
+  "deal_id": "D-06-001",
+  "direction": "INBOUND",
+  "email_id": "E-0076",
+  "expected_category": "signature_completed",
+  "injection_suspected": false,
+  "needs_human": false,
+  "occurred_at": "2026-11-28T10:00:00Z",
+  "subject": "Signature complete"
+}

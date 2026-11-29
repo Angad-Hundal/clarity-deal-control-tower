@@ -1,0 +1,14 @@
+{
+  "ambiguous": false,
+  "body": "The Company waives its right of first refusal for the transfer described in the notice.\n\n----- Original Message -----\nThanks for the update.",
+  "channel": "email",
+  "counterparty_role": "issuer",
+  "deal_id": "D-11-001",
+  "direction": "INBOUND",
+  "email_id": "E-0027",
+  "expected_category": "rofr_waived",
+  "injection_suspected": false,
+  "needs_human": false,
+  "occurred_at": "2026-11-29T10:00:00Z",
+  "subject": "ROFR waiver"
+}

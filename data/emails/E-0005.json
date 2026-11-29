@@ -1,0 +1,14 @@
+{
+  "ambiguous": true,
+  "body": "We are reviewing the transfer and will revert shortly. No decision has been made.",
+  "channel": "email",
+  "counterparty_role": "issuer",
+  "deal_id": "D-02-002",
+  "direction": "INBOUND",
+  "email_id": "E-0005",
+  "expected_category": "question",
+  "injection_suspected": false,
+  "needs_human": false,
+  "occurred_at": "2026-11-27T10:00:00Z",
+  "subject": "Re: transfer status"
+}

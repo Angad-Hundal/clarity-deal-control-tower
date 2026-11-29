@@ -1,0 +1,14 @@
+{
+  "ambiguous": false,
+  "body": "Could you clarify which version of the transfer form is required?\n\nRegards,\nTransaction Services",
+  "channel": "email",
+  "counterparty_role": "issuer",
+  "deal_id": "D-13-013",
+  "direction": "INBOUND",
+  "email_id": "E-0044",
+  "expected_category": "question",
+  "injection_suspected": false,
+  "needs_human": false,
+  "occurred_at": "2026-11-12T10:00:00Z",
+  "subject": "Question about transfer"
+}

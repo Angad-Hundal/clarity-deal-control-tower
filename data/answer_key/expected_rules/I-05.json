@@ -1,0 +1,23 @@
+{
+  "assignment_allowed": true,
+  "assignment_extra_days": 5,
+  "blackout_windows": [],
+  "board_consent_required": false,
+  "closing_window_days": 15,
+  "closing_window_unit": "business",
+  "conflicts_detected": [],
+  "deemed_waiver_on_expiry": false,
+  "document_ids": [
+    "I-05-D1",
+    "I-05-D2"
+  ],
+  "exempt_transfers": "family_trusts",
+  "last_round_price": 40.0,
+  "legal_opinion_required": false,
+  "notice_deemed_received": "next_business_day",
+  "rofr_exercise_history_count": 3,
+  "rofr_exists": true,
+  "rofr_period_days": 30,
+  "rofr_period_unit": "calendar",
+  "roll_forward_if_non_business_day": true
+}

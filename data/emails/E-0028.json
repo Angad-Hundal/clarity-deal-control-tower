@@ -1,0 +1,14 @@
+{
+  "ambiguous": false,
+  "body": "The Company elects to purchase the noticed shares under its right of first refusal.",
+  "channel": "email",
+  "counterparty_role": "buyer",
+  "deal_id": "D-11-002",
+  "direction": "INBOUND",
+  "email_id": "E-0028",
+  "expected_category": "rofr_exercised",
+  "injection_suspected": false,
+  "needs_human": false,
+  "occurred_at": "2026-11-28T10:00:00Z",
+  "subject": "Election to purchase"
+}

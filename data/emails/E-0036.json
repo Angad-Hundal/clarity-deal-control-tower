@@ -1,0 +1,14 @@
+{
+  "ambiguous": false,
+  "body": "We dispute the stated share count and request that the file be reviewed.",
+  "channel": "email",
+  "counterparty_role": "issuer",
+  "deal_id": "D-13-005",
+  "direction": "INBOUND",
+  "email_id": "E-0036",
+  "expected_category": "dispute_or_complaint",
+  "injection_suspected": false,
+  "needs_human": false,
+  "occurred_at": "2026-11-20T10:00:00Z",
+  "subject": "Concern about the process"
+}

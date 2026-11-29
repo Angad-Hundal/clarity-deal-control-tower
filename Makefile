@@ -8,7 +8,7 @@ done)
 
 PYTHON := .venv/bin/python
 
-.PHONY: setup reset test lint
+.PHONY: setup reset seed test lint
 
 setup:
 	@test -n "$(PYTHON_BOOTSTRAP)" || (echo "Python 3.11+ is required" && exit 1)
@@ -19,8 +19,11 @@ setup:
 reset:
 	$(PYTHON) -c "from db.connection import init_db; init_db(reset=True)"
 
+seed: reset
+	$(PYTHON) -m datagen.generate --seed 42 --as-of 2026-12-01
+
 test:
 	$(PYTHON) -m pytest
 
 lint:
-	$(PYTHON) -m ruff check agent db tests
+	$(PYTHON) -m ruff check agent db datagen tests
